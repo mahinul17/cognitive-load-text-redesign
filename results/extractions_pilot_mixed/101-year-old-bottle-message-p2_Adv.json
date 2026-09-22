@@ -1,0 +1,142 @@
+{
+  "concepts": [
+    {
+      "name": "Angela Erdmann",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "the bottle",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "a man",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "grandfather",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "the card",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "Berlin",
+      "first_sentence": 3,
+      "is_technical": false
+    },
+    {
+      "name": "International Maritime Museum",
+      "first_sentence": 3,
+      "is_technical": false
+    }
+  ],
+  "propositions": [
+    {
+      "id": "p1",
+      "subject": "Angela Erdmann",
+      "relation": "recalled finding out about",
+      "object": "the bottle",
+      "concepts_used": [
+        "Angela Erdmann",
+        "the bottle"
+      ],
+      "core": false,
+      "sentence_index": 0
+    },
+    {
+      "id": "p2",
+      "subject": "a man",
+      "relation": "stood at the door of",
+      "object": "Angela Erdmann",
+      "concepts_used": [
+        "a man",
+        "Angela Erdmann"
+      ],
+      "core": false,
+      "sentence_index": 1
+    },
+    {
+      "id": "p3",
+      "subject": "a man",
+      "relation": "told Angela Erdmann he had post from",
+      "object": "grandfather",
+      "concepts_used": [
+        "a man",
+        "Angela Erdmann",
+        "grandfather"
+      ],
+      "core": true,
+      "sentence_index": 1
+    },
+    {
+      "id": "p4",
+      "subject": "a man",
+      "relation": "told Angela Erdmann about",
+      "object": "the bottle",
+      "concepts_used": [
+        "a man",
+        "Angela Erdmann",
+        "the bottle"
+      ],
+      "core": true,
+      "sentence_index": 2
+    },
+    {
+      "id": "p5",
+      "subject": "the card",
+      "relation": "had the name of",
+      "object": "grandfather",
+      "concepts_used": [
+        "the card",
+        "grandfather"
+      ],
+      "core": true,
+      "sentence_index": 2
+    },
+    {
+      "id": "p6",
+      "subject": "a man",
+      "relation": "tracked down Angela Erdmann in",
+      "object": "Berlin",
+      "concepts_used": [
+        "a man",
+        "Angela Erdmann",
+        "Berlin"
+      ],
+      "core": false,
+      "sentence_index": 3
+    },
+    {
+      "id": "p7",
+      "subject": "the bottle",
+      "relation": "was given to",
+      "object": "International Maritime Museum",
+      "concepts_used": [
+        "the bottle",
+        "International Maritime Museum"
+      ],
+      "core": true,
+      "sentence_index": 3
+    }
+  ],
+  "relations": [
+    {
+      "source": "grandfather",
+      "target": "Angela Erdmann",
+      "type": "requires"
+    }
+  ],
+  "_meta": {
+    "paragraph_uid": "101-year-old-bottle-message-p2",
+    "difficulty_level": "Adv",
+    "n_words": 90,
+    "model": "gemini-3.8-flash",
+    "validation_problems": []
+  }
+}

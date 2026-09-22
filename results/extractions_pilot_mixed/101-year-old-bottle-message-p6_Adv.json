@@ -1,0 +1,151 @@
+{
+  "concepts": [
+    {
+      "name": "the message",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "the bottle",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "Hamburg's Maritime Museum",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "experts",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "Erdmann",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "photos",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "visitors",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "the young man",
+      "first_sentence": 2,
+      "is_technical": false
+    }
+  ],
+  "propositions": [
+    {
+      "id": "prop1",
+      "subject": "the message",
+      "relation": "will be on display at",
+      "object": "Hamburg's Maritime Museum",
+      "concepts_used": [
+        "the message",
+        "Hamburg's Maritime Museum"
+      ],
+      "core": true,
+      "sentence_index": 0
+    },
+    {
+      "id": "prop2",
+      "subject": "the bottle",
+      "relation": "will be on display at",
+      "object": "Hamburg's Maritime Museum",
+      "concepts_used": [
+        "the bottle",
+        "Hamburg's Maritime Museum"
+      ],
+      "core": true,
+      "sentence_index": 0
+    },
+    {
+      "id": "prop3",
+      "subject": "experts",
+      "relation": "will attempt to decipher",
+      "object": "the message",
+      "concepts_used": [
+        "experts",
+        "the message"
+      ],
+      "core": true,
+      "sentence_index": 0
+    },
+    {
+      "id": "prop4",
+      "subject": "Erdmann",
+      "relation": "hopes",
+      "object": "the bottle will stay at Hamburg's Maritime Museum",
+      "concepts_used": [
+        "Erdmann",
+        "the bottle",
+        "Hamburg's Maritime Museum"
+      ],
+      "core": true,
+      "sentence_index": 1
+    },
+    {
+      "id": "prop5",
+      "subject": "Erdmann",
+      "relation": "wants to make available",
+      "object": "photos",
+      "concepts_used": [
+        "Erdmann",
+        "photos"
+      ],
+      "core": false,
+      "sentence_index": 2
+    },
+    {
+      "id": "prop6",
+      "subject": "photos",
+      "relation": "will be put with",
+      "object": "the bottle",
+      "concepts_used": [
+        "photos",
+        "the bottle"
+      ],
+      "core": false,
+      "sentence_index": 2
+    },
+    {
+      "id": "prop7",
+      "subject": "visitors",
+      "relation": "can see",
+      "object": "the young man",
+      "concepts_used": [
+        "visitors",
+        "the young man"
+      ],
+      "core": false,
+      "sentence_index": 2
+    },
+    {
+      "id": "prop8",
+      "subject": "the young man",
+      "relation": "threw",
+      "object": "the bottle",
+      "concepts_used": [
+        "the young man",
+        "the bottle"
+      ],
+      "core": false,
+      "sentence_index": 2
+    }
+  ],
+  "relations": [],
+  "_meta": {
+    "paragraph_uid": "101-year-old-bottle-message-p6",
+    "difficulty_level": "Adv",
+    "n_words": 85,
+    "model": "gemini-3.8-flash",
+    "validation_problems": []
+  }
+}

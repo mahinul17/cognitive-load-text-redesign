@@ -1,0 +1,177 @@
+{
+  "concepts": [
+    {
+      "name": "police and intelligence agencies",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "polygraph",
+      "first_sentence": 0,
+      "is_technical": true
+    },
+    {
+      "name": "criminals and spies",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "researchers",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "new method",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "movements in the face, talking or waving arms",
+      "first_sentence": 3,
+      "is_technical": false
+    },
+    {
+      "name": "lying",
+      "first_sentence": 3,
+      "is_technical": false
+    },
+    {
+      "name": "movements in the whole body",
+      "first_sentence": 4,
+      "is_technical": false
+    },
+    {
+      "name": "feeling guilty",
+      "first_sentence": 4,
+      "is_technical": false
+    }
+  ],
+  "propositions": [
+    {
+      "id": "prop_0",
+      "subject": "police and intelligence agencies",
+      "relation": "have used",
+      "object": "polygraph",
+      "concepts_used": [
+        "police and intelligence agencies",
+        "polygraph"
+      ],
+      "core": true,
+      "sentence_index": 0
+    },
+    {
+      "id": "prop_1",
+      "subject": "polygraph",
+      "relation": "helps catch",
+      "object": "criminals and spies",
+      "concepts_used": [
+        "polygraph",
+        "criminals and spies"
+      ],
+      "core": false,
+      "sentence_index": 0
+    },
+    {
+      "id": "prop_2",
+      "subject": "researchers",
+      "relation": "have developed",
+      "object": "new method",
+      "concepts_used": [
+        "researchers",
+        "new method"
+      ],
+      "core": true,
+      "sentence_index": 1
+    },
+    {
+      "id": "prop_3",
+      "subject": "new method",
+      "relation": "is correct over 70% of the time in",
+      "object": "tests",
+      "concepts_used": [
+        "new method"
+      ],
+      "core": false,
+      "sentence_index": 1
+    },
+    {
+      "id": "prop_4",
+      "subject": "police and intelligence agencies",
+      "relation": "might begin using",
+      "object": "new method",
+      "concepts_used": [
+        "police and intelligence agencies",
+        "new method"
+      ],
+      "core": true,
+      "sentence_index": 2
+    },
+    {
+      "id": "prop_5",
+      "subject": "new method",
+      "relation": "does not monitor",
+      "object": "movements in the face, talking or waving arms",
+      "concepts_used": [
+        "new method",
+        "movements in the face, talking or waving arms"
+      ],
+      "core": false,
+      "sentence_index": 3
+    },
+    {
+      "id": "prop_6",
+      "subject": "movements in the face, talking or waving arms",
+      "relation": "are signs of",
+      "object": "lying",
+      "concepts_used": [
+        "movements in the face, talking or waving arms",
+        "lying"
+      ],
+      "core": false,
+      "sentence_index": 3
+    },
+    {
+      "id": "prop_7",
+      "subject": "new method",
+      "relation": "monitors",
+      "object": "movements in the whole body",
+      "concepts_used": [
+        "new method",
+        "movements in the whole body"
+      ],
+      "core": true,
+      "sentence_index": 4
+    },
+    {
+      "id": "prop_8",
+      "subject": "movements in the whole body",
+      "relation": "can show",
+      "object": "feeling guilty",
+      "concepts_used": [
+        "movements in the whole body",
+        "feeling guilty"
+      ],
+      "core": true,
+      "sentence_index": 4
+    }
+  ],
+  "relations": [
+    {
+      "source": "new method",
+      "target": "polygraph",
+      "type": "contrasts_with"
+    },
+    {
+      "source": "movements in the whole body",
+      "target": "movements in the face, talking or waving arms",
+      "type": "contrasts_with"
+    }
+  ],
+  "_meta": {
+    "paragraph_uid": "a-new-form-of-lie-detector-test-p1",
+    "difficulty_level": "Ele",
+    "n_words": 99,
+    "model": "gemini-3.8-flash",
+    "validation_problems": []
+  }
+}

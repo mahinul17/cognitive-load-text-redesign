@@ -1,0 +1,156 @@
+{
+  "concepts": [
+    {
+      "name": "polygraph",
+      "first_sentence": 0,
+      "is_technical": true
+    },
+    {
+      "name": "John Larson",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "William Marston",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "physiological changes",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "lying",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "cinema depictions",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "US Supreme Court",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "reliability",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "National Academy of Scientists",
+      "first_sentence": 2,
+      "is_technical": false
+    }
+  ],
+  "propositions": [
+    {
+      "id": "prop1",
+      "subject": "polygraph",
+      "relation": "was created by",
+      "object": "John Larson",
+      "concepts_used": [
+        "polygraph",
+        "John Larson"
+      ],
+      "core": false,
+      "sentence_index": 0
+    },
+    {
+      "id": "prop2",
+      "subject": "polygraph",
+      "relation": "was based on research by",
+      "object": "William Marston",
+      "concepts_used": [
+        "polygraph",
+        "William Marston"
+      ],
+      "core": false,
+      "sentence_index": 0
+    },
+    {
+      "id": "prop3",
+      "subject": "polygraph",
+      "relation": "records",
+      "object": "physiological changes",
+      "concepts_used": [
+        "polygraph",
+        "physiological changes"
+      ],
+      "core": true,
+      "sentence_index": 1
+    },
+    {
+      "id": "prop4",
+      "subject": "polygraph",
+      "relation": "ascertains whether a subject is",
+      "object": "lying",
+      "concepts_used": [
+        "polygraph",
+        "lying"
+      ],
+      "core": true,
+      "sentence_index": 1
+    },
+    {
+      "id": "prop5",
+      "subject": "cinema depictions",
+      "relation": "suggest near-infallibility of",
+      "object": "polygraph",
+      "concepts_used": [
+        "cinema depictions",
+        "polygraph"
+      ],
+      "core": false,
+      "sentence_index": 2
+    },
+    {
+      "id": "prop6",
+      "subject": "US Supreme Court",
+      "relation": "ruled there was no consensus on the reliability of",
+      "object": "polygraph",
+      "concepts_used": [
+        "US Supreme Court",
+        "polygraph",
+        "reliability"
+      ],
+      "core": true,
+      "sentence_index": 2
+    },
+    {
+      "id": "prop7",
+      "subject": "National Academy of Scientists",
+      "relation": "supported the finding on the reliability of",
+      "object": "polygraph",
+      "concepts_used": [
+        "National Academy of Scientists",
+        "polygraph",
+        "reliability"
+      ],
+      "core": false,
+      "sentence_index": 2
+    }
+  ],
+  "relations": [
+    {
+      "source": "reliability",
+      "target": "polygraph",
+      "type": "requires"
+    },
+    {
+      "source": "cinema depictions",
+      "target": "reliability",
+      "type": "contrasts_with"
+    }
+  ],
+  "_meta": {
+    "paragraph_uid": "a-new-form-of-lie-detector-test-p3",
+    "difficulty_level": "Adv",
+    "n_words": 72,
+    "model": "gemini-3.8-flash",
+    "validation_problems": []
+  }
+}

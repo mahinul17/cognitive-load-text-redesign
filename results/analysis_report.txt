@@ -1,0 +1,250 @@
+LoadLens analysis report
+generated: 2026-09-21 21:34 | R version 4.6.1 (2026-06-24 ucrt) | lme4 2.0.6 | lmerTest 3.2.1 
+
+==============================================================================
+DESCRIPTIVES
+==============================================================================
+readers 180 | readings 9692 | paragraph versions 324 | paragraphs 162 | articles 30
+ level readings rt_ms_per_word fp_ms_per_word regression_rate accuracy  words
+   Adv     4846          206.2          142.0          0.2910   0.8000 120.02
+   Ele     4846          195.3          136.7          0.2897   0.8238  97.16
+
+--- Correlations between the text predictors (paragraph-version level) ----
+                 intrinsic_index extraneous_index mean_surprisal word_rarity
+intrinsic_index             1.00             0.17           0.28        0.44
+extraneous_index            0.17             1.00           0.05        0.16
+mean_surprisal              0.28             0.05           1.00        0.57
+word_rarity                 0.44             0.16           0.57        1.00
+mean_word_length            0.35             0.26           0.26        0.56
+log_n_words                -0.02             0.29          -0.01        0.02
+                 mean_word_length log_n_words
+intrinsic_index              0.35       -0.02
+extraneous_index             0.26        0.29
+mean_surprisal               0.26       -0.01
+word_rarity                  0.56        0.02
+mean_word_length             1.00       -0.01
+log_n_words                 -0.01        1.00
+
+--- Internal structure of the two load families (standardised alpha) ------
+     family k mean_inter_item_r alpha
+  intrinsic 5             0.138 0.445
+ extraneous 8             0.191 0.654
+(Indices are formative composites; moderate alpha is expected and not required.)
+
+==============================================================================
+STUDY 1 (RQ1): load indices vs. reading effort and comprehension
+==============================================================================
+Mixed models, random intercepts for reader, article and paragraph version.
+Baseline predictors: surprisal, word rarity, word length, log text length,
+paragraph position. All predictors standardised (1 unit = 1 SD).
+
+--- total reading time per word (log ms) ----------------------------------
+n = 9692 readings
+  icl     b = +0.0230  SE 0.0064  95% CI [+0.0104, +0.0355]  p <.001 ***
+  ecl     b = +0.0120  SE 0.0060  95% CI [+0.0003, +0.0237]  p 0.045 *
+  surp    b = +0.0315  SE 0.0075  95% CI [+0.0169, +0.0461]  p <.001 ***
+  rarity  b = +0.0307  SE 0.0081  95% CI [+0.0149, +0.0466]  p <.001 ***
+  wlen    b = +0.0264  SE 0.0069  95% CI [+0.0130, +0.0399]  p <.001 ***
+  loglen  b = -0.0080  SE 0.0055  95% CI [-0.0187, +0.0027]  p 0.142 
+  pos     b = +0.0017  SE 0.0051  95% CI [-0.0083, +0.0116]  p 0.745 
+  adding ICL + ECL to the baseline: chi2(2) = 17.57, p <.001, dAIC = -13.6
+  marginal R2: baseline 0.0398 -> with load 0.0439
+  1 SD more ICL -> reading time x 1.023 (+2.3%)
+  1 SD more ECL -> reading time x 1.012 (+1.2%)
+
+--- first-pass time per word (log ms) -------------------------------------
+n = 9692 readings
+  icl     b = +0.0107  SE 0.0035  95% CI [+0.0038, +0.0176]  p 0.003 **
+  ecl     b = +0.0062  SE 0.0033  95% CI [-0.0002, +0.0126]  p 0.059 
+  surp    b = +0.0192  SE 0.0041  95% CI [+0.0111, +0.0273]  p <.001 ***
+  rarity  b = +0.0172  SE 0.0045  95% CI [+0.0085, +0.0259]  p <.001 ***
+  wlen    b = +0.0260  SE 0.0038  95% CI [+0.0186, +0.0334]  p <.001 ***
+  loglen  b = -0.0030  SE 0.0030  95% CI [-0.0089, +0.0029]  p 0.321 
+  pos     b = -0.0046  SE 0.0028  95% CI [-0.0100, +0.0009]  p 0.103 
+  adding ICL + ECL to the baseline: chi2(2) = 13.39, p 0.001, dAIC = -9.4
+  marginal R2: baseline 0.0331 -> with load 0.0351
+
+--- regression rate -------------------------------------------------------
+n = 9692 readings
+  icl     b = +0.0051  SE 0.0017  95% CI [+0.0017, +0.0084]  p 0.003 **
+  ecl     b = +0.0016  SE 0.0016  95% CI [-0.0015, +0.0047]  p 0.309 
+  surp    b = +0.0061  SE 0.0019  95% CI [+0.0024, +0.0099]  p 0.002 **
+  rarity  b = +0.0074  SE 0.0022  95% CI [+0.0032, +0.0117]  p <.001 ***
+  wlen    b = -0.0077  SE 0.0018  95% CI [-0.0113, -0.0041]  p <.001 ***
+  loglen  b = -0.0025  SE 0.0015  95% CI [-0.0054, +0.0004]  p 0.094 
+  pos     b = +0.0030  SE 0.0014  95% CI [+0.0002, +0.0057]  p 0.035 *
+  adding ICL + ECL to the baseline: chi2(2) = 10.41, p 0.005, dAIC = -6.4
+  marginal R2: baseline 0.0145 -> with load 0.0168
+
+--- comprehension (logit) -------------------------------------------------
+n = 9692 readings
+  icl     b = -0.2740  SE 0.0513  95% CI [-0.3744, -0.1735]  p <.001 ***
+  ecl     b = +0.0513  SE 0.0485  95% CI [-0.0438, +0.1464]  p 0.291 
+  surp    b = +0.1140  SE 0.0559  95% CI [+0.0045, +0.2236]  p 0.041 *
+  rarity  b = -0.1494  SE 0.0646  95% CI [-0.2760, -0.0228]  p 0.021 *
+  wlen    b = -0.1119  SE 0.0541  95% CI [-0.2180, -0.0058]  p 0.039 *
+  loglen  b = -0.0494  SE 0.0452  95% CI [-0.1380, +0.0392]  p 0.274 
+  pos     b = +0.0314  SE 0.0432  95% CI [-0.0533, +0.1160]  p 0.467 
+  adding ICL + ECL to the baseline: chi2(2) = 28.23, p <.001, dAIC = -24.2
+  marginal R2: baseline 0.0218 -> with load 0.0380
+  1 SD more ICL -> odds of a correct answer x 0.760
+  1 SD more ECL -> odds of a correct answer x 1.053
+
+--- Robustness: by-reader random slopes for ICL and ECL (reading time) ----
+  icl  b = +0.0227  95% CI [+0.0095, +0.0360]  p <.001
+  ecl  b = +0.0120  95% CI [+0.0001, +0.0240]  p 0.049
+
+--- Robustness: controlling for version (Adv/Ele) as well -----------------
+  log_rt    icl  b = +0.0229  95% CI [+0.0104, +0.0355]  p <.001
+  log_rt    ecl  b = +0.0109  95% CI [-0.0015, +0.0234]  p 0.086
+  correct   icl  b = -0.2741  95% CI [-0.3746, -0.1736]  p <.001
+  correct   ecl  b = +0.0546  95% CI [-0.0458, +0.1550]  p 0.287
+
+==============================================================================
+STUDY 2 (RQ2): what professional redesign changes
+==============================================================================
+Original minus redesigned, paired over paragraphs (positive = original has more).
+Holm correction across all rows.
+
+  intrinsic_index            index      orig    0.066  redesign   -0.066  diff   +0.133 [+0.083, +0.182]  g +0.41  p_holm <.001 ***
+  extraneous_index           index      orig    0.225  redesign   -0.225  diff   +0.449 [+0.380, +0.519]  g +0.99  p_holm <.001 ***
+  n_tokens                   quantity   orig  122.679  redesign   98.969  diff  +23.710 [+20.822, +26.598]  g +1.27  p_holm <.001 ***
+  n_concepts                 quantity   orig   23.457  redesign   18.062  diff   +5.395 [+4.784, +6.007]  g +1.36  p_holm <.001 ***
+  n_sentences                quantity   orig    5.772  redesign    5.735  diff   +0.037 [-0.171, +0.245]  g +0.03  p_holm 1.000 
+  concept_density            intrinsic  orig   19.323  redesign   18.468  diff   +0.854 [+0.504, +1.205]  g +0.38  p_holm <.001 ***
+  concept_novelty            intrinsic  orig    0.866  redesign    0.807  diff   +0.059 [+0.049, +0.070]  g +0.86  p_holm <.001 ***
+  entity_density             intrinsic  orig    4.631  redesign    5.022  diff   -0.391 [-0.565, -0.218]  g -0.35  p_holm <.001 ***
+  quantity_density           intrinsic  orig    3.405  redesign    3.705  diff   -0.300 [-0.477, -0.123]  g -0.26  p_holm 0.006 **
+  concept_interactivity      intrinsic  orig    5.906  redesign    5.866  diff   +0.041 [-0.093, +0.174]  g +0.05  p_holm 1.000 
+  mean_sentence_length       extraneous orig   22.769  redesign   18.041  diff   +4.728 [+3.915, +5.541]  g +0.90  p_holm <.001 ***
+  long_sentence_share        extraneous orig    0.237  redesign    0.076  diff   +0.162 [+0.130, +0.193]  g +0.79  p_holm <.001 ***
+  mean_dependency_distance   extraneous orig    2.446  redesign    2.300  diff   +0.146 [+0.105, +0.187]  g +0.55  p_holm <.001 ***
+  embedding_depth            extraneous orig    6.169  redesign    5.278  diff   +0.891 [+0.748, +1.034]  g +0.96  p_holm <.001 ***
+  clause_density             extraneous orig    2.729  redesign    2.363  diff   +0.367 [+0.256, +0.477]  g +0.51  p_holm <.001 ***
+  cohesion_gap               extraneous orig    0.339  redesign    0.304  diff   +0.035 [+0.002, +0.068]  g +0.16  p_holm 0.156 
+  connective_density         extraneous orig    2.156  redesign    2.397  diff   -0.241 [-0.413, -0.069]  g -0.22  p_holm 0.032 *
+  interruption_density       extraneous orig    1.640  redesign    1.633  diff   +0.007 [-0.144, +0.158]  g +0.01  p_holm 1.000 
+  pronoun_density            extraneous orig    3.731  redesign    4.302  diff   -0.571 [-0.803, -0.339]  g -0.38  p_holm <.001 ***
+
+  concepts removed overall: 23.0% | words removed: 19.3% | paragraphs losing concepts: 90.1%
+  paragraphs where redesign lowered ECL: 87.7% | lowered ICL: 63.0%
+
+==============================================================================
+STUDY 3 (RQ3): which load reductions account for the benefit of redesign
+==============================================================================
+(a) Decomposition. Effect of redesign (Elementary vs Advanced) on reading time
+    and comprehension, before and after adding the load indices. The share of
+    the redesign effect that disappears is the share the indices account for.
+    Comprehension uses a linear probability model here so that coefficients are
+    comparable across nested models (logit coefficients are not).
+
+--- reading time per word -------------------------------------------------
+  M0 redesign only           redesign b = -0.0528 (-5.1% time)  p <.001  accounted for:   --
+  M1 + extraneous (ECL)      redesign b = -0.0458 (-4.5% time)  p <.001  accounted for:  13.1%
+  M2 + intrinsic (ICL)       redesign b = -0.0442 (-4.3% time)  p <.001  accounted for:  16.3%
+  M3 + ECL + ICL             redesign b = -0.0396 (-3.9% time)  p <.001  accounted for:  25.1%
+  M4 + ECL + ICL + lexical   redesign b = -0.0050 (-0.5% time)  p 0.463  accounted for:  90.5%
+
+--- comprehension (proportion correct) ------------------------------------
+  M0 redesign only           redesign b = +0.0237 (+2.4 points)  p 0.002  accounted for:   --
+  M1 + extraneous (ECL)      redesign b = +0.0244 (+2.4 points)  p 0.010  accounted for:  -3.2%
+  M2 + intrinsic (ICL)       redesign b = +0.0154 (+1.5 points)  p 0.046  accounted for:  34.8%
+  M3 + ECL + ICL             redesign b = +0.0186 (+1.9 points)  p 0.049  accounted for:  21.5%
+  M4 + ECL + ICL + lexical   redesign b = +0.0121 (+1.2 points)  p 0.233  accounted for:  48.7%
+
+(b) Change-score models over paragraph pairs. Outcome = benefit of redesign
+    (faster reading; higher accuracy). Predictors = how much each quantity was
+    reduced, in SD units (not centred, so the intercept is the benefit that no
+    measured change accounts for). Random intercept for article.
+
+--- rt_benefit ( 162 paragraph pairs ) ------------------------------------
+  (Intercept)  b = -0.0127  95% CI [-0.0561, +0.0308]  p 0.569 
+  ecl_red      b = +0.0118  95% CI [-0.0086, +0.0322]  p 0.258 
+  icl_red      b = +0.0095  95% CI [-0.0108, +0.0299]  p 0.359 
+  surp_red     b = +0.0182  95% CI [-0.0068, +0.0432]  p 0.155 
+  rarity_red   b = -0.0066  95% CI [-0.0341, +0.0209]  p 0.638 
+  wlen_red     b = +0.0379  95% CI [+0.0141, +0.0618]  p 0.002 **
+  len_red      b = +0.0029  95% CI [-0.0177, +0.0235]  p 0.782 
+  mean benefit: +0.0518 | model: lmerModLmerTest
+
+--- acc_benefit ( 162 paragraph pairs ) -----------------------------------
+  (Intercept)  b = +0.0237  95% CI [-0.0073, +0.0547]  p 0.136 
+  ecl_red      b = -0.0061  95% CI [-0.0207, +0.0084]  p 0.412 
+  icl_red      b = +0.0030  95% CI [-0.0115, +0.0174]  p 0.690 
+  surp_red     b = -0.0066  95% CI [-0.0245, +0.0112]  p 0.466 
+  rarity_red   b = +0.0074  95% CI [-0.0122, +0.0270]  p 0.460 
+  wlen_red     b = +0.0036  95% CI [-0.0134, +0.0206]  p 0.681 
+  len_red      b = +0.0008  95% CI [-0.0139, +0.0154]  p 0.920 
+  mean benefit: +0.0238 | model: lmerModLmerTest
+
+(c) Which specific changes matter? Each feature's reduction entered on its own,
+    with the lexical changes as controls. Holm correction within each outcome.
+
+--- rt_benefit ------------------------------------------------------------
+  concept_interactivity      intrinsic  b = +0.0183 [-0.0017, +0.0384]  p 0.075  p_holm 1.000 
+  mean_sentence_length       extraneous b = +0.0144 [-0.0057, +0.0345]  p 0.162  p_holm 1.000 
+  concept_density            intrinsic  b = +0.0147 [-0.0059, +0.0352]  p 0.164  p_holm 1.000 
+  connective_density         extraneous b = +0.0132 [-0.0065, +0.0329]  p 0.191  p_holm 1.000 
+  long_sentence_share        extraneous b = +0.0131 [-0.0070, +0.0333]  p 0.203  p_holm 1.000 
+  pronoun_density            extraneous b = -0.0134 [-0.0340, +0.0072]  p 0.205  p_holm 1.000 
+  embedding_depth            extraneous b = +0.0117 [-0.0084, +0.0318]  p 0.254  p_holm 1.000 
+  concept_novelty            intrinsic  b = -0.0066 [-0.0273, +0.0142]  p 0.536  p_holm 1.000 
+  entity_density             intrinsic  b = -0.0033 [-0.0243, +0.0178]  p 0.760  p_holm 1.000 
+  quantity_density           intrinsic  b = -0.0018 [-0.0223, +0.0187]  p 0.865  p_holm 1.000 
+  cohesion_gap               extraneous b = -0.0016 [-0.0215, +0.0184]  p 0.879  p_holm 1.000 
+  mean_dependency_distance   extraneous b = +0.0011 [-0.0191, +0.0213]  p 0.914  p_holm 1.000 
+  interruption_density       extraneous b = +0.0008 [-0.0208, +0.0224]  p 0.939  p_holm 1.000 
+  clause_density             extraneous b = -0.0001 [-0.0201, +0.0198]  p 0.989  p_holm 1.000 
+
+--- acc_benefit -----------------------------------------------------------
+  mean_dependency_distance   extraneous b = -0.0210 [-0.0349, -0.0070]  p 0.004  p_holm 0.051 
+  connective_density         extraneous b = +0.0119 [-0.0020, +0.0259]  p 0.094  p_holm 1.000 
+  mean_sentence_length       extraneous b = -0.0099 [-0.0242, +0.0044]  p 0.177  p_holm 1.000 
+  pronoun_density            extraneous b = -0.0077 [-0.0223, +0.0070]  p 0.307  p_holm 1.000 
+  entity_density             intrinsic  b = +0.0067 [-0.0082, +0.0216]  p 0.381  p_holm 1.000 
+  cohesion_gap               extraneous b = +0.0060 [-0.0081, +0.0202]  p 0.406  p_holm 1.000 
+  concept_interactivity      intrinsic  b = +0.0059 [-0.0085, +0.0202]  p 0.425  p_holm 1.000 
+  concept_novelty            intrinsic  b = -0.0059 [-0.0206, +0.0088]  p 0.435  p_holm 1.000 
+  long_sentence_share        extraneous b = -0.0028 [-0.0171, +0.0116]  p 0.707  p_holm 1.000 
+  clause_density             extraneous b = -0.0026 [-0.0167, +0.0116]  p 0.721  p_holm 1.000 
+  embedding_depth            extraneous b = -0.0023 [-0.0166, +0.0120]  p 0.754  p_holm 1.000 
+  quantity_density           intrinsic  b = +0.0014 [-0.0132, +0.0159]  p 0.855  p_holm 1.000 
+  concept_density            intrinsic  b = +0.0014 [-0.0133, +0.0160]  p 0.857  p_holm 1.000 
+  interruption_density       extraneous b = +0.0007 [-0.0146, +0.0161]  p 0.924  p_holm 1.000 
+
+==============================================================================
+STUDY 4 (RQ4): do load effects depend on reader skill?
+==============================================================================
+Reader skill = the reader's comprehension accuracy on the OTHER half of their
+articles (split-half by article), so skill never contains the answer it predicts.
+A negative ICLxskill or ECLxskill interaction on reading time means load slows
+weaker readers more (the pattern the expertise reversal effect predicts).
+
+--- total reading time per word (log ms) ----------------------------------
+  icl          b = +0.0232  95% CI [+0.0106, +0.0358]  p <.001 ***
+  ecl          b = +0.0117  95% CI [+0.0000, +0.0234]  p 0.050 
+  skill_z      b = +0.0024  95% CI [-0.0062, +0.0110]  p 0.585 
+  icl:skill_z  b = +0.0061  95% CI [+0.0014, +0.0108]  p 0.010 *
+  ecl:skill_z  b = +0.0034  95% CI [-0.0012, +0.0080]  p 0.149 
+  simple slope of ICL: weaker readers (-1 SD) +0.0171 | stronger (+1 SD) +0.0293
+  simple slope of ECL: weaker readers (-1 SD) +0.0084 | stronger (+1 SD) +0.0151
+
+--- comprehension (logit) -------------------------------------------------
+  icl          b = -0.2788  95% CI [-0.3807, -0.1769]  p <.001 ***
+  ecl          b = +0.0562  95% CI [-0.0398, +0.1522]  p 0.251 
+  skill_z      b = -0.1441  95% CI [-0.2993, +0.0111]  p 0.069 
+  icl:skill_z  b = -0.0148  95% CI [-0.0710, +0.0414]  p 0.605 
+  ecl:skill_z  b = +0.0233  95% CI [-0.0313, +0.0779]  p 0.402 
+  simple slope of ICL: weaker readers (-1 SD) -0.2640 | stronger (+1 SD) -0.2936
+  simple slope of ECL: weaker readers (-1 SD) +0.0329 | stronger (+1 SD) +0.0795
+
+==============================================================================
+KEY NUMBERS (for the abstract)
+==============================================================================
+RT:  ECL b = +0.0120 (p 0.045), ICL b = +0.0230 (p <.001); load adds chi2(2) = 17.6, p <.001
+ACC: ECL b = +0.0513 (p 0.291), ICL b = -0.2740 (p <.001); load adds chi2(2) = 28.2, p <.001
+Redesign lowered ECL g = +0.99 and ICL g = +0.41; removed 23.0% of concepts
+Share of the redesign effect on log_rt accounted for by ECL + ICL: 25.1%
+Share of the redesign effect on correct accounted for by ECL + ICL: 21.5%
+
+DONE. Report saved to results/analysis_report.txt

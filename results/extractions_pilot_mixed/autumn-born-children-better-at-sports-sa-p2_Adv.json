@@ -1,0 +1,191 @@
+{
+  "concepts": [
+    {
+      "name": "the research",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "boys and girls",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "fitness measures",
+      "first_sentence": 1,
+      "is_technical": true
+    },
+    {
+      "name": "month of birth",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "the results",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "sports",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "performances at school sports days",
+      "first_sentence": 3,
+      "is_technical": false
+    },
+    {
+      "name": "November-born children",
+      "first_sentence": 4,
+      "is_technical": false
+    },
+    {
+      "name": "October-born children",
+      "first_sentence": 5,
+      "is_technical": false
+    },
+    {
+      "name": "December-born children",
+      "first_sentence": 5,
+      "is_technical": false
+    }
+  ],
+  "propositions": [
+    {
+      "id": "p1",
+      "subject": "the research",
+      "relation": "involved",
+      "object": "boys and girls",
+      "concepts_used": [
+        "the research",
+        "boys and girls"
+      ],
+      "core": true,
+      "sentence_index": 0
+    },
+    {
+      "id": "p2",
+      "subject": "boys and girls",
+      "relation": "were tested on",
+      "object": "fitness measures",
+      "concepts_used": [
+        "boys and girls",
+        "fitness measures"
+      ],
+      "core": true,
+      "sentence_index": 1
+    },
+    {
+      "id": "p3",
+      "subject": "the results",
+      "relation": "revealed differences caused by",
+      "object": "month of birth",
+      "concepts_used": [
+        "the results",
+        "month of birth"
+      ],
+      "core": true,
+      "sentence_index": 2
+    },
+    {
+      "id": "p4",
+      "subject": "month of birth",
+      "relation": "affected",
+      "object": "fitness measures",
+      "concepts_used": [
+        "month of birth",
+        "fitness measures"
+      ],
+      "core": true,
+      "sentence_index": 2
+    },
+    {
+      "id": "p5",
+      "subject": "fitness measures",
+      "relation": "predict performance in",
+      "object": "sports",
+      "concepts_used": [
+        "fitness measures",
+        "sports"
+      ],
+      "core": false,
+      "sentence_index": 2
+    },
+    {
+      "id": "p6",
+      "subject": "performances at school sports days",
+      "relation": "may bear out",
+      "object": "the results",
+      "concepts_used": [
+        "performances at school sports days",
+        "the results"
+      ],
+      "core": false,
+      "sentence_index": 3
+    },
+    {
+      "id": "p7",
+      "subject": "November-born children",
+      "relation": "were",
+      "object": "the fittest overall",
+      "concepts_used": [
+        "November-born children",
+        "fitness measures"
+      ],
+      "core": true,
+      "sentence_index": 4
+    },
+    {
+      "id": "p8",
+      "subject": "October-born children",
+      "relation": "were",
+      "object": "almost as fit",
+      "concepts_used": [
+        "October-born children",
+        "fitness measures"
+      ],
+      "core": true,
+      "sentence_index": 5
+    },
+    {
+      "id": "p9",
+      "subject": "December-born children",
+      "relation": "were",
+      "object": "close behind in fitness",
+      "concepts_used": [
+        "December-born children",
+        "fitness measures"
+      ],
+      "core": true,
+      "sentence_index": 5
+    }
+  ],
+  "relations": [
+    {
+      "source": "the results",
+      "target": "the research",
+      "type": "requires"
+    },
+    {
+      "source": "November-born children",
+      "target": "boys and girls",
+      "type": "part_of"
+    },
+    {
+      "source": "October-born children",
+      "target": "boys and girls",
+      "type": "part_of"
+    },
+    {
+      "source": "December-born children",
+      "target": "boys and girls",
+      "type": "part_of"
+    },
+    {
+      "source": "October-born children",
+      "target": "November-born children",
+      "type": "contrasts_with"
+    }
+  ]
+}

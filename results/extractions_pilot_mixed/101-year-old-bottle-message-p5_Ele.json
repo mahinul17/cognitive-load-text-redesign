@@ -1,0 +1,275 @@
+{
+  "concepts": [
+    {
+      "name": "Erdmann",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "grandfather",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "writer",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "open-mindedness",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "freedom",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "respect",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "traveling",
+      "first_sentence": 3,
+      "is_technical": false
+    },
+    {
+      "name": "roots",
+      "first_sentence": 4,
+      "is_technical": false
+    },
+    {
+      "name": "culture",
+      "first_sentence": 5,
+      "is_technical": false
+    },
+    {
+      "name": "bottled message",
+      "first_sentence": 7,
+      "is_technical": false
+    },
+    {
+      "name": "throwing bottles into the sea",
+      "first_sentence": 7,
+      "is_technical": false
+    },
+    {
+      "name": "sea",
+      "first_sentence": 7,
+      "is_technical": false
+    },
+    {
+      "name": "bottles and rubbish",
+      "first_sentence": 8,
+      "is_technical": false
+    }
+  ],
+  "propositions": [
+    {
+      "id": "prop_0",
+      "subject": "Erdmann",
+      "relation": "knew very little about",
+      "object": "grandfather",
+      "concepts_used": [
+        "Erdmann",
+        "grandfather"
+      ],
+      "core": false,
+      "sentence_index": 0
+    },
+    {
+      "id": "prop_1",
+      "subject": "grandfather",
+      "relation": "was",
+      "object": "writer",
+      "concepts_used": [
+        "grandfather",
+        "writer"
+      ],
+      "core": true,
+      "sentence_index": 1
+    },
+    {
+      "id": "prop_2",
+      "subject": "grandfather",
+      "relation": "was",
+      "object": "open-mindedness",
+      "concepts_used": [
+        "grandfather",
+        "open-mindedness"
+      ],
+      "core": true,
+      "sentence_index": 2
+    },
+    {
+      "id": "prop_3",
+      "subject": "grandfather",
+      "relation": "believed in",
+      "object": "freedom",
+      "concepts_used": [
+        "grandfather",
+        "freedom"
+      ],
+      "core": false,
+      "sentence_index": 2
+    },
+    {
+      "id": "prop_4",
+      "subject": "grandfather",
+      "relation": "believed in",
+      "object": "respect",
+      "concepts_used": [
+        "grandfather",
+        "respect"
+      ],
+      "core": false,
+      "sentence_index": 2
+    },
+    {
+      "id": "prop_5",
+      "subject": "grandfather",
+      "relation": "engaged in",
+      "object": "traveling",
+      "concepts_used": [
+        "grandfather",
+        "traveling"
+      ],
+      "core": false,
+      "sentence_index": 3
+    },
+    {
+      "id": "prop_6",
+      "subject": "Erdmann",
+      "relation": "discovered her",
+      "object": "roots",
+      "concepts_used": [
+        "Erdmann",
+        "roots"
+      ],
+      "core": false,
+      "sentence_index": 4
+    },
+    {
+      "id": "prop_7",
+      "subject": "Erdmann",
+      "relation": "liked",
+      "object": "culture",
+      "concepts_used": [
+        "Erdmann",
+        "culture"
+      ],
+      "core": false,
+      "sentence_index": 5
+    },
+    {
+      "id": "prop_8",
+      "subject": "Erdmann",
+      "relation": "liked",
+      "object": "traveling",
+      "concepts_used": [
+        "Erdmann",
+        "traveling"
+      ],
+      "core": true,
+      "sentence_index": 5
+    },
+    {
+      "id": "prop_9",
+      "subject": "Erdmann",
+      "relation": "described herself as having",
+      "object": "open-mindedness",
+      "concepts_used": [
+        "Erdmann",
+        "open-mindedness"
+      ],
+      "core": true,
+      "sentence_index": 6
+    },
+    {
+      "id": "prop_10",
+      "subject": "Erdmann",
+      "relation": "received",
+      "object": "bottled message",
+      "concepts_used": [
+        "Erdmann",
+        "bottled message"
+      ],
+      "core": true,
+      "sentence_index": 7
+    },
+    {
+      "id": "prop_11",
+      "subject": "grandfather",
+      "relation": "engaged in",
+      "object": "throwing bottles into the sea",
+      "concepts_used": [
+        "grandfather",
+        "throwing bottles into the sea"
+      ],
+      "core": true,
+      "sentence_index": 7
+    },
+    {
+      "id": "prop_12",
+      "subject": "Erdmann",
+      "relation": "hoped people would not engage in",
+      "object": "throwing bottles into the sea",
+      "concepts_used": [
+        "Erdmann",
+        "throwing bottles into the sea"
+      ],
+      "core": true,
+      "sentence_index": 7
+    },
+    {
+      "id": "prop_13",
+      "subject": "sea",
+      "relation": "is full of",
+      "object": "bottles and rubbish",
+      "concepts_used": [
+        "sea",
+        "bottles and rubbish"
+      ],
+      "core": true,
+      "sentence_index": 8
+    },
+    {
+      "id": "prop_14",
+      "subject": "Erdmann",
+      "relation": "advised against",
+      "object": "throwing bottles into the sea",
+      "concepts_used": [
+        "Erdmann",
+        "throwing bottles into the sea"
+      ],
+      "core": true,
+      "sentence_index": 8
+    }
+  ],
+  "relations": [
+    {
+      "source": "roots",
+      "target": "grandfather",
+      "type": "requires"
+    },
+    {
+      "source": "throwing bottles into the sea",
+      "target": "sea",
+      "type": "requires"
+    },
+    {
+      "source": "bottles and rubbish",
+      "target": "sea",
+      "type": "requires"
+    }
+  ],
+  "_meta": {
+    "paragraph_uid": "101-year-old-bottle-message-p5",
+    "difficulty_level": "Ele",
+    "n_words": 134,
+    "model": "gemini-3.8-flash",
+    "validation_problems": []
+  }
+}

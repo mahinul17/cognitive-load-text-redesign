@@ -1,0 +1,157 @@
+{
+  "concepts": [
+    {
+      "name": "polygraph",
+      "first_sentence": 0,
+      "is_technical": true
+    },
+    {
+      "name": "John Larson",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "William Marston",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "pulse, blood pressure, sweating and breathing",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "lying",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "movies",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "US Supreme Court",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "reliability",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "US National Academy of Scientists",
+      "first_sentence": 3,
+      "is_technical": false
+    }
+  ],
+  "propositions": [
+    {
+      "id": "prop1",
+      "subject": "polygraph",
+      "relation": "was created in 1921 by",
+      "object": "John Larson",
+      "concepts_used": [
+        "polygraph",
+        "John Larson"
+      ],
+      "core": false,
+      "sentence_index": 0
+    },
+    {
+      "id": "prop2",
+      "subject": "polygraph",
+      "relation": "was based on research by",
+      "object": "William Marston",
+      "concepts_used": [
+        "polygraph",
+        "William Marston"
+      ],
+      "core": false,
+      "sentence_index": 0
+    },
+    {
+      "id": "prop3",
+      "subject": "polygraph",
+      "relation": "records",
+      "object": "pulse, blood pressure, sweating and breathing",
+      "concepts_used": [
+        "polygraph",
+        "pulse, blood pressure, sweating and breathing"
+      ],
+      "core": true,
+      "sentence_index": 1
+    },
+    {
+      "id": "prop4",
+      "subject": "polygraph",
+      "relation": "detects",
+      "object": "lying",
+      "concepts_used": [
+        "polygraph",
+        "pulse, blood pressure, sweating and breathing",
+        "lying"
+      ],
+      "core": true,
+      "sentence_index": 1
+    },
+    {
+      "id": "prop5",
+      "subject": "polygraph",
+      "relation": "is always correct in",
+      "object": "movies",
+      "concepts_used": [
+        "polygraph",
+        "movies"
+      ],
+      "core": false,
+      "sentence_index": 2
+    },
+    {
+      "id": "prop6",
+      "subject": "US Supreme Court",
+      "relation": "decided there was no agreement on the reliability of",
+      "object": "polygraph",
+      "concepts_used": [
+        "US Supreme Court",
+        "reliability",
+        "polygraph"
+      ],
+      "core": true,
+      "sentence_index": 2
+    },
+    {
+      "id": "prop7",
+      "subject": "US National Academy of Scientists",
+      "relation": "asserted the same about the reliability of",
+      "object": "polygraph",
+      "concepts_used": [
+        "US National Academy of Scientists",
+        "reliability",
+        "polygraph"
+      ],
+      "core": true,
+      "sentence_index": 3
+    }
+  ],
+  "relations": [
+    {
+      "source": "reliability",
+      "target": "polygraph",
+      "type": "requires"
+    },
+    {
+      "source": "US National Academy of Scientists",
+      "target": "US Supreme Court",
+      "type": "requires"
+    }
+  ],
+  "_meta": {
+    "paragraph_uid": "a-new-form-of-lie-detector-test-p3",
+    "difficulty_level": "Ele",
+    "n_words": 72,
+    "model": "gemini-3.8-flash",
+    "validation_problems": []
+  }
+}

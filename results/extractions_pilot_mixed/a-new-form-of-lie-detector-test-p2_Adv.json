@@ -1,0 +1,207 @@
+{
+  "concepts": [
+    {
+      "name": "polygraph",
+      "first_sentence": 0,
+      "is_technical": true
+    },
+    {
+      "name": "US",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "Europe",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "reliability of the polygraph",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "new method",
+      "first_sentence": 2,
+      "is_technical": true
+    },
+    {
+      "name": "experiments",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "fidgeting",
+      "first_sentence": 3,
+      "is_technical": false
+    },
+    {
+      "name": "all-body motion suit",
+      "first_sentence": 3,
+      "is_technical": true
+    },
+    {
+      "name": "Ross Anderson",
+      "first_sentence": 4,
+      "is_technical": false
+    },
+    {
+      "name": "interviewer",
+      "first_sentence": 4,
+      "is_technical": false
+    },
+    {
+      "name": "reliability rating of over 70%",
+      "first_sentence": 5,
+      "is_technical": false
+    }
+  ],
+  "propositions": [
+    {
+      "id": "p1",
+      "subject": "polygraph",
+      "relation": "is widely used in",
+      "object": "US",
+      "concepts_used": [
+        "polygraph",
+        "US"
+      ],
+      "core": true,
+      "sentence_index": 0
+    },
+    {
+      "id": "p2",
+      "subject": "polygraph",
+      "relation": "is less popular in",
+      "object": "Europe",
+      "concepts_used": [
+        "polygraph",
+        "Europe"
+      ],
+      "core": true,
+      "sentence_index": 0
+    },
+    {
+      "id": "p3",
+      "subject": "scientific and legal communities",
+      "relation": "have skepticism about",
+      "object": "reliability of the polygraph",
+      "concepts_used": [
+        "reliability of the polygraph",
+        "polygraph"
+      ],
+      "core": true,
+      "sentence_index": 1
+    },
+    {
+      "id": "p4",
+      "subject": "new method",
+      "relation": "performed well in",
+      "object": "experiments",
+      "concepts_used": [
+        "new method",
+        "experiments"
+      ],
+      "core": true,
+      "sentence_index": 2
+    },
+    {
+      "id": "p5",
+      "subject": "liars",
+      "relation": "fidget",
+      "object": "more",
+      "concepts_used": [
+        "fidgeting"
+      ],
+      "core": true,
+      "sentence_index": 3
+    },
+    {
+      "id": "p6",
+      "subject": "all-body motion suit",
+      "relation": "will detect",
+      "object": "fidgeting",
+      "concepts_used": [
+        "all-body motion suit",
+        "fidgeting"
+      ],
+      "core": true,
+      "sentence_index": 3
+    },
+    {
+      "id": "p7",
+      "subject": "Ross Anderson",
+      "relation": "is a member of",
+      "object": "research team",
+      "concepts_used": [
+        "Ross Anderson"
+      ],
+      "core": false,
+      "sentence_index": 4
+    },
+    {
+      "id": "p8",
+      "subject": "interviewer",
+      "relation": "tells truth from lies",
+      "object": "only slightly better than random",
+      "concepts_used": [
+        "interviewer"
+      ],
+      "core": false,
+      "sentence_index": 4
+    },
+    {
+      "id": "p9",
+      "subject": "new method",
+      "relation": "achieved",
+      "object": "reliability rating of over 70%",
+      "concepts_used": [
+        "new method",
+        "reliability rating of over 70%"
+      ],
+      "core": true,
+      "sentence_index": 5
+    },
+    {
+      "id": "p10",
+      "subject": "new method",
+      "relation": "can measure",
+      "object": "fidgeting robustly",
+      "concepts_used": [
+        "new method",
+        "fidgeting"
+      ],
+      "core": true,
+      "sentence_index": 7
+    }
+  ],
+  "relations": [
+    {
+      "source": "reliability of the polygraph",
+      "target": "polygraph",
+      "type": "requires"
+    },
+    {
+      "source": "new method",
+      "target": "polygraph",
+      "type": "contrasts_with"
+    },
+    {
+      "source": "all-body motion suit",
+      "target": "new method",
+      "type": "part_of"
+    },
+    {
+      "source": "reliability rating of over 70%",
+      "target": "new method",
+      "type": "requires"
+    }
+  ],
+  "_meta": {
+    "paragraph_uid": "a-new-form-of-lie-detector-test-p2",
+    "difficulty_level": "Adv",
+    "n_words": 159,
+    "model": "gemini-3.8-flash",
+    "validation_problems": []
+  }
+}

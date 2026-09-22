@@ -1,0 +1,152 @@
+{
+  "concepts": [
+    {
+      "name": "Carle",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "removal men",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "France",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "household items",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "food",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "foreign-made clothes",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "French-produced clothes",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "the experiment",
+      "first_sentence": 3,
+      "is_technical": false
+    }
+  ],
+  "propositions": [
+    {
+      "id": "p1",
+      "subject": "removal men",
+      "relation": "left bare home of",
+      "object": "Carle",
+      "concepts_used": [
+        "removal men",
+        "Carle"
+      ],
+      "core": true,
+      "sentence_index": 0
+    },
+    {
+      "id": "p2",
+      "subject": "Carle",
+      "relation": "lacked French-made",
+      "object": "household items",
+      "concepts_used": [
+        "Carle",
+        "household items",
+        "France"
+      ],
+      "core": false,
+      "sentence_index": 1
+    },
+    {
+      "id": "p3",
+      "subject": "Carle",
+      "relation": "chilled on window ledge",
+      "object": "food",
+      "concepts_used": [
+        "Carle",
+        "food"
+      ],
+      "core": false,
+      "sentence_index": 1
+    },
+    {
+      "id": "p4",
+      "subject": "foreign-made clothes",
+      "relation": "were replaced with",
+      "object": "French-produced clothes",
+      "concepts_used": [
+        "Carle",
+        "foreign-made clothes",
+        "French-produced clothes"
+      ],
+      "core": true,
+      "sentence_index": 2
+    },
+    {
+      "id": "p5",
+      "subject": "French-produced clothes",
+      "relation": "are not all produced in",
+      "object": "France",
+      "concepts_used": [
+        "French-produced clothes",
+        "France"
+      ],
+      "core": false,
+      "sentence_index": 2
+    },
+    {
+      "id": "p6",
+      "subject": "Carle",
+      "relation": "scoured for French products during",
+      "object": "the experiment",
+      "concepts_used": [
+        "Carle",
+        "the experiment",
+        "France"
+      ],
+      "core": true,
+      "sentence_index": 3
+    },
+    {
+      "id": "p7",
+      "subject": "Carle",
+      "relation": "used French-made",
+      "object": "household items",
+      "concepts_used": [
+        "Carle",
+        "household items",
+        "France",
+        "food"
+      ],
+      "core": false,
+      "sentence_index": 3
+    }
+  ],
+  "relations": [
+    {
+      "source": "French-produced clothes",
+      "target": "foreign-made clothes",
+      "type": "contrasts_with"
+    },
+    {
+      "source": "foreign-made clothes",
+      "target": "Carle",
+      "type": "requires"
+    },
+    {
+      "source": "the experiment",
+      "target": "Carle",
+      "type": "requires"
+    }
+  ]
+}

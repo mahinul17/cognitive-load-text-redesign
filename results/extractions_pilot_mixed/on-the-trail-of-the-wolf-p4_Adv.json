@@ -1,0 +1,132 @@
+{
+  "concepts": [
+    {
+      "name": "Polish government",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "compensation",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "livestock",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "wolves",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "Myslajek",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "farmers",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "electric fences",
+      "first_sentence": 1,
+      "is_technical": true
+    },
+    {
+      "name": "deterrents",
+      "first_sentence": 2,
+      "is_technical": true
+    },
+    {
+      "name": "red flags",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "Tatra Mountain Sheepdog bark",
+      "first_sentence": 2,
+      "is_technical": false
+    }
+  ],
+  "propositions": [
+    {
+      "id": "p1",
+      "subject": "Polish government",
+      "relation": "pays compensation for",
+      "object": "livestock killed by wolves",
+      "concepts_used": [
+        "Polish government",
+        "compensation",
+        "livestock",
+        "wolves"
+      ],
+      "core": false,
+      "sentence_index": 0
+    },
+    {
+      "id": "p2",
+      "subject": "Myslajek",
+      "relation": "advises on erecting",
+      "object": "electric fences",
+      "concepts_used": [
+        "Myslajek",
+        "farmers",
+        "electric fences"
+      ],
+      "core": true,
+      "sentence_index": 1
+    },
+    {
+      "id": "p3",
+      "subject": "Myslajek",
+      "relation": "helped revive use of",
+      "object": "two deterrents",
+      "concepts_used": [
+        "Myslajek",
+        "deterrents"
+      ],
+      "core": true,
+      "sentence_index": 2
+    },
+    {
+      "id": "p4",
+      "subject": "wolves",
+      "relation": "find scary",
+      "object": "deterrents",
+      "concepts_used": [
+        "wolves",
+        "deterrents"
+      ],
+      "core": false,
+      "sentence_index": 2
+    },
+    {
+      "id": "p5",
+      "subject": "deterrents",
+      "relation": "consist of",
+      "object": "red flags and Tatra Mountain Sheepdog bark",
+      "concepts_used": [
+        "deterrents",
+        "red flags",
+        "Tatra Mountain Sheepdog bark"
+      ],
+      "core": false,
+      "sentence_index": 2
+    }
+  ],
+  "relations": [
+    {
+      "source": "red flags",
+      "target": "deterrents",
+      "type": "part_of"
+    },
+    {
+      "source": "Tatra Mountain Sheepdog bark",
+      "target": "deterrents",
+      "type": "part_of"
+    }
+  ]
+}

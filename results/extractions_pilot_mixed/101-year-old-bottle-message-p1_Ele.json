@@ -1,0 +1,174 @@
+{
+  "concepts": [
+    {
+      "name": "angela erdmann",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "grandfather",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "1946",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "message in a bottle",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "Baltic Sea",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "world's oldest message in a bottle",
+      "first_sentence": 3,
+      "is_technical": false
+    },
+    {
+      "name": "museum",
+      "first_sentence": 4,
+      "is_technical": false
+    },
+    {
+      "name": "Germany",
+      "first_sentence": 4,
+      "is_technical": false
+    }
+  ],
+  "propositions": [
+    {
+      "id": "p1",
+      "subject": "angela erdmann",
+      "relation": "never knew",
+      "object": "grandfather",
+      "concepts_used": [
+        "angela erdmann",
+        "grandfather"
+      ],
+      "core": true,
+      "sentence_index": 0
+    },
+    {
+      "id": "p2",
+      "subject": "grandfather",
+      "relation": "died in",
+      "object": "1946",
+      "concepts_used": [
+        "grandfather",
+        "1946"
+      ],
+      "core": false,
+      "sentence_index": 1
+    },
+    {
+      "id": "p3",
+      "subject": "angela erdmann",
+      "relation": "received",
+      "object": "message in a bottle",
+      "concepts_used": [
+        "angela erdmann",
+        "message in a bottle"
+      ],
+      "core": true,
+      "sentence_index": 2
+    },
+    {
+      "id": "p4",
+      "subject": "grandfather",
+      "relation": "threw",
+      "object": "message in a bottle",
+      "concepts_used": [
+        "grandfather",
+        "message in a bottle"
+      ],
+      "core": true,
+      "sentence_index": 2
+    },
+    {
+      "id": "p5",
+      "subject": "message in a bottle",
+      "relation": "was thrown into",
+      "object": "Baltic Sea",
+      "concepts_used": [
+        "message in a bottle",
+        "Baltic Sea"
+      ],
+      "core": false,
+      "sentence_index": 2
+    },
+    {
+      "id": "p6",
+      "subject": "message in a bottle",
+      "relation": "is possibly",
+      "object": "world's oldest message in a bottle",
+      "concepts_used": [
+        "message in a bottle",
+        "world's oldest message in a bottle"
+      ],
+      "core": true,
+      "sentence_index": 3
+    },
+    {
+      "id": "p7",
+      "subject": "museum",
+      "relation": "presented",
+      "object": "message in a bottle",
+      "concepts_used": [
+        "museum",
+        "message in a bottle",
+        "angela erdmann"
+      ],
+      "core": true,
+      "sentence_index": 4
+    },
+    {
+      "id": "p8",
+      "subject": "museum",
+      "relation": "is exhibiting",
+      "object": "message in a bottle",
+      "concepts_used": [
+        "museum",
+        "message in a bottle"
+      ],
+      "core": false,
+      "sentence_index": 4
+    },
+    {
+      "id": "p9",
+      "subject": "museum",
+      "relation": "is in",
+      "object": "Germany",
+      "concepts_used": [
+        "museum",
+        "Germany"
+      ],
+      "core": false,
+      "sentence_index": 4
+    }
+  ],
+  "relations": [
+    {
+      "source": "grandfather",
+      "target": "angela erdmann",
+      "type": "requires"
+    },
+    {
+      "source": "world's oldest message in a bottle",
+      "target": "message in a bottle",
+      "type": "requires"
+    }
+  ],
+  "_meta": {
+    "paragraph_uid": "101-year-old-bottle-message-p1",
+    "difficulty_level": "Ele",
+    "n_words": 71,
+    "model": "gemini-3.8-flash",
+    "validation_problems": []
+  }
+}

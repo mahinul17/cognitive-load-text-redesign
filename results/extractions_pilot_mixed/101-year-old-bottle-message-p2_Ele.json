@@ -1,0 +1,172 @@
+{
+  "concepts": [
+    {
+      "name": "Angela Erdmann",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "the bottle",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "the visitor",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "grandfather",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "the letter",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "Berlin",
+      "first_sentence": 3,
+      "is_technical": false
+    },
+    {
+      "name": "museum",
+      "first_sentence": 3,
+      "is_technical": false
+    },
+    {
+      "name": "Hamburg",
+      "first_sentence": 3,
+      "is_technical": false
+    }
+  ],
+  "propositions": [
+    {
+      "id": "prop_0_1",
+      "subject": "Angela Erdmann",
+      "relation": "described finding out about",
+      "object": "the bottle",
+      "concepts_used": [
+        "Angela Erdmann",
+        "the bottle"
+      ],
+      "core": true,
+      "sentence_index": 0
+    },
+    {
+      "id": "prop_1_1",
+      "subject": "the visitor",
+      "relation": "came to the door of",
+      "object": "Angela Erdmann",
+      "concepts_used": [
+        "the visitor",
+        "Angela Erdmann"
+      ],
+      "core": false,
+      "sentence_index": 1
+    },
+    {
+      "id": "prop_1_2",
+      "subject": "the visitor",
+      "relation": "told",
+      "object": "Angela Erdmann that he had post from her grandfather",
+      "concepts_used": [
+        "the visitor",
+        "Angela Erdmann",
+        "grandfather",
+        "the letter"
+      ],
+      "core": true,
+      "sentence_index": 1
+    },
+    {
+      "id": "prop_2_1",
+      "subject": "the visitor",
+      "relation": "told",
+      "object": "Angela Erdmann that someone found a message in a bottle",
+      "concepts_used": [
+        "the visitor",
+        "Angela Erdmann",
+        "the bottle"
+      ],
+      "core": true,
+      "sentence_index": 2
+    },
+    {
+      "id": "prop_2_2",
+      "subject": "the visitor",
+      "relation": "told",
+      "object": "Angela Erdmann that her grandfather's name was on the card",
+      "concepts_used": [
+        "the visitor",
+        "Angela Erdmann",
+        "grandfather",
+        "the letter"
+      ],
+      "core": true,
+      "sentence_index": 2
+    },
+    {
+      "id": "prop_3_1",
+      "subject": "the visitor",
+      "relation": "was",
+      "object": "a family-tree researcher",
+      "concepts_used": [
+        "the visitor"
+      ],
+      "core": false,
+      "sentence_index": 3
+    },
+    {
+      "id": "prop_3_2",
+      "subject": "the visitor",
+      "relation": "found",
+      "object": "Angela Erdmann in Berlin",
+      "concepts_used": [
+        "the visitor",
+        "Angela Erdmann",
+        "Berlin"
+      ],
+      "core": false,
+      "sentence_index": 3
+    },
+    {
+      "id": "prop_3_3",
+      "subject": "someone",
+      "relation": "gave",
+      "object": "the letter to a museum in Hamburg",
+      "concepts_used": [
+        "the letter",
+        "museum",
+        "Hamburg"
+      ],
+      "core": true,
+      "sentence_index": 3
+    }
+  ],
+  "relations": [
+    {
+      "source": "the visitor",
+      "target": "Angela Erdmann",
+      "type": "requires"
+    },
+    {
+      "source": "grandfather",
+      "target": "Angela Erdmann",
+      "type": "requires"
+    },
+    {
+      "source": "the letter",
+      "target": "the bottle",
+      "type": "requires"
+    }
+  ],
+  "_meta": {
+    "paragraph_uid": "101-year-old-bottle-message-p2",
+    "difficulty_level": "Ele",
+    "n_words": 80,
+    "model": "gemini-3.8-flash",
+    "validation_problems": []
+  }
+}

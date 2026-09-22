@@ -1,0 +1,12 @@
+paragraph_uid,difficulty_level,n_words,n_concepts,n_propositions,n_core,n_relations,relations_per_concept,mean_concepts_per_proposition,concepts_per_100_words,n_validation_problems,model,file
+101-year-old-bottle-message-p1,Adv,71,6,13,2,1,0.17,1.92,8.5,0,gemini-2.5-flash,101-year-old-bottle-message-p1_Adv.json
+101-year-old-bottle-message-p1,Ele,71,7,13,6,2,0.29,2.0,9.9,0,gemini-2.5-flash,101-year-old-bottle-message-p1_Ele.json
+101-year-old-bottle-message-p2,Adv,90,13,14,6,4,0.31,2.57,14.4,0,gemini-2.5-flash,101-year-old-bottle-message-p2_Adv.json
+101-year-old-bottle-message-p2,Ele,80,10,13,9,1,0.1,2.15,12.5,0,gemini-2.5-flash,101-year-old-bottle-message-p2_Ele.json
+101-year-old-bottle-message-p3,Ele,82,13,16,4,4,0.31,2.06,15.9,0,gemini-2.5-flash,101-year-old-bottle-message-p3_Ele.json
+101-year-old-bottle-message-p6,Adv,85,9,9,6,1,0.11,2.11,10.6,0,gemini-2.5-flash,101-year-old-bottle-message-p6_Adv.json
+a-new-form-of-lie-detector-test-p2,Adv,159,15,15,12,10,0.67,2.13,9.4,3,gemini-2.5-flash,a-new-form-of-lie-detector-test-p2_Adv.json
+a-new-form-of-lie-detector-test-p3,Adv,72,12,15,5,5,0.42,2.0,16.7,0,gemini-2.5-flash,a-new-form-of-lie-detector-test-p3_Adv.json
+a-new-form-of-lie-detector-test-p3,Ele,72,10,8,6,1,0.1,2.25,13.9,0,gemini-2.5-flash,a-new-form-of-lie-detector-test-p3_Ele.json
+a-new-form-of-lie-detector-test-p4,Adv,101,13,17,5,5,0.38,2.06,12.9,0,gemini-2.5-flash,a-new-form-of-lie-detector-test-p4_Adv.json
+a-new-form-of-lie-detector-test-p4,Ele,82,10,19,10,2,0.2,1.89,12.2,0,gemini-2.5-flash,a-new-form-of-lie-detector-test-p4_Ele.json

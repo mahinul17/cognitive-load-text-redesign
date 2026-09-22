@@ -1,0 +1,234 @@
+{
+  "concepts": [
+    {
+      "name": "exporting energy to Europe",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "interconnectors",
+      "first_sentence": 0,
+      "is_technical": true
+    },
+    {
+      "name": "Maha el-Kadiri",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "Spain",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "solar projects",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "France",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "Morocco",
+      "first_sentence": 3,
+      "is_technical": false
+    },
+    {
+      "name": "resource independence",
+      "first_sentence": 3,
+      "is_technical": false
+    },
+    {
+      "name": "removal of salt from sea water",
+      "first_sentence": 4,
+      "is_technical": true
+    },
+    {
+      "name": "drought",
+      "first_sentence": 4,
+      "is_technical": false
+    },
+    {
+      "name": "climate warming",
+      "first_sentence": 4,
+      "is_technical": false
+    },
+    {
+      "name": "Morocco's renewable energy program",
+      "first_sentence": 5,
+      "is_technical": false
+    }
+  ],
+  "propositions": [
+    {
+      "id": "prop_0",
+      "subject": "Maha el-Kadiri",
+      "relation": "stated that",
+      "object": "exporting energy to Europe is possible",
+      "concepts_used": [
+        "Maha el-Kadiri",
+        "exporting energy to Europe"
+      ],
+      "core": false,
+      "sentence_index": 0
+    },
+    {
+      "id": "prop_1",
+      "subject": "exporting energy to Europe",
+      "relation": "requires building",
+      "object": "interconnectors",
+      "concepts_used": [
+        "exporting energy to Europe",
+        "interconnectors"
+      ],
+      "core": true,
+      "sentence_index": 0
+    },
+    {
+      "id": "prop_2",
+      "subject": "interconnectors",
+      "relation": "do not yet",
+      "object": "exist",
+      "concepts_used": [
+        "interconnectors"
+      ],
+      "core": true,
+      "sentence_index": 0
+    },
+    {
+      "id": "prop_3",
+      "subject": "new interconnectors",
+      "relation": "must not go through",
+      "object": "Spain",
+      "concepts_used": [
+        "interconnectors",
+        "Spain"
+      ],
+      "core": true,
+      "sentence_index": 1
+    },
+    {
+      "id": "prop_4",
+      "subject": "Spain",
+      "relation": "prohibited",
+      "object": "new solar projects",
+      "concepts_used": [
+        "Spain",
+        "solar projects"
+      ],
+      "core": false,
+      "sentence_index": 2
+    },
+    {
+      "id": "prop_5",
+      "subject": "Spain's prohibition",
+      "relation": "is due to lack of interconnectors to",
+      "object": "France",
+      "concepts_used": [
+        "Spain",
+        "interconnectors",
+        "France"
+      ],
+      "core": false,
+      "sentence_index": 2
+    },
+    {
+      "id": "prop_6",
+      "subject": "Morocco",
+      "relation": "focuses on using",
+      "object": "solar projects",
+      "concepts_used": [
+        "Morocco",
+        "solar projects"
+      ],
+      "core": true,
+      "sentence_index": 3
+    },
+    {
+      "id": "prop_7",
+      "subject": "Morocco's solar focus",
+      "relation": "aims to meet needs for",
+      "object": "resource independence",
+      "concepts_used": [
+        "Morocco",
+        "solar projects",
+        "resource independence"
+      ],
+      "core": true,
+      "sentence_index": 3
+    },
+    {
+      "id": "prop_8",
+      "subject": "resource independence",
+      "relation": "could include",
+      "object": "removal of salt from sea water",
+      "concepts_used": [
+        "resource independence",
+        "removal of salt from sea water"
+      ],
+      "core": false,
+      "sentence_index": 4
+    },
+    {
+      "id": "prop_9",
+      "subject": "Morocco",
+      "relation": "is hit by",
+      "object": "drought",
+      "concepts_used": [
+        "Morocco",
+        "drought"
+      ],
+      "core": false,
+      "sentence_index": 4
+    },
+    {
+      "id": "prop_10",
+      "subject": "climate warming",
+      "relation": "causes",
+      "object": "drought",
+      "concepts_used": [
+        "climate warming",
+        "drought"
+      ],
+      "core": false,
+      "sentence_index": 4
+    },
+    {
+      "id": "prop_11",
+      "subject": "Morocco's renewable energy program",
+      "relation": "is the most advanced in",
+      "object": "Middle East and North African region",
+      "concepts_used": [
+        "Morocco's renewable energy program"
+      ],
+      "core": true,
+      "sentence_index": 5
+    },
+    {
+      "id": "prop_12",
+      "subject": "Maha el-Kadiri",
+      "relation": "stated Morocco is at avant-garde of",
+      "object": "solar projects",
+      "concepts_used": [
+        "Maha el-Kadiri",
+        "solar projects"
+      ],
+      "core": false,
+      "sentence_index": 6
+    }
+  ],
+  "relations": [
+    {
+      "source": "climate warming",
+      "target": "drought",
+      "type": "causes"
+    },
+    {
+      "source": "removal of salt from sea water",
+      "target": "resource independence",
+      "type": "requires"
+    }
+  ]
+}

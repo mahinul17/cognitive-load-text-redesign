@@ -1,0 +1,240 @@
+{
+  "concepts": [
+    {
+      "name": "Richard Platz",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "Erdmann",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "the bottle",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "the sea",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "1913",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "the postcard",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "the finder",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "two stamps",
+      "first_sentence": 3,
+      "is_technical": false
+    },
+    {
+      "name": "101 years",
+      "first_sentence": 4,
+      "is_technical": false
+    }
+  ],
+  "propositions": [
+    {
+      "id": "p1",
+      "subject": "Richard Platz",
+      "relation": "is the grandfather of",
+      "object": "Erdmann",
+      "concepts_used": [
+        "Richard Platz",
+        "Erdmann"
+      ],
+      "core": true,
+      "sentence_index": 0
+    },
+    {
+      "id": "p2",
+      "subject": "Richard Platz",
+      "relation": "threw",
+      "object": "the bottle",
+      "concepts_used": [
+        "Richard Platz",
+        "the bottle"
+      ],
+      "core": true,
+      "sentence_index": 0
+    },
+    {
+      "id": "p3",
+      "subject": "the bottle",
+      "relation": "was thrown into",
+      "object": "the sea",
+      "concepts_used": [
+        "the bottle",
+        "the sea"
+      ],
+      "core": false,
+      "sentence_index": 0
+    },
+    {
+      "id": "p4",
+      "subject": "Richard Platz",
+      "relation": "threw the bottle in",
+      "object": "1913",
+      "concepts_used": [
+        "Richard Platz",
+        "the bottle",
+        "1913"
+      ],
+      "core": true,
+      "sentence_index": 0
+    },
+    {
+      "id": "p5",
+      "subject": "Richard Platz",
+      "relation": "was age",
+      "object": "20 years old",
+      "concepts_used": [
+        "Richard Platz"
+      ],
+      "core": false,
+      "sentence_index": 1
+    },
+    {
+      "id": "p6",
+      "subject": "the postcard",
+      "relation": "was mostly",
+      "object": "indecipherable",
+      "concepts_used": [
+        "the postcard"
+      ],
+      "core": false,
+      "sentence_index": 2
+    },
+    {
+      "id": "p7",
+      "subject": "Richard Platz",
+      "relation": "requested the note be sent to",
+      "object": "his home address",
+      "concepts_used": [
+        "Richard Platz",
+        "the postcard"
+      ],
+      "core": false,
+      "sentence_index": 2
+    },
+    {
+      "id": "p8",
+      "subject": "the finder",
+      "relation": "to send",
+      "object": "the postcard",
+      "concepts_used": [
+        "the finder",
+        "the postcard"
+      ],
+      "core": false,
+      "sentence_index": 2
+    },
+    {
+      "id": "p9",
+      "subject": "Richard Platz",
+      "relation": "included",
+      "object": "two stamps",
+      "concepts_used": [
+        "Richard Platz",
+        "two stamps"
+      ],
+      "core": false,
+      "sentence_index": 3
+    },
+    {
+      "id": "p10",
+      "subject": "two stamps",
+      "relation": "were in",
+      "object": "the bottle",
+      "concepts_used": [
+        "two stamps",
+        "the bottle"
+      ],
+      "core": false,
+      "sentence_index": 3
+    },
+    {
+      "id": "p11",
+      "subject": "Richard Platz",
+      "relation": "did not think it would take",
+      "object": "101 years",
+      "concepts_used": [
+        "Richard Platz",
+        "101 years"
+      ],
+      "core": true,
+      "sentence_index": 4
+    },
+    {
+      "id": "p12",
+      "subject": "Erdmann",
+      "relation": "was moved by",
+      "object": "the postcard",
+      "concepts_used": [
+        "Erdmann",
+        "the postcard"
+      ],
+      "core": true,
+      "sentence_index": 5
+    },
+    {
+      "id": "p13",
+      "subject": "Erdmann",
+      "relation": "did not know",
+      "object": "Richard Platz",
+      "concepts_used": [
+        "Erdmann",
+        "Richard Platz"
+      ],
+      "core": false,
+      "sentence_index": 5
+    }
+  ],
+  "relations": [
+    {
+      "source": "Richard Platz",
+      "target": "Erdmann",
+      "type": "requires"
+    },
+    {
+      "source": "two stamps",
+      "target": "1913",
+      "type": "requires"
+    },
+    {
+      "source": "101 years",
+      "target": "1913",
+      "type": "requires"
+    },
+    {
+      "source": "the postcard",
+      "target": "the bottle",
+      "type": "requires"
+    },
+    {
+      "source": "the finder",
+      "target": "the bottle",
+      "type": "requires"
+    }
+  ],
+  "_meta": {
+    "paragraph_uid": "101-year-old-bottle-message-p4",
+    "difficulty_level": "Adv",
+    "n_words": 134,
+    "model": "gemini-3.8-flash",
+    "validation_problems": []
+  }
+}

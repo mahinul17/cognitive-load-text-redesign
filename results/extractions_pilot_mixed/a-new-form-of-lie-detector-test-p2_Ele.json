@@ -1,0 +1,163 @@
+{
+  "concepts": [
+    {
+      "name": "polygraph",
+      "first_sentence": 0,
+      "is_technical": true
+    },
+    {
+      "name": "new method",
+      "first_sentence": 2,
+      "is_technical": true
+    },
+    {
+      "name": "reliability",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "fidgeting",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "Ross Anderson",
+      "first_sentence": 5,
+      "is_technical": false
+    }
+  ],
+  "propositions": [
+    {
+      "id": "prop_0",
+      "subject": "polygraph",
+      "relation": "is often used in",
+      "object": "US criminal cases, the FBI, and the CIA",
+      "concepts_used": [
+        "polygraph"
+      ],
+      "core": true,
+      "sentence_index": 0
+    },
+    {
+      "id": "prop_1",
+      "subject": "polygraph",
+      "relation": "is much less popular in",
+      "object": "Europe",
+      "concepts_used": [
+        "polygraph"
+      ],
+      "core": false,
+      "sentence_index": 0
+    },
+    {
+      "id": "prop_2",
+      "subject": "many people",
+      "relation": "do not believe is reliable",
+      "object": "polygraph",
+      "concepts_used": [
+        "polygraph",
+        "reliability"
+      ],
+      "core": false,
+      "sentence_index": 1
+    },
+    {
+      "id": "prop_3",
+      "subject": "new method",
+      "relation": "is based on the idea that liars do",
+      "object": "fidgeting",
+      "concepts_used": [
+        "new method",
+        "fidgeting"
+      ],
+      "core": true,
+      "sentence_index": 2
+    },
+    {
+      "id": "prop_4",
+      "subject": "new method",
+      "relation": "uses an all-body motion suit to record",
+      "object": "fidgeting",
+      "concepts_used": [
+        "new method",
+        "fidgeting"
+      ],
+      "core": true,
+      "sentence_index": 2
+    },
+    {
+      "id": "prop_5",
+      "subject": "new method",
+      "relation": "is over 70% of",
+      "object": "reliability",
+      "concepts_used": [
+        "new method",
+        "reliability"
+      ],
+      "core": true,
+      "sentence_index": 3
+    },
+    {
+      "id": "prop_6",
+      "subject": "polygraph",
+      "relation": "is only 55% of",
+      "object": "reliability",
+      "concepts_used": [
+        "polygraph",
+        "reliability"
+      ],
+      "core": true,
+      "sentence_index": 3
+    },
+    {
+      "id": "prop_7",
+      "subject": "new method",
+      "relation": "had a success rate of more than 80% in",
+      "object": "some tests",
+      "concepts_used": [
+        "new method",
+        "reliability"
+      ],
+      "core": false,
+      "sentence_index": 4
+    },
+    {
+      "id": "prop_8",
+      "subject": "Ross Anderson",
+      "relation": "stated that guilty people do",
+      "object": "fidgeting",
+      "concepts_used": [
+        "Ross Anderson",
+        "fidgeting"
+      ],
+      "core": false,
+      "sentence_index": 5
+    },
+    {
+      "id": "prop_9",
+      "subject": "Ross Anderson",
+      "relation": "stated that they can now measure",
+      "object": "fidgeting",
+      "concepts_used": [
+        "Ross Anderson",
+        "fidgeting"
+      ],
+      "core": false,
+      "sentence_index": 5
+    }
+  ],
+  "relations": [
+    {
+      "source": "new method",
+      "target": "polygraph",
+      "type": "contrasts_with"
+    }
+  ],
+  "_meta": {
+    "paragraph_uid": "a-new-form-of-lie-detector-test-p2",
+    "difficulty_level": "Ele",
+    "n_words": 111,
+    "model": "gemini-3.8-flash",
+    "validation_problems": []
+  }
+}

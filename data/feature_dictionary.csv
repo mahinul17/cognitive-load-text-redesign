@@ -1,0 +1,15 @@
+feature,family,direction,description
+concept_density,intrinsic,1,Distinct concepts (noun-phrase heads and named entities) per 100 words
+concept_novelty,intrinsic,1,Distinct concepts divided by concept mentions: how much of the text introduces something new rather than returning to a known element
+entity_density,intrinsic,1,"Named entities (people, organisations, places, etc.) per 100 words"
+quantity_density,intrinsic,1,"Numbers, percentages, amounts, dates and times per 100 words"
+concept_interactivity,intrinsic,1,"Mean degree of the concept co-occurrence graph, linking concepts that occur within 15 words of each other regardless of sentence boundaries: how many other elements each concept must be related to"
+mean_sentence_length,extraneous,1,Words per sentence (segmenting)
+long_sentence_share,extraneous,1,Share of sentences longer than 30 words (segmenting)
+mean_dependency_distance,extraneous,1,Mean linear distance between syntactically related words: how long an element must be held before it can be integrated
+embedding_depth,extraneous,1,Mean maximum depth of the syntactic tree per sentence
+clause_density,extraneous,1,Clauses per sentence (segmenting)
+cohesion_gap,extraneous,1,Share of adjacent sentence pairs linked neither by a shared concept nor by a third-person pronoun: gaps the reader must bridge by inference (split attention within the text)
+connective_density,extraneous,-1,"Explicit connectives (because, however, then, for example...) per 100 words; more signalling means LESS extraneous load (signalling)"
+interruption_density,extraneous,1,"Appositives, parentheses and dashes per 100 words: asides interrupting the main line (coherence)"
+pronoun_density,extraneous,0,"Third-person and demonstrative pronouns per 100 words. Reported but kept out of the index: pronouns both add resolution demands and avoid repetition, so their direction is not fixed by theory"

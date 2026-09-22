@@ -1,0 +1,166 @@
+{
+  "concepts": [
+    {
+      "name": "brown beer bottle",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "Konrad Fischer",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "Baltic Sea",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "bottled message",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "Holger von Neuhoff",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "the museum",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "older documents",
+      "first_sentence": 2,
+      "is_technical": false
+    }
+  ],
+  "propositions": [
+    {
+      "id": "prop_1",
+      "subject": "brown beer bottle",
+      "relation": "was in water for",
+      "object": "101 years",
+      "concepts_used": [
+        "brown beer bottle"
+      ],
+      "core": true,
+      "sentence_index": 0
+    },
+    {
+      "id": "prop_2",
+      "subject": "Konrad Fischer",
+      "relation": "found",
+      "object": "brown beer bottle",
+      "concepts_used": [
+        "Konrad Fischer",
+        "brown beer bottle"
+      ],
+      "core": true,
+      "sentence_index": 0
+    },
+    {
+      "id": "prop_3",
+      "subject": "Konrad Fischer",
+      "relation": "was in",
+      "object": "Baltic Sea",
+      "concepts_used": [
+        "Konrad Fischer",
+        "Baltic Sea"
+      ],
+      "core": false,
+      "sentence_index": 0
+    },
+    {
+      "id": "prop_4",
+      "subject": "Holger von Neuhoff",
+      "relation": "is curator at",
+      "object": "the museum",
+      "concepts_used": [
+        "Holger von Neuhoff",
+        "the museum"
+      ],
+      "core": false,
+      "sentence_index": 1
+    },
+    {
+      "id": "prop_5",
+      "subject": "bottled message",
+      "relation": "is oldest come across by",
+      "object": "Holger von Neuhoff",
+      "concepts_used": [
+        "bottled message",
+        "Holger von Neuhoff",
+        "brown beer bottle"
+      ],
+      "core": true,
+      "sentence_index": 1
+    },
+    {
+      "id": "prop_6",
+      "subject": "older documents",
+      "relation": "are in",
+      "object": "the museum",
+      "concepts_used": [
+        "older documents",
+        "the museum"
+      ],
+      "core": false,
+      "sentence_index": 2
+    },
+    {
+      "id": "prop_7",
+      "subject": "older documents",
+      "relation": "were found without",
+      "object": "brown beer bottle",
+      "concepts_used": [
+        "older documents",
+        "brown beer bottle"
+      ],
+      "core": false,
+      "sentence_index": 2
+    },
+    {
+      "id": "prop_8",
+      "subject": "bottled message",
+      "relation": "is oldest with bottle and document",
+      "object": "at the moment",
+      "concepts_used": [
+        "bottled message"
+      ],
+      "core": true,
+      "sentence_index": 3
+    },
+    {
+      "id": "prop_9",
+      "subject": "bottled message",
+      "relation": "is in",
+      "object": "extremely good condition",
+      "concepts_used": [
+        "bottled message"
+      ],
+      "core": false,
+      "sentence_index": 4
+    }
+  ],
+  "relations": [
+    {
+      "source": "bottled message",
+      "target": "brown beer bottle",
+      "type": "requires"
+    },
+    {
+      "source": "older documents",
+      "target": "bottled message",
+      "type": "contrasts_with"
+    }
+  ],
+  "_meta": {
+    "paragraph_uid": "101-year-old-bottle-message-p3",
+    "difficulty_level": "Adv",
+    "n_words": 100,
+    "model": "gemini-3.8-flash",
+    "validation_problems": []
+  }
+}

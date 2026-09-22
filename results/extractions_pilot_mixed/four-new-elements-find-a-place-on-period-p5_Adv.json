@@ -1,0 +1,165 @@
+{
+  "concepts": [
+    {
+      "name": "Japanese team",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "ununtrium",
+      "first_sentence": 0,
+      "is_technical": true
+    },
+    {
+      "name": "proposed names",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "Nishina Center",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "Polly Arnold",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "scientific models",
+      "first_sentence": 3,
+      "is_technical": true
+    },
+    {
+      "name": "radioactive decay",
+      "first_sentence": 3,
+      "is_technical": true
+    },
+    {
+      "name": "nuclear waste",
+      "first_sentence": 4,
+      "is_technical": false
+    },
+    {
+      "name": "technological advances",
+      "first_sentence": 5,
+      "is_technical": false
+    }
+  ],
+  "propositions": [
+    {
+      "id": "p1",
+      "subject": "Japanese team",
+      "relation": "is considering",
+      "object": "proposed names for ununtrium",
+      "concepts_used": [
+        "Japanese team",
+        "proposed names",
+        "ununtrium"
+      ],
+      "core": true,
+      "sentence_index": 0
+    },
+    {
+      "id": "p2",
+      "subject": "proposed names",
+      "relation": "are named after",
+      "object": "Nishina Center",
+      "concepts_used": [
+        "proposed names",
+        "Nishina Center"
+      ],
+      "core": false,
+      "sentence_index": 0
+    },
+    {
+      "id": "p3",
+      "subject": "ununtrium",
+      "relation": "was found at",
+      "object": "Nishina Center",
+      "concepts_used": [
+        "ununtrium",
+        "Nishina Center"
+      ],
+      "core": false,
+      "sentence_index": 0
+    },
+    {
+      "id": "p4",
+      "subject": "Polly Arnold",
+      "relation": "said",
+      "object": "Japanese team has been thinking about the names",
+      "concepts_used": [
+        "Polly Arnold",
+        "Japanese team",
+        "proposed names"
+      ],
+      "core": false,
+      "sentence_index": 1
+    },
+    {
+      "id": "p5",
+      "subject": "research on ununtrium",
+      "relation": "is",
+      "object": "painstaking work",
+      "concepts_used": [
+        "ununtrium"
+      ],
+      "core": false,
+      "sentence_index": 2
+    },
+    {
+      "id": "p6",
+      "subject": "trying to understand nature",
+      "relation": "helps with",
+      "object": "scientific models",
+      "concepts_used": [
+        "scientific models"
+      ],
+      "core": false,
+      "sentence_index": 3
+    },
+    {
+      "id": "p7",
+      "subject": "trying to understand nature",
+      "relation": "helps with understanding",
+      "object": "radioactive decay",
+      "concepts_used": [
+        "radioactive decay"
+      ],
+      "core": true,
+      "sentence_index": 3
+    },
+    {
+      "id": "p8",
+      "subject": "understanding radioactive decay",
+      "relation": "helps in dealing with",
+      "object": "nuclear waste",
+      "concepts_used": [
+        "radioactive decay",
+        "nuclear waste"
+      ],
+      "core": true,
+      "sentence_index": 4
+    },
+    {
+      "id": "p9",
+      "subject": "research on ununtrium",
+      "relation": "leads to",
+      "object": "technological advances",
+      "concepts_used": [
+        "ununtrium",
+        "technological advances"
+      ],
+      "core": false,
+      "sentence_index": 5
+    }
+  ],
+  "relations": [
+    {
+      "source": "proposed names",
+      "target": "ununtrium",
+      "type": "requires"
+    }
+  ]
+}

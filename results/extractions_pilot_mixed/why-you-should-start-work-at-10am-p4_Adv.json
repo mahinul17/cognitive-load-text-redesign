@@ -1,0 +1,187 @@
+{
+  "concepts": [
+    {
+      "name": "students",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "a later start",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "Kelley",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "the working day",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "natural rhythms",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "average sleep loss per night",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "people aged 14 to 24",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "people aged 24 to 30 or 35",
+      "first_sentence": 3,
+      "is_technical": false
+    },
+    {
+      "name": "age 55",
+      "first_sentence": 4,
+      "is_technical": false
+    },
+    {
+      "name": "10-year-olds",
+      "first_sentence": 5,
+      "is_technical": false
+    }
+  ],
+  "propositions": [
+    {
+      "id": "p0",
+      "subject": "students",
+      "relation": "would benefit from",
+      "object": "a later start",
+      "concepts_used": [
+        "students",
+        "a later start"
+      ],
+      "core": false,
+      "sentence_index": 0
+    },
+    {
+      "id": "p1",
+      "subject": "others besides students",
+      "relation": "would benefit from",
+      "object": "a later start",
+      "concepts_used": [
+        "students",
+        "a later start"
+      ],
+      "core": true,
+      "sentence_index": 0
+    },
+    {
+      "id": "p2",
+      "subject": "Kelley",
+      "relation": "says",
+      "object": "the working day should be more forgiving of natural rhythms",
+      "concepts_used": [
+        "Kelley",
+        "the working day",
+        "natural rhythms"
+      ],
+      "core": false,
+      "sentence_index": 1
+    },
+    {
+      "id": "p3",
+      "subject": "the working day",
+      "relation": "should be more forgiving of",
+      "object": "natural rhythms",
+      "concepts_used": [
+        "the working day",
+        "natural rhythms"
+      ],
+      "core": true,
+      "sentence_index": 1
+    },
+    {
+      "id": "p4",
+      "subject": "average sleep loss per night for people aged 14 to 24",
+      "relation": "is",
+      "object": "more than two hours",
+      "concepts_used": [
+        "Kelley",
+        "average sleep loss per night",
+        "people aged 14 to 24"
+      ],
+      "core": true,
+      "sentence_index": 2
+    },
+    {
+      "id": "p5",
+      "subject": "average sleep loss per night for people aged 24 to 30 or 35",
+      "relation": "is",
+      "object": "about an hour and a half",
+      "concepts_used": [
+        "average sleep loss per night",
+        "people aged 24 to 30 or 35"
+      ],
+      "core": true,
+      "sentence_index": 3
+    },
+    {
+      "id": "p6",
+      "subject": "average sleep loss per night",
+      "relation": "can continue up until",
+      "object": "age 55",
+      "concepts_used": [
+        "average sleep loss per night",
+        "age 55"
+      ],
+      "core": false,
+      "sentence_index": 4
+    },
+    {
+      "id": "p7",
+      "subject": "sleep",
+      "relation": "is in balance again at",
+      "object": "age 55",
+      "concepts_used": [
+        "age 55"
+      ],
+      "core": false,
+      "sentence_index": 4
+    },
+    {
+      "id": "p8",
+      "subject": "10-year-olds and 55-year-olds",
+      "relation": "wake and sleep naturally at",
+      "object": "the same time",
+      "concepts_used": [
+        "10-year-olds",
+        "age 55"
+      ],
+      "core": false,
+      "sentence_index": 5
+    }
+  ],
+  "relations": [
+    {
+      "source": "the working day",
+      "target": "a later start",
+      "type": "requires"
+    },
+    {
+      "source": "average sleep loss per night",
+      "target": "natural rhythms",
+      "type": "requires"
+    },
+    {
+      "source": "people aged 24 to 30 or 35",
+      "target": "people aged 14 to 24",
+      "type": "contrasts_with"
+    },
+    {
+      "source": "10-year-olds",
+      "target": "age 55",
+      "type": "contrasts_with"
+    }
+  ]
+}

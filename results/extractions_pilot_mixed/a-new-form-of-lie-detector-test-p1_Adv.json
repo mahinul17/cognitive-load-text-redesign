@@ -1,0 +1,194 @@
+{
+  "concepts": [
+    {
+      "name": "polygraphs",
+      "first_sentence": 0,
+      "is_technical": true
+    },
+    {
+      "name": "police and intelligence agencies",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "criminals, spies and traitors",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "the movies",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "researchers",
+      "first_sentence": 3,
+      "is_technical": false
+    },
+    {
+      "name": "new method",
+      "first_sentence": 3,
+      "is_technical": false
+    },
+    {
+      "name": "success rate",
+      "first_sentence": 3,
+      "is_technical": false
+    },
+    {
+      "name": "traditional signs of lying",
+      "first_sentence": 4,
+      "is_technical": false
+    },
+    {
+      "name": "full-body motions",
+      "first_sentence": 4,
+      "is_technical": false
+    },
+    {
+      "name": "guilty feelings",
+      "first_sentence": 4,
+      "is_technical": false
+    }
+  ],
+  "propositions": [
+    {
+      "id": "p1",
+      "subject": "police and intelligence agencies",
+      "relation": "rely on",
+      "object": "polygraphs",
+      "concepts_used": [
+        "police and intelligence agencies",
+        "polygraphs"
+      ],
+      "core": true,
+      "sentence_index": 0
+    },
+    {
+      "id": "p2",
+      "subject": "polygraphs",
+      "relation": "help convict",
+      "object": "criminals, spies and traitors",
+      "concepts_used": [
+        "polygraphs",
+        "criminals, spies and traitors"
+      ],
+      "core": false,
+      "sentence_index": 0
+    },
+    {
+      "id": "p3",
+      "subject": "the movies",
+      "relation": "depict",
+      "object": "polygraphs",
+      "concepts_used": [
+        "the movies",
+        "polygraphs"
+      ],
+      "core": false,
+      "sentence_index": 1
+    },
+    {
+      "id": "p4",
+      "subject": "polygraphs",
+      "relation": "could soon be",
+      "object": "defunct",
+      "concepts_used": [
+        "polygraphs"
+      ],
+      "core": true,
+      "sentence_index": 2
+    },
+    {
+      "id": "p5",
+      "subject": "researchers",
+      "relation": "developed",
+      "object": "new method",
+      "concepts_used": [
+        "researchers",
+        "new method"
+      ],
+      "core": true,
+      "sentence_index": 3
+    },
+    {
+      "id": "p6",
+      "subject": "new method",
+      "relation": "has",
+      "object": "success rate",
+      "concepts_used": [
+        "new method",
+        "success rate"
+      ],
+      "core": false,
+      "sentence_index": 3
+    },
+    {
+      "id": "p7",
+      "subject": "new method",
+      "relation": "could be used by",
+      "object": "police and intelligence agencies",
+      "concepts_used": [
+        "new method",
+        "police and intelligence agencies"
+      ],
+      "core": true,
+      "sentence_index": 3
+    },
+    {
+      "id": "p8",
+      "subject": "new method",
+      "relation": "monitors",
+      "object": "full-body motions",
+      "concepts_used": [
+        "new method",
+        "full-body motions"
+      ],
+      "core": true,
+      "sentence_index": 4
+    },
+    {
+      "id": "p9",
+      "subject": "full-body motions",
+      "relation": "indicate",
+      "object": "guilty feelings",
+      "concepts_used": [
+        "full-body motions",
+        "guilty feelings"
+      ],
+      "core": true,
+      "sentence_index": 4
+    },
+    {
+      "id": "p10",
+      "subject": "new method",
+      "relation": "does not rely on",
+      "object": "traditional signs of lying",
+      "concepts_used": [
+        "new method",
+        "traditional signs of lying"
+      ],
+      "core": false,
+      "sentence_index": 4
+    }
+  ],
+  "relations": [
+    {
+      "source": "new method",
+      "target": "polygraphs",
+      "type": "contrasts_with"
+    },
+    {
+      "source": "full-body motions",
+      "target": "traditional signs of lying",
+      "type": "contrasts_with"
+    }
+  ],
+  "_meta": {
+    "paragraph_uid": "a-new-form-of-lie-detector-test-p1",
+    "difficulty_level": "Adv",
+    "n_words": 129,
+    "model": "gemini-3.8-flash",
+    "validation_problems": []
+  }
+}

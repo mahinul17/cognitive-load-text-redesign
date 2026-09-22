@@ -1,0 +1,222 @@
+{
+  "concepts": [
+    {
+      "name": "Duran",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "Spain",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "charges",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "banks",
+      "first_sentence": 0,
+      "is_technical": false
+    },
+    {
+      "name": "prison",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "bail",
+      "first_sentence": 1,
+      "is_technical": false
+    },
+    {
+      "name": "trial",
+      "first_sentence": 2,
+      "is_technical": false
+    },
+    {
+      "name": "judicial system",
+      "first_sentence": 3,
+      "is_technical": false
+    },
+    {
+      "name": "Duran's actions",
+      "first_sentence": 4,
+      "is_technical": false
+    },
+    {
+      "name": "economic crisis",
+      "first_sentence": 4,
+      "is_technical": false
+    },
+    {
+      "name": "anti-capitalist movement",
+      "first_sentence": 5,
+      "is_technical": false
+    },
+    {
+      "name": "Spaniards",
+      "first_sentence": 5,
+      "is_technical": false
+    }
+  ],
+  "propositions": [
+    {
+      "id": "p1",
+      "subject": "Duran",
+      "relation": "was arrested in",
+      "object": "Spain",
+      "concepts_used": [
+        "Duran",
+        "Spain"
+      ],
+      "core": true,
+      "sentence_index": 0
+    },
+    {
+      "id": "p2",
+      "subject": "banks",
+      "relation": "brought charges against",
+      "object": "Duran",
+      "concepts_used": [
+        "banks",
+        "charges",
+        "Duran"
+      ],
+      "core": true,
+      "sentence_index": 0
+    },
+    {
+      "id": "p3",
+      "subject": "banks",
+      "relation": "had lent money to",
+      "object": "Duran",
+      "concepts_used": [
+        "banks",
+        "Duran"
+      ],
+      "core": false,
+      "sentence_index": 0
+    },
+    {
+      "id": "p4",
+      "subject": "Duran",
+      "relation": "spent two months in",
+      "object": "prison",
+      "concepts_used": [
+        "Duran",
+        "prison"
+      ],
+      "core": false,
+      "sentence_index": 1
+    },
+    {
+      "id": "p5",
+      "subject": "Duran",
+      "relation": "was released on",
+      "object": "bail",
+      "concepts_used": [
+        "Duran",
+        "bail"
+      ],
+      "core": false,
+      "sentence_index": 1
+    },
+    {
+      "id": "p6",
+      "subject": "Duran",
+      "relation": "faced up to eight years in",
+      "object": "prison",
+      "concepts_used": [
+        "Duran",
+        "prison"
+      ],
+      "core": false,
+      "sentence_index": 2
+    },
+    {
+      "id": "p7",
+      "subject": "Duran",
+      "relation": "decided to flee rather than stand",
+      "object": "trial",
+      "concepts_used": [
+        "Duran",
+        "trial"
+      ],
+      "core": true,
+      "sentence_index": 2
+    },
+    {
+      "id": "p8",
+      "subject": "Duran",
+      "relation": "does not see legitimacy in",
+      "object": "judicial system",
+      "concepts_used": [
+        "Duran",
+        "judicial system"
+      ],
+      "core": true,
+      "sentence_index": 3
+    },
+    {
+      "id": "p9",
+      "subject": "Duran",
+      "relation": "does not recognize authority of",
+      "object": "judicial system",
+      "concepts_used": [
+        "Duran",
+        "judicial system"
+      ],
+      "core": false,
+      "sentence_index": 3
+    },
+    {
+      "id": "p10",
+      "subject": "Duran's actions",
+      "relation": "were in the vanguard of debate on",
+      "object": "economic crisis",
+      "concepts_used": [
+        "Duran's actions",
+        "economic crisis"
+      ],
+      "core": false,
+      "sentence_index": 4
+    },
+    {
+      "id": "p11",
+      "subject": "the timing",
+      "relation": "pushed into the light",
+      "object": "anti-capitalist movement",
+      "concepts_used": [
+        "anti-capitalist movement"
+      ],
+      "core": true,
+      "sentence_index": 5
+    },
+    {
+      "id": "p12",
+      "subject": "Spaniards",
+      "relation": "were seeking alternatives to",
+      "object": "economic crisis",
+      "concepts_used": [
+        "Spaniards",
+        "economic crisis"
+      ],
+      "core": false,
+      "sentence_index": 5
+    }
+  ],
+  "relations": [
+    {
+      "source": "Duran's actions",
+      "target": "Duran",
+      "type": "requires"
+    },
+    {
+      "source": "Spaniards",
+      "target": "Spain",
+      "type": "requires"
+    }
+  ]
+}
