@@ -1,0 +1,3 @@
+target,model,pairs,ties_excluded,rule_correct,model_correct
+acc,Lexical + indices,136,26,84,76
+log_rt,Lexical + 13 features,162,0,105,104

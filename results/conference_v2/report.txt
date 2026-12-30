@@ -1,0 +1,162 @@
+python 3.13.18 | numpy 2.5.3 | pandas 3.0.5 | scikit-learn 1.8.0
+readings 9692 | readers 180 | versions 324 | paragraphs 162 | articles 30
+readings per version: mean 29.91, min 29, max 30
+distinct partitions: pairwise agreement of fold labels is checked via fold_assignments.csv
+
+PRIMARY STATISTIC: R2 of out-of-fold predictions averaged over 5 repeats
+target             model                        features      r2  r2_repeat_mean  r2_repeat_sd
+   acc             Ridge                Surface baseline  0.0651          0.0640        0.0028
+   acc             Ridge                Lexical baseline  0.0865          0.0848        0.0033
+   acc             Ridge                LoadLens indices  0.1208          0.1200        0.0050
+   acc             Ridge                13 load features  0.1092          0.1074        0.0108
+   acc             Ridge               Lexical + indices  0.1486          0.1472        0.0044
+   acc             Ridge           Lexical + 13 features  0.1415          0.1395        0.0107
+   acc             Ridge             Lexical + ICL index  0.1514          0.1500        0.0044
+   acc             Ridge             Lexical + ECL index  0.0790          0.0770        0.0052
+   acc             Ridge  Lexical + 5 intrinsic features  0.1427          0.1409        0.0046
+   acc             Ridge Lexical + 8 extraneous features  0.0952          0.0917        0.0060
+   acc     Random forest                Lexical baseline  0.0644          0.0555        0.0156
+   acc     Random forest               Lexical + indices  0.1053          0.0969        0.0138
+   acc     Random forest           Lexical + 13 features  0.0812          0.0740        0.0104
+   acc         SVR (RBF)                Lexical baseline  0.0263          0.0192        0.0093
+   acc         SVR (RBF)               Lexical + indices  0.1158          0.1086        0.0078
+   acc         SVR (RBF)           Lexical + 13 features  0.1415          0.1346        0.0172
+   acc     k-NN (k = 15)                Lexical baseline  0.0654          0.0591        0.0073
+   acc     k-NN (k = 15)               Lexical + indices  0.1514          0.1459        0.0055
+   acc     k-NN (k = 15)           Lexical + 13 features  0.1327          0.1259        0.0109
+   acc Gradient boosting                Lexical baseline -0.0018         -0.0244        0.0231
+   acc Gradient boosting               Lexical + indices  0.0515          0.0263        0.0246
+   acc Gradient boosting           Lexical + 13 features  0.0381          0.0132        0.0269
+log_rt             Ridge                Surface baseline  0.2131          0.2120        0.0075
+log_rt             Ridge                Lexical baseline  0.3421          0.3411        0.0021
+log_rt             Ridge                LoadLens indices  0.2031          0.2021        0.0058
+log_rt             Ridge                13 load features  0.2444          0.2402        0.0109
+log_rt             Ridge               Lexical + indices  0.3824          0.3813        0.0029
+log_rt             Ridge           Lexical + 13 features  0.4357          0.4331        0.0076
+log_rt             Ridge             Lexical + ICL index  0.3821          0.3809        0.0017
+log_rt             Ridge             Lexical + ECL index  0.3436          0.3425        0.0047
+log_rt             Ridge  Lexical + 5 intrinsic features  0.4333          0.4318        0.0030
+log_rt             Ridge Lexical + 8 extraneous features  0.3658          0.3623        0.0053
+log_rt     Random forest                Lexical baseline  0.2678          0.2611        0.0070
+log_rt     Random forest               Lexical + indices  0.3458          0.3392        0.0044
+log_rt     Random forest           Lexical + 13 features  0.3724          0.3655        0.0129
+log_rt         SVR (RBF)                Lexical baseline  0.2213          0.2150        0.0093
+log_rt         SVR (RBF)               Lexical + indices  0.3363          0.3307        0.0087
+log_rt         SVR (RBF)           Lexical + 13 features  0.3058          0.3007        0.0113
+log_rt     k-NN (k = 15)                Lexical baseline  0.2700          0.2662        0.0043
+log_rt     k-NN (k = 15)               Lexical + indices  0.3488          0.3446        0.0060
+log_rt     k-NN (k = 15)           Lexical + 13 features  0.2993          0.2947        0.0110
+log_rt Gradient boosting                Lexical baseline  0.2229          0.2067        0.0138
+log_rt Gradient boosting               Lexical + indices  0.3213          0.3017        0.0199
+log_rt Gradient boosting           Lexical + 13 features  0.3452          0.3267        0.0276
+
+max repeat-level SD of R2 (ridge): 0.0109
+ridge alpha chosen (median over folds), per target/set:
+  ('acc', 'Surface baseline'): median 17.8, range 0.001-100
+  ('acc', 'Lexical baseline'): median 56.2, range 31.6-178
+  ('acc', 'LoadLens indices'): median 17.8, range 0.001-100
+  ('acc', '13 load features'): median 178, range 100-316
+  ('acc', 'Lexical + indices'): median 56.2, range 31.6-100
+  ('acc', 'Lexical + 13 features'): median 178, range 100-316
+  ('acc', 'Lexical + ICL index'): median 56.2, range 17.8-100
+  ('acc', 'Lexical + ECL index'): median 100, range 17.8-178
+  ('acc', 'Lexical + 5 intrinsic features'): median 100, range 31.6-178
+  ('acc', 'Lexical + 8 extraneous features'): median 178, range 3.16-316
+  ('log_rt', 'Surface baseline'): median 17.8, range 0.001-56.2
+  ('log_rt', 'Lexical baseline'): median 31.6, range 3.16-56.2
+  ('log_rt', 'LoadLens indices'): median 10, range 0.001-56.2
+  ('log_rt', '13 load features'): median 31.6, range 0.001-100
+  ('log_rt', 'Lexical + indices'): median 56.2, range 17.8-100
+  ('log_rt', 'Lexical + 13 features'): median 56.2, range 17.8-100
+  ('log_rt', 'Lexical + ICL index'): median 56.2, range 10-100
+  ('log_rt', 'Lexical + ECL index'): median 56.2, range 10-100
+  ('log_rt', 'Lexical + 5 intrinsic features'): median 31.6, range 10-56.2
+  ('log_rt', 'Lexical + 8 extraneous features'): median 17.8, range 0.001-56.2
+
+BOOTSTRAP (article clusters, 2000 draws, predictions held fixed)
+target             model                                             comparison    gain      lo      hi      p
+   acc             Ridge                            Lexical + indices - Lexical  0.0621  0.0213  0.0992 0.0040
+   acc             Ridge                        Lexical + 13 features - Lexical  0.0550  0.0147  0.0898 0.0110
+   acc     Random forest                            Lexical + indices - Lexical  0.0409 -0.0627  0.1612 0.4830
+   acc     Random forest                        Lexical + 13 features - Lexical  0.0169 -0.0703  0.1090 0.7070
+   acc         SVR (RBF)                            Lexical + indices - Lexical  0.0895 -0.0021  0.1794 0.0570
+   acc         SVR (RBF)                        Lexical + 13 features - Lexical  0.1152  0.0124  0.2141 0.0320
+   acc     k-NN (k = 15)                            Lexical + indices - Lexical  0.0860  0.0189  0.1559 0.0130
+   acc     k-NN (k = 15)                        Lexical + 13 features - Lexical  0.0673 -0.0056  0.1408 0.0740
+   acc Gradient boosting                            Lexical + indices - Lexical  0.0533 -0.0488  0.1625 0.3100
+   acc Gradient boosting                        Lexical + 13 features - Lexical  0.0399 -0.0615  0.1493 0.4250
+   acc             Ridge                          Lexical + ICL index - Lexical  0.0649  0.0205  0.1045 0.0050
+   acc             Ridge                          Lexical + ECL index - Lexical -0.0075 -0.0156 -0.0005 0.0340
+   acc             Ridge               Lexical + 5 intrinsic features - Lexical  0.0562  0.0123  0.0961 0.0140
+   acc             Ridge              Lexical + 8 extraneous features - Lexical  0.0087 -0.0245  0.0417 0.5970
+   acc             Ridge                    (ICL index gain) - (ECL index gain)  0.0724  0.0246  0.1149 0.0030
+   acc             Ridge (intrinsic features gain) - (extraneous features gain)  0.0475 -0.0092  0.1015 0.1060
+log_rt             Ridge                            Lexical + indices - Lexical  0.0403 -0.0011  0.0791 0.0540
+log_rt             Ridge                        Lexical + 13 features - Lexical  0.0936  0.0216  0.1690 0.0160
+log_rt     Random forest                            Lexical + indices - Lexical  0.0780  0.0184  0.1345 0.0070
+log_rt     Random forest                        Lexical + 13 features - Lexical  0.1046  0.0320  0.1835 0.0030
+log_rt         SVR (RBF)                            Lexical + indices - Lexical  0.1151  0.0501  0.1871 0.0005
+log_rt         SVR (RBF)                        Lexical + 13 features - Lexical  0.0845 -0.0395  0.2201 0.1840
+log_rt     k-NN (k = 15)                            Lexical + indices - Lexical  0.0788  0.0189  0.1389 0.0090
+log_rt     k-NN (k = 15)                        Lexical + 13 features - Lexical  0.0293 -0.0729  0.1364 0.6190
+log_rt Gradient boosting                            Lexical + indices - Lexical  0.0984  0.0004  0.1819 0.0480
+log_rt Gradient boosting                        Lexical + 13 features - Lexical  0.1223  0.0251  0.2243 0.0140
+log_rt             Ridge                          Lexical + ICL index - Lexical  0.0400  0.0008  0.0763 0.0450
+log_rt             Ridge                          Lexical + ECL index - Lexical  0.0014 -0.0136  0.0166 0.9020
+log_rt             Ridge               Lexical + 5 intrinsic features - Lexical  0.0912  0.0236  0.1578 0.0090
+log_rt             Ridge              Lexical + 8 extraneous features - Lexical  0.0236 -0.0197  0.0676 0.2930
+log_rt             Ridge                    (ICL index gain) - (ECL index gain)  0.0385 -0.0011  0.0761 0.0570
+log_rt             Ridge (intrinsic features gain) - (extraneous features gain)  0.0675  0.0010  0.1375 0.0480
+
+LEAVE-ONE-ARTICLE-OUT (ridge)
+target              features  r2_loao
+   acc      Lexical baseline   0.0711
+   acc   Lexical + ICL index   0.1397
+   acc     Lexical + indices   0.1411
+   acc Lexical + 13 features   0.1315
+log_rt      Lexical baseline   0.3427
+log_rt   Lexical + ICL index   0.3850
+log_rt     Lexical + indices   0.3833
+log_rt Lexical + 13 features   0.4385
+
+PAIRED VERSION CHOICE
+target                 model  pairs  ties_excluded  rule_correct  model_correct
+   acc     Lexical + indices    136             26            84             76
+log_rt Lexical + 13 features    162              0           105            104
+
+LEARNING CURVE (mean, SE over 100 splits)
+target              features  n_train_articles    mean    sem
+   acc      13 load features                 6 -0.0434 0.0181
+   acc      13 load features                12  0.0037 0.0183
+   acc      13 load features                18  0.0452 0.0135
+   acc      13 load features                24  0.0606 0.0108
+   acc Lexical + 13 features                 6 -0.0315 0.0188
+   acc Lexical + 13 features                12  0.0356 0.0199
+   acc Lexical + 13 features                18  0.0746 0.0121
+   acc Lexical + 13 features                24  0.0925 0.0103
+   acc     Lexical + indices                 6  0.0056 0.0156
+   acc     Lexical + indices                12  0.0702 0.0125
+   acc     Lexical + indices                18  0.0875 0.0122
+   acc     Lexical + indices                24  0.1028 0.0107
+   acc      LoadLens indices                 6 -0.0071 0.0172
+   acc      LoadLens indices                12  0.0471 0.0131
+   acc      LoadLens indices                18  0.0667 0.0136
+   acc      LoadLens indices                24  0.0780 0.0116
+log_rt      13 load features                 6 -0.0045 0.0201
+log_rt      13 load features                12  0.0977 0.0138
+log_rt      13 load features                18  0.1526 0.0127
+log_rt      13 load features                24  0.1796 0.0128
+log_rt Lexical + 13 features                 6  0.2188 0.0241
+log_rt Lexical + 13 features                12  0.3290 0.0144
+log_rt Lexical + 13 features                18  0.3729 0.0122
+log_rt Lexical + 13 features                24  0.3909 0.0118
+log_rt     Lexical + indices                 6  0.2220 0.0261
+log_rt     Lexical + indices                12  0.3008 0.0150
+log_rt     Lexical + indices                18  0.3280 0.0148
+log_rt     Lexical + indices                24  0.3384 0.0142
+log_rt      LoadLens indices                 6  0.0484 0.0185
+log_rt      LoadLens indices                12  0.1124 0.0126
+log_rt      LoadLens indices                18  0.1409 0.0124
+log_rt      LoadLens indices                24  0.1537 0.0119
+  n=6, acc: (lex+indices) - (lex+13 features) mean 0.0371, share of splits > 0: 0.63
+  n=6, log_rt: (lex+indices) - (lex+13 features) mean 0.0032, share of splits > 0: 0.48

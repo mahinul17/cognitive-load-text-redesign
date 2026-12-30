@@ -1,0 +1,137 @@
+R version 4.5.3 (2026-03-11) | lme4 2.0.6 
+           outcome               model term           b          se
+1  correct (logit)   reader + question  cdi -0.24339533 0.059200997
+2  correct (logit)   reader + question  pri  0.05393147 0.051859577
+3  correct (logit) reader, no question  cdi -0.22487957 0.055434027
+4  correct (logit) reader, no question  pri  0.04531660 0.049001870
+5 log reading time              reader  cdi  0.01894038 0.006589953
+6 log reading time              reader  pri  0.00450115 0.005545200
+            lo          hi            p LR_chi2_2df         LR_p singular
+1 -0.359429289 -0.12736138 3.933721e-05   16.426454 0.0002710447     TRUE
+2 -0.047713300  0.15557624 2.983622e-01   16.426454 0.0002710447     TRUE
+3 -0.333530265 -0.11622888 4.976958e-05   15.912539 0.0003504581     TRUE
+4 -0.050727070  0.14136026 3.550735e-01   15.912539 0.0003504581     TRUE
+5  0.006024067  0.03185668 4.051435e-03    8.932007 0.0114931560    FALSE
+6 -0.006367442  0.01536974 4.169523e-01    8.932007 0.0114931560    FALSE
+                                             conv
+1 boundary (singular) fit: see help('isSingular')
+2 boundary (singular) fit: see help('isSingular')
+3 boundary (singular) fit: see help('isSingular')
+4 boundary (singular) fit: see help('isSingular')
+5                                                
+6                                                
+Generalized linear mixed model fit by maximum likelihood (Laplace
+  Approximation) [glmerMod]
+ Family: binomial  ( logit )
+Formula: 
+correct ~ cdi + pri + surp + rar + wl + ln + ele + (1 | participant_id) +  
+    (1 | article_title) + (1 | paragraph_uid) + (1 | question_uid) +  
+    (1 | version_id)
+   Data: d
+Control: ctl
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+   8465.2    8558.5   -4219.6    8439.2      9679 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-5.1285  0.1945  0.3090  0.4576  1.9754 
+
+Random effects:
+ Groups         Name        Variance  Std.Dev. 
+ question_uid   (Intercept) 1.009e+00 1.005e+00
+ version_id     (Intercept) 4.215e-15 6.492e-08
+ participant_id (Intercept) 3.091e-01 5.560e-01
+ paragraph_uid  (Intercept) 5.720e-02 2.392e-01
+ article_title  (Intercept) 0.000e+00 0.000e+00
+Number of obs: 9692, groups:  
+question_uid, 486; version_id, 324; participant_id, 180; paragraph_uid, 162; article_title, 30
+
+Fixed effects:
+            Estimate Std. Error z value Pr(>|z|)    
+(Intercept)  1.85029    0.08460  21.872  < 2e-16 ***
+cdi         -0.24340    0.05920  -4.111 3.93e-05 ***
+pri          0.05393    0.05186   1.040   0.2984    
+surp         0.13639    0.06536   2.087   0.0369 *  
+rar         -0.18010    0.07605  -2.368   0.0179 *  
+wl          -0.10668    0.06386  -1.671   0.0948 .  
+ln          -0.04546    0.05657  -0.804   0.4216    
+ele          0.05847    0.08915   0.656   0.5119    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+optimizer (bobyqa) convergence code: 0 (OK)
+boundary (singular) fit: see help('isSingular')
+
+Generalized linear mixed model fit by maximum likelihood (Laplace
+  Approximation) [glmerMod]
+ Family: binomial  ( logit )
+Formula: 
+correct ~ cdi + pri + surp + rar + wl + ln + ele + (1 | participant_id) +  
+    (1 | article_title) + (1 | paragraph_uid) + (1 | version_id)
+   Data: d
+Control: ctl
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+   8832.1    8918.2   -4404.0    8808.1      9680 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-5.9832  0.2494  0.3697  0.4961  1.3962 
+
+Random effects:
+ Groups         Name        Variance Std.Dev.
+ version_id     (Intercept) 0.0000   0.0000  
+ participant_id (Intercept) 0.2717   0.5213  
+ paragraph_uid  (Intercept) 0.3421   0.5849  
+ article_title  (Intercept) 0.0000   0.0000  
+Number of obs: 9692, groups:  
+version_id, 324; participant_id, 180; paragraph_uid, 162; article_title, 30
+
+Fixed effects:
+            Estimate Std. Error z value Pr(>|z|)    
+(Intercept)  1.66137    0.07908  21.009  < 2e-16 ***
+cdi         -0.22488    0.05543  -4.057 4.98e-05 ***
+pri          0.04532    0.04900   0.925   0.3551    
+surp         0.12004    0.06083   1.973   0.0485 *  
+rar         -0.17130    0.07109  -2.410   0.0160 *  
+wl          -0.09432    0.05989  -1.575   0.1153    
+ln          -0.04307    0.05290  -0.814   0.4156    
+ele          0.04583    0.08421   0.544   0.5863    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+optimizer (bobyqa) convergence code: 0 (OK)
+boundary (singular) fit: see help('isSingular')
+
+Linear mixed model fit by maximum likelihood  ['lmerMod']
+Formula: 
+log_rt ~ cdi + pri + surp + rar + wl + ln + ele + (1 | participant_id) +  
+    (1 | article_title) + (1 | paragraph_uid) + (1 | version_id)
+   Data: d
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+   -529.4    -436.1     277.7    -555.4      9679 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-4.6218 -0.5960 -0.0322  0.5727  4.8894 
+
+Random effects:
+ Groups         Name        Variance  Std.Dev.
+ version_id     (Intercept) 0.0008281 0.02878 
+ participant_id (Intercept) 0.1114561 0.33385 
+ paragraph_uid  (Intercept) 0.0055926 0.07478 
+ article_title  (Intercept) 0.0011125 0.03335 
+ Residual                   0.0483943 0.21999 
+Number of obs: 9692, groups:  
+version_id, 324; participant_id, 180; paragraph_uid, 162; article_title, 30
+
+Fixed effects:
+             Estimate Std. Error t value
+(Intercept)  5.222129   0.026864 194.389
+cdi          0.018940   0.006590   2.874
+pri          0.004501   0.005545   0.812
+surp         0.028730   0.007872   3.650
+rar          0.025102   0.008669   2.896
+wl           0.033241   0.007189   4.624
+ln          -0.005100   0.006210  -0.821
+ele         -0.007657   0.009441  -0.811

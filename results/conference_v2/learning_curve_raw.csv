@@ -1,0 +1,3201 @@
+rep,n_train_articles,target,features,r2
+0,6,acc,LoadLens indices,-0.05953026918583637
+0,6,acc,13 load features,0.038164239754475804
+0,6,acc,Lexical + indices,0.000850921625793033
+0,6,acc,Lexical + 13 features,0.03271252357319221
+0,6,log_rt,LoadLens indices,0.20293286374993869
+0,6,log_rt,13 load features,0.20988734530739772
+0,6,log_rt,Lexical + indices,0.20678549096624665
+0,6,log_rt,Lexical + 13 features,0.38565593926437813
+0,12,acc,LoadLens indices,-0.07272667491466844
+0,12,acc,13 load features,-0.04101810076873824
+0,12,acc,Lexical + indices,0.022342337700543724
+0,12,acc,Lexical + 13 features,0.02340917303009371
+0,12,log_rt,LoadLens indices,0.2137087348221679
+0,12,log_rt,13 load features,0.2585166368258234
+0,12,log_rt,Lexical + indices,0.2449086706577821
+0,12,log_rt,Lexical + 13 features,0.35771578358879474
+0,18,acc,LoadLens indices,0.016505099253711797
+0,18,acc,13 load features,0.08582523751675986
+0,18,acc,Lexical + indices,0.07629527283783177
+0,18,acc,Lexical + 13 features,0.10485509111002089
+0,18,log_rt,LoadLens indices,0.21440925284516432
+0,18,log_rt,13 load features,0.23912100708605677
+0,18,log_rt,Lexical + indices,0.26824579540007065
+0,18,log_rt,Lexical + 13 features,0.35377888610791075
+0,24,acc,LoadLens indices,0.040035899575340594
+0,24,acc,13 load features,0.07828719566678899
+0,24,acc,Lexical + indices,0.07085861892920664
+0,24,acc,Lexical + 13 features,0.09236833929024957
+0,24,log_rt,LoadLens indices,0.19858675317645325
+0,24,log_rt,13 load features,0.18892301937014222
+0,24,log_rt,Lexical + indices,0.2688628765199833
+0,24,log_rt,Lexical + 13 features,0.3337039164760318
+1,6,acc,LoadLens indices,0.11450572442680151
+1,6,acc,13 load features,0.13854177091166653
+1,6,acc,Lexical + indices,0.17916870139849583
+1,6,acc,Lexical + 13 features,0.14204224808292498
+1,6,log_rt,LoadLens indices,0.12802406218288553
+1,6,log_rt,13 load features,0.11653574203911643
+1,6,log_rt,Lexical + indices,0.3771634034567668
+1,6,log_rt,Lexical + 13 features,0.32720895285167095
+1,12,acc,LoadLens indices,0.12409974417037872
+1,12,acc,13 load features,0.09850635516678696
+1,12,acc,Lexical + indices,0.14457887874125996
+1,12,acc,Lexical + 13 features,0.15374825650832458
+1,12,log_rt,LoadLens indices,0.2185399026579119
+1,12,log_rt,13 load features,0.2058836888945086
+1,12,log_rt,Lexical + indices,0.41997135590919443
+1,12,log_rt,Lexical + 13 features,0.47674603105052493
+1,18,acc,LoadLens indices,0.13241399538051324
+1,18,acc,13 load features,0.15895909092137706
+1,18,acc,Lexical + indices,0.10635690540706666
+1,18,acc,Lexical + 13 features,0.1402904369050857
+1,18,log_rt,LoadLens indices,0.22664165578175988
+1,18,log_rt,13 load features,0.15867452377949498
+1,18,log_rt,Lexical + indices,0.4131207165927243
+1,18,log_rt,Lexical + 13 features,0.4882775381948301
+1,24,acc,LoadLens indices,0.1307431655251553
+1,24,acc,13 load features,0.14392287566637552
+1,24,acc,Lexical + indices,0.13950694381697426
+1,24,acc,Lexical + 13 features,0.14762072698290818
+1,24,log_rt,LoadLens indices,0.21987925537609931
+1,24,log_rt,13 load features,0.17817981091350443
+1,24,log_rt,Lexical + indices,0.3966328661106312
+1,24,log_rt,Lexical + 13 features,0.46271624205346307
+2,6,acc,LoadLens indices,0.06769634560622595
+2,6,acc,13 load features,0.04415852048770352
+2,6,acc,Lexical + indices,0.13855699519079978
+2,6,acc,Lexical + 13 features,0.10739146969665991
+2,6,log_rt,LoadLens indices,0.07423485723649337
+2,6,log_rt,13 load features,0.028030544918625555
+2,6,log_rt,Lexical + indices,0.36134709454163383
+2,6,log_rt,Lexical + 13 features,0.3794937622075816
+2,12,acc,LoadLens indices,0.05553386979450503
+2,12,acc,13 load features,0.051362443350462694
+2,12,acc,Lexical + indices,0.14831000491574042
+2,12,acc,Lexical + 13 features,0.1102158469890363
+2,12,log_rt,LoadLens indices,0.10479067727215219
+2,12,log_rt,13 load features,0.14284299925560817
+2,12,log_rt,Lexical + indices,0.36427707230367956
+2,12,log_rt,Lexical + 13 features,0.455146838365284
+2,18,acc,LoadLens indices,0.06256459025595362
+2,18,acc,13 load features,0.04097092007521563
+2,18,acc,Lexical + indices,0.10337713102809987
+2,18,acc,Lexical + 13 features,0.09936781457807209
+2,18,log_rt,LoadLens indices,0.11377771558269478
+2,18,log_rt,13 load features,0.26595261760852307
+2,18,log_rt,Lexical + indices,0.40606928636736106
+2,18,log_rt,Lexical + 13 features,0.48434022374690666
+2,24,acc,LoadLens indices,0.052207716470920595
+2,24,acc,13 load features,0.021737441597446616
+2,24,acc,Lexical + indices,0.11668219891097831
+2,24,acc,Lexical + 13 features,0.10054255080841468
+2,24,log_rt,LoadLens indices,0.11786491444654623
+2,24,log_rt,13 load features,0.2243311624231228
+2,24,log_rt,Lexical + indices,0.3685632738125464
+2,24,log_rt,Lexical + 13 features,0.4434301504553192
+3,6,acc,LoadLens indices,0.01508948194862636
+3,6,acc,13 load features,0.1521884641014103
+3,6,acc,Lexical + indices,0.042487015180899035
+3,6,acc,Lexical + 13 features,0.16953230671400776
+3,6,log_rt,LoadLens indices,-0.0003549273666967334
+3,6,log_rt,13 load features,0.02849353622829276
+3,6,log_rt,Lexical + indices,0.1505657192438431
+3,6,log_rt,Lexical + 13 features,0.23967130768677625
+3,12,acc,LoadLens indices,0.2518306777202296
+3,12,acc,13 load features,0.22812379220595902
+3,12,acc,Lexical + indices,0.2841350216441839
+3,12,acc,Lexical + 13 features,0.28231352818676747
+3,12,log_rt,LoadLens indices,0.11449286761656463
+3,12,log_rt,13 load features,0.13648209220533158
+3,12,log_rt,Lexical + indices,0.23253008836168632
+3,12,log_rt,Lexical + 13 features,0.35068101177607136
+3,18,acc,LoadLens indices,0.20111213269389838
+3,18,acc,13 load features,0.197688965992858
+3,18,acc,Lexical + indices,0.20200296545943142
+3,18,acc,Lexical + 13 features,0.22190455629429906
+3,18,log_rt,LoadLens indices,0.062857509555175
+3,18,log_rt,13 load features,0.10917117610199323
+3,18,log_rt,Lexical + indices,0.2307564319671077
+3,18,log_rt,Lexical + 13 features,0.3188437897268087
+3,24,acc,LoadLens indices,0.21196382899245025
+3,24,acc,13 load features,0.21125727147663453
+3,24,acc,Lexical + indices,0.21705222178332306
+3,24,acc,Lexical + 13 features,0.23044713305598752
+3,24,log_rt,LoadLens indices,0.06425020816528282
+3,24,log_rt,13 load features,0.15552466830914147
+3,24,log_rt,Lexical + indices,0.3138316629161835
+3,24,log_rt,Lexical + 13 features,0.3369693216377856
+4,6,acc,LoadLens indices,0.07713811994831699
+4,6,acc,13 load features,0.021665862451112905
+4,6,acc,Lexical + indices,0.10456797628419567
+4,6,acc,Lexical + 13 features,0.04530067497525925
+4,6,log_rt,LoadLens indices,0.1855387343570296
+4,6,log_rt,13 load features,-0.04791210323836159
+4,6,log_rt,Lexical + indices,0.29115092681642785
+4,6,log_rt,Lexical + 13 features,0.2374475956166705
+4,12,acc,LoadLens indices,0.06892096446938534
+4,12,acc,13 load features,0.06619794551137059
+4,12,acc,Lexical + indices,0.11327571577261586
+4,12,acc,Lexical + 13 features,0.09133284464377545
+4,12,log_rt,LoadLens indices,0.12419179394178004
+4,12,log_rt,13 load features,0.14222978920767215
+4,12,log_rt,Lexical + indices,0.2868425734665394
+4,12,log_rt,Lexical + 13 features,0.364051008076557
+4,18,acc,LoadLens indices,0.11684107801959576
+4,18,acc,13 load features,0.08658472197542588
+4,18,acc,Lexical + indices,0.13796834164465843
+4,18,acc,Lexical + 13 features,0.12125309976747223
+4,18,log_rt,LoadLens indices,0.1870406623161328
+4,18,log_rt,13 load features,0.20553637206200082
+4,18,log_rt,Lexical + indices,0.3578054789443559
+4,18,log_rt,Lexical + 13 features,0.4174176660838953
+4,24,acc,LoadLens indices,0.12765930899040023
+4,24,acc,13 load features,0.09226199680159852
+4,24,acc,Lexical + indices,0.1313072051513473
+4,24,acc,Lexical + 13 features,0.1221630398715241
+4,24,log_rt,LoadLens indices,0.22424597264730317
+4,24,log_rt,13 load features,0.20541494172638664
+4,24,log_rt,Lexical + indices,0.386008689331526
+4,24,log_rt,Lexical + 13 features,0.424422216414437
+5,6,acc,LoadLens indices,-0.010278028635435366
+5,6,acc,13 load features,-0.029364446109284348
+5,6,acc,Lexical + indices,0.005859197577928743
+5,6,acc,Lexical + 13 features,0.003863264941047939
+5,6,log_rt,LoadLens indices,0.030052288072540012
+5,6,log_rt,13 load features,0.20195272566311706
+5,6,log_rt,Lexical + indices,-0.029776795792370025
+5,6,log_rt,Lexical + 13 features,0.14411208015401622
+5,12,acc,LoadLens indices,0.010600178711667407
+5,12,acc,13 load features,-0.05371570229453426
+5,12,acc,Lexical + indices,0.06207908933792905
+5,12,acc,Lexical + 13 features,0.0030747215674882256
+5,12,log_rt,LoadLens indices,0.20524790962606065
+5,12,log_rt,13 load features,0.2503222731518828
+5,12,log_rt,Lexical + indices,0.3988371915973977
+5,12,log_rt,Lexical + 13 features,0.4513941821669982
+5,18,acc,LoadLens indices,0.040283872145631006
+5,18,acc,13 load features,-0.029391187340249925
+5,18,acc,Lexical + indices,0.07804175199763885
+5,18,acc,Lexical + 13 features,0.025647901658269134
+5,18,log_rt,LoadLens indices,0.207894331205822
+5,18,log_rt,13 load features,0.33609700217798155
+5,18,log_rt,Lexical + indices,0.4076984771505534
+5,18,log_rt,Lexical + 13 features,0.49360338205843024
+5,24,acc,LoadLens indices,0.033473423985387885
+5,24,acc,13 load features,-0.008897719226924394
+5,24,acc,Lexical + indices,0.07119731059143997
+5,24,acc,Lexical + 13 features,0.033301928064989994
+5,24,log_rt,LoadLens indices,0.2150202100497346
+5,24,log_rt,13 load features,0.39835652630486096
+5,24,log_rt,Lexical + indices,0.4296295560694571
+5,24,log_rt,Lexical + 13 features,0.5355385039526046
+6,6,acc,LoadLens indices,-0.028792420987438616
+6,6,acc,13 load features,0.05767813723469817
+6,6,acc,Lexical + indices,-0.11360633299560408
+6,6,acc,Lexical + 13 features,0.05214178708759998
+6,6,log_rt,LoadLens indices,0.20851761119600631
+6,6,log_rt,13 load features,0.10097170044162196
+6,6,log_rt,Lexical + indices,0.3043687925479227
+6,6,log_rt,Lexical + 13 features,0.2583058192761175
+6,12,acc,LoadLens indices,0.0725323755238052
+6,12,acc,13 load features,0.07283698384784854
+6,12,acc,Lexical + indices,0.09285385786694944
+6,12,acc,Lexical + 13 features,0.09628138846824696
+6,12,log_rt,LoadLens indices,0.22993737826471705
+6,12,log_rt,13 load features,0.1826099243939584
+6,12,log_rt,Lexical + indices,0.2804393043936697
+6,12,log_rt,Lexical + 13 features,0.3216109047966955
+6,18,acc,LoadLens indices,0.09887012855551858
+6,18,acc,13 load features,0.11054763066802642
+6,18,acc,Lexical + indices,0.10500929291330663
+6,18,acc,Lexical + 13 features,0.11542125237981204
+6,18,log_rt,LoadLens indices,0.214151427869807
+6,18,log_rt,13 load features,0.22679665353735412
+6,18,log_rt,Lexical + indices,0.2975771458699674
+6,18,log_rt,Lexical + 13 features,0.3559935825070627
+6,24,acc,LoadLens indices,0.09673486623504435
+6,24,acc,13 load features,0.11607547870357093
+6,24,acc,Lexical + indices,0.10046469426480464
+6,24,acc,Lexical + 13 features,0.12807965466512972
+6,24,log_rt,LoadLens indices,0.22425032509014386
+6,24,log_rt,13 load features,0.25417218364292915
+6,24,log_rt,Lexical + indices,0.24784549408580958
+6,24,log_rt,Lexical + 13 features,0.33770162174404306
+7,6,acc,LoadLens indices,0.15699859800296434
+7,6,acc,13 load features,0.20236982140830928
+7,6,acc,Lexical + indices,0.2133293538674026
+7,6,acc,Lexical + 13 features,0.1032784815775113
+7,6,log_rt,LoadLens indices,-0.13074696778173323
+7,6,log_rt,13 load features,-0.14858557767957525
+7,6,log_rt,Lexical + indices,0.07996313889560336
+7,6,log_rt,Lexical + 13 features,0.045898015143294724
+7,12,acc,LoadLens indices,0.20077218401862362
+7,12,acc,13 load features,0.16734306141746758
+7,12,acc,Lexical + indices,0.2725108099055158
+7,12,acc,Lexical + 13 features,0.2270908524947548
+7,12,log_rt,LoadLens indices,0.31964139597611463
+7,12,log_rt,13 load features,0.06286042474134879
+7,12,log_rt,Lexical + indices,0.473078100217311
+7,12,log_rt,Lexical + 13 features,0.4149608927665963
+7,18,acc,LoadLens indices,0.17493011524684532
+7,18,acc,13 load features,0.12433207787520961
+7,18,acc,Lexical + indices,0.23684547205021322
+7,18,acc,Lexical + 13 features,0.18233016219264464
+7,18,log_rt,LoadLens indices,0.3003195097106145
+7,18,log_rt,13 load features,0.18448837400659357
+7,18,log_rt,Lexical + indices,0.4883767148747724
+7,18,log_rt,Lexical + 13 features,0.4760811317793321
+7,24,acc,LoadLens indices,0.20949439337098352
+7,24,acc,13 load features,0.1940072251690811
+7,24,acc,Lexical + indices,0.2980446336069922
+7,24,acc,Lexical + 13 features,0.258657808160319
+7,24,log_rt,LoadLens indices,0.2871375739525508
+7,24,log_rt,13 load features,0.2732008234328632
+7,24,log_rt,Lexical + indices,0.523206822243178
+7,24,log_rt,Lexical + 13 features,0.5336346571443207
+8,6,acc,LoadLens indices,-0.00428892668365477
+8,6,acc,13 load features,0.00731441065757632
+8,6,acc,Lexical + indices,0.04194909589878848
+8,6,acc,Lexical + 13 features,0.009898493490878568
+8,6,log_rt,LoadLens indices,0.0379519774454552
+8,6,log_rt,13 load features,-0.11817966466905871
+8,6,log_rt,Lexical + indices,-0.13987277021062883
+8,6,log_rt,Lexical + 13 features,-0.5420052381749789
+8,12,acc,LoadLens indices,0.06622067815489452
+8,12,acc,13 load features,0.04500824576490481
+8,12,acc,Lexical + indices,0.09101837547391367
+8,12,acc,Lexical + 13 features,0.08287269263772412
+8,12,log_rt,LoadLens indices,-0.06677917898390562
+8,12,log_rt,13 load features,-0.11824022586935112
+8,12,log_rt,Lexical + indices,0.07473100728922089
+8,12,log_rt,Lexical + 13 features,0.13293850071704572
+8,18,acc,LoadLens indices,0.10933971344065807
+8,18,acc,13 load features,0.09327390108877309
+8,18,acc,Lexical + indices,0.11122265803251574
+8,18,acc,Lexical + 13 features,0.12407685767505772
+8,18,log_rt,LoadLens indices,-0.022665366470963733
+8,18,log_rt,13 load features,-0.10893731483098779
+8,18,log_rt,Lexical + indices,0.2530576551029655
+8,18,log_rt,Lexical + 13 features,0.2078643981021503
+8,24,acc,LoadLens indices,0.14637814462479137
+8,24,acc,13 load features,0.16974404676513843
+8,24,acc,Lexical + indices,0.1603220505938311
+8,24,acc,Lexical + 13 features,0.18799337071418776
+8,24,log_rt,LoadLens indices,0.052721356958531085
+8,24,log_rt,13 load features,-7.156499359139978e-05
+8,24,log_rt,Lexical + indices,0.3391896289818639
+8,24,log_rt,Lexical + 13 features,0.2851509499283357
+9,6,acc,LoadLens indices,0.10095038101934717
+9,6,acc,13 load features,0.17919152630871382
+9,6,acc,Lexical + indices,0.0984033496121175
+9,6,acc,Lexical + 13 features,0.1572447835518378
+9,6,log_rt,LoadLens indices,-0.25788702888630244
+9,6,log_rt,13 load features,-0.416972355084968
+9,6,log_rt,Lexical + indices,-0.201058568537134
+9,6,log_rt,Lexical + 13 features,-0.07500701375564711
+9,12,acc,LoadLens indices,0.1288810547103857
+9,12,acc,13 load features,0.1221533169130975
+9,12,acc,Lexical + indices,0.1142952933257455
+9,12,acc,Lexical + 13 features,0.14131703762862802
+9,12,log_rt,LoadLens indices,-0.0716118713425049
+9,12,log_rt,13 load features,-0.019613106958365156
+9,12,log_rt,Lexical + indices,-0.06837929792982411
+9,12,log_rt,Lexical + 13 features,0.08871434215221008
+9,18,acc,LoadLens indices,0.16843988762071793
+9,18,acc,13 load features,0.17045207596452538
+9,18,acc,Lexical + indices,0.13315184821341475
+9,18,acc,Lexical + 13 features,0.14886359399119486
+9,18,log_rt,LoadLens indices,0.061345511231807204
+9,18,log_rt,13 load features,0.19588095473204137
+9,18,log_rt,Lexical + indices,0.0385608084277026
+9,18,log_rt,Lexical + 13 features,0.2115426066789482
+9,24,acc,LoadLens indices,0.1689827439935805
+9,24,acc,13 load features,0.16852581573529335
+9,24,acc,Lexical + indices,0.13806352351629025
+9,24,acc,Lexical + 13 features,0.1444461347642947
+9,24,log_rt,LoadLens indices,0.13625467275226222
+9,24,log_rt,13 load features,0.2542231141647471
+9,24,log_rt,Lexical + indices,0.04706781270952298
+9,24,log_rt,Lexical + 13 features,0.21968376896063224
+10,6,acc,LoadLens indices,0.027396491227035358
+10,6,acc,13 load features,0.014560676569169817
+10,6,acc,Lexical + indices,0.0057389221805150825
+10,6,acc,Lexical + 13 features,0.013160647907069833
+10,6,log_rt,LoadLens indices,0.22534280850106658
+10,6,log_rt,13 load features,0.06328335211637914
+10,6,log_rt,Lexical + indices,0.33089461069846826
+10,6,log_rt,Lexical + 13 features,0.24652176956209415
+10,12,acc,LoadLens indices,0.05106499193819569
+10,12,acc,13 load features,0.07398717106629538
+10,12,acc,Lexical + indices,0.039528299899565855
+10,12,acc,Lexical + 13 features,0.07002165340802258
+10,12,log_rt,LoadLens indices,0.3225684538006488
+10,12,log_rt,13 load features,0.25906115646893246
+10,12,log_rt,Lexical + indices,0.334112688368032
+10,12,log_rt,Lexical + 13 features,0.4084105884124284
+10,18,acc,LoadLens indices,0.0880740258201812
+10,18,acc,13 load features,0.09550029541354654
+10,18,acc,Lexical + indices,0.07135079633587471
+10,18,acc,Lexical + 13 features,0.09932333834251839
+10,18,log_rt,LoadLens indices,0.27732652230155774
+10,18,log_rt,13 load features,0.22999791518138635
+10,18,log_rt,Lexical + indices,0.30916844610722327
+10,18,log_rt,Lexical + 13 features,0.40558946605163926
+10,24,acc,LoadLens indices,0.10532900446474158
+10,24,acc,13 load features,0.09291251449097737
+10,24,acc,Lexical + indices,0.10339817759373882
+10,24,acc,Lexical + 13 features,0.11091148868360279
+10,24,log_rt,LoadLens indices,0.2990006754194475
+10,24,log_rt,13 load features,0.2778300509721875
+10,24,log_rt,Lexical + indices,0.32487774666031743
+10,24,log_rt,Lexical + 13 features,0.42813876436422404
+11,6,acc,LoadLens indices,0.07053489354613918
+11,6,acc,13 load features,0.05825201056489471
+11,6,acc,Lexical + indices,0.057754716863041566
+11,6,acc,Lexical + 13 features,0.061919959513193956
+11,6,log_rt,LoadLens indices,0.062089730719114944
+11,6,log_rt,13 load features,0.03346246795045327
+11,6,log_rt,Lexical + indices,-0.0030288842217605083
+11,6,log_rt,Lexical + 13 features,0.025875989675439137
+11,12,acc,LoadLens indices,0.0753084462107646
+11,12,acc,13 load features,0.05424399961869675
+11,12,acc,Lexical + indices,0.10380264926002047
+11,12,acc,Lexical + 13 features,0.09031285320021998
+11,12,log_rt,LoadLens indices,0.1200357391073903
+11,12,log_rt,13 load features,0.053147207130714746
+11,12,log_rt,Lexical + indices,-0.11766226175797545
+11,12,log_rt,Lexical + 13 features,0.042942914347930405
+11,18,acc,LoadLens indices,0.12591364984678788
+11,18,acc,13 load features,0.17055897975908274
+11,18,acc,Lexical + indices,0.16225084528063283
+11,18,acc,Lexical + 13 features,0.16529310522734597
+11,18,log_rt,LoadLens indices,0.07362318137239843
+11,18,log_rt,13 load features,0.07953808098251158
+11,18,log_rt,Lexical + indices,-0.1467872449372023
+11,18,log_rt,Lexical + 13 features,0.043224029714816314
+11,24,acc,LoadLens indices,0.12820959649887687
+11,24,acc,13 load features,0.17327791555909167
+11,24,acc,Lexical + indices,0.15728160564151272
+11,24,acc,Lexical + 13 features,0.1793638034743582
+11,24,log_rt,LoadLens indices,0.045685689981571964
+11,24,log_rt,13 load features,0.13001923699826856
+11,24,log_rt,Lexical + indices,-0.1118952343783084
+11,24,log_rt,Lexical + 13 features,0.11718017842540318
+12,6,acc,LoadLens indices,-0.24145531531474496
+12,6,acc,13 load features,-0.22915665038718425
+12,6,acc,Lexical + indices,-0.23521886993927876
+12,6,acc,Lexical + 13 features,-0.22364013006409023
+12,6,log_rt,LoadLens indices,-0.006952319430122644
+12,6,log_rt,13 load features,0.12998456718195706
+12,6,log_rt,Lexical + indices,0.4253873754427073
+12,6,log_rt,Lexical + 13 features,0.3710582975755329
+12,12,acc,LoadLens indices,-0.033639141684384644
+12,12,acc,13 load features,-0.03248207188047547
+12,12,acc,Lexical + indices,-0.011539953114148904
+12,12,acc,Lexical + 13 features,0.005675362001591799
+12,12,log_rt,LoadLens indices,0.13805366241020733
+12,12,log_rt,13 load features,0.10531606480406508
+12,12,log_rt,Lexical + indices,0.4238947727864162
+12,12,log_rt,Lexical + 13 features,0.4241589136598266
+12,18,acc,LoadLens indices,-0.028483119409643542
+12,18,acc,13 load features,-0.04606362877865533
+12,18,acc,Lexical + indices,-0.053456684035213975
+12,18,acc,Lexical + 13 features,-0.02970338370537262
+12,18,log_rt,LoadLens indices,0.22477380093800337
+12,18,log_rt,13 load features,0.19413156432282452
+12,18,log_rt,Lexical + indices,0.5055739321743453
+12,18,log_rt,Lexical + 13 features,0.4979613738681342
+12,24,acc,LoadLens indices,-0.05607048621944455
+12,24,acc,13 load features,-0.06258314262421782
+12,24,acc,Lexical + indices,-0.13437865468445498
+12,24,acc,Lexical + 13 features,-0.08644022371395343
+12,24,log_rt,LoadLens indices,0.24827305577552283
+12,24,log_rt,13 load features,0.2733934959266331
+12,24,log_rt,Lexical + indices,0.481968728428228
+12,24,log_rt,Lexical + 13 features,0.5188657597345511
+13,6,acc,LoadLens indices,-0.026451207216841688
+13,6,acc,13 load features,-0.09463009964575408
+13,6,acc,Lexical + indices,-0.02635318322746949
+13,6,acc,Lexical + 13 features,-0.09899732503148129
+13,6,log_rt,LoadLens indices,0.18935785020568652
+13,6,log_rt,13 load features,0.18640322621220584
+13,6,log_rt,Lexical + indices,0.4880591025372981
+13,6,log_rt,Lexical + 13 features,0.447084664702147
+13,12,acc,LoadLens indices,-0.021572254860655393
+13,12,acc,13 load features,5.793355257455168e-05
+13,12,acc,Lexical + indices,0.015979459700173337
+13,12,acc,Lexical + 13 features,0.04324954728316788
+13,12,log_rt,LoadLens indices,0.13919153327676392
+13,12,log_rt,13 load features,0.15009094735645845
+13,12,log_rt,Lexical + indices,0.426355372912949
+13,12,log_rt,Lexical + 13 features,0.39377277219235884
+13,18,acc,LoadLens indices,0.0334384587994202
+13,18,acc,13 load features,0.029134103972197622
+13,18,acc,Lexical + indices,0.07532948110335957
+13,18,acc,Lexical + 13 features,0.08607751116414375
+13,18,log_rt,LoadLens indices,0.21412484602523563
+13,18,log_rt,13 load features,0.266904591109301
+13,18,log_rt,Lexical + indices,0.5096573251161589
+13,18,log_rt,Lexical + 13 features,0.5292733305691937
+13,24,acc,LoadLens indices,0.06664407086103163
+13,24,acc,13 load features,0.07194110154709388
+13,24,acc,Lexical + indices,0.09344617888017981
+13,24,acc,Lexical + 13 features,0.11307441377969374
+13,24,log_rt,LoadLens indices,0.229360640893442
+13,24,log_rt,13 load features,0.25895540398571526
+13,24,log_rt,Lexical + indices,0.5288580705876607
+13,24,log_rt,Lexical + 13 features,0.5570553810150276
+14,6,acc,LoadLens indices,-0.084753677533151
+14,6,acc,13 load features,-0.15616811248155127
+14,6,acc,Lexical + indices,-0.025606088393323123
+14,6,acc,Lexical + 13 features,-0.23051769867169303
+14,6,log_rt,LoadLens indices,-0.11093817751027002
+14,6,log_rt,13 load features,-0.1389335562221483
+14,6,log_rt,Lexical + indices,0.2595484794006072
+14,6,log_rt,Lexical + 13 features,0.24401587421729332
+14,12,acc,LoadLens indices,-0.04582765925272758
+14,12,acc,13 load features,-0.07889661906754797
+14,12,acc,Lexical + indices,-0.035477767827786444
+14,12,acc,Lexical + 13 features,-0.08366262029784899
+14,12,log_rt,LoadLens indices,-0.09851788747364498
+14,12,log_rt,13 load features,-0.02798858790058989
+14,12,log_rt,Lexical + indices,0.3894433906658388
+14,12,log_rt,Lexical + 13 features,0.40516775833474494
+14,18,acc,LoadLens indices,-0.04302208887058656
+14,18,acc,13 load features,-0.0036330488207607647
+14,18,acc,Lexical + indices,0.0019398645919215252
+14,18,acc,Lexical + 13 features,0.020027924104767947
+14,18,log_rt,LoadLens indices,-0.009604485017454145
+14,18,log_rt,13 load features,0.002241484036097252
+14,18,log_rt,Lexical + indices,0.4213287232890992
+14,18,log_rt,Lexical + 13 features,0.40680718998711496
+14,24,acc,LoadLens indices,-0.02285546788744308
+14,24,acc,13 load features,-0.03133481563168994
+14,24,acc,Lexical + indices,0.006478307561713859
+14,24,acc,Lexical + 13 features,-0.005871248507854698
+14,24,log_rt,LoadLens indices,0.06541229402062432
+14,24,log_rt,13 load features,0.06441148140520725
+14,24,log_rt,Lexical + indices,0.4944624778302501
+14,24,log_rt,Lexical + 13 features,0.43050285523991416
+15,6,acc,LoadLens indices,-0.11468851881108355
+15,6,acc,13 load features,-0.12518668556857082
+15,6,acc,Lexical + indices,-0.17991916423022336
+15,6,acc,Lexical + 13 features,-0.07573684450138618
+15,6,log_rt,LoadLens indices,-0.7073084267265235
+15,6,log_rt,13 load features,-0.6861622963499234
+15,6,log_rt,Lexical + indices,-0.5047046802769632
+15,6,log_rt,Lexical + 13 features,-0.6180203810963945
+15,12,acc,LoadLens indices,0.1725470282672401
+15,12,acc,13 load features,0.1554173313319569
+15,12,acc,Lexical + indices,0.2959088562871851
+15,12,acc,Lexical + 13 features,0.23062749817372508
+15,12,log_rt,LoadLens indices,0.0385594441968633
+15,12,log_rt,13 load features,0.02875649701372418
+15,12,log_rt,Lexical + indices,0.27607620921452025
+15,12,log_rt,Lexical + 13 features,0.3378601933686185
+15,18,acc,LoadLens indices,0.19123861330776248
+15,18,acc,13 load features,0.1568879381118845
+15,18,acc,Lexical + indices,0.2704907849596997
+15,18,acc,Lexical + 13 features,0.24573071703718607
+15,18,log_rt,LoadLens indices,0.07929298774904026
+15,18,log_rt,13 load features,0.1562797912271392
+15,18,log_rt,Lexical + indices,0.3361526560359154
+15,18,log_rt,Lexical + 13 features,0.409303579076676
+15,24,acc,LoadLens indices,0.183526234008353
+15,24,acc,13 load features,0.13004112617629104
+15,24,acc,Lexical + indices,0.2722514137348304
+15,24,acc,Lexical + 13 features,0.20235896409601828
+15,24,log_rt,LoadLens indices,0.12188102728571171
+15,24,log_rt,13 load features,0.13440197308250468
+15,24,log_rt,Lexical + indices,0.3426452777234412
+15,24,log_rt,Lexical + 13 features,0.40790943676626734
+16,6,acc,LoadLens indices,0.09712195429726245
+16,6,acc,13 load features,-0.010800061611910161
+16,6,acc,Lexical + indices,0.10292300342918381
+16,6,acc,Lexical + 13 features,0.05465606183780358
+16,6,log_rt,LoadLens indices,0.25301959914173755
+16,6,log_rt,13 load features,0.21665808222539573
+16,6,log_rt,Lexical + indices,0.29731353903861946
+16,6,log_rt,Lexical + 13 features,0.364718876500687
+16,12,acc,LoadLens indices,0.11589139248179647
+16,12,acc,13 load features,0.1288957162520029
+16,12,acc,Lexical + indices,0.16256859079883312
+16,12,acc,Lexical + 13 features,0.1380770129164699
+16,12,log_rt,LoadLens indices,0.28887588902939554
+16,12,log_rt,13 load features,0.33609516109277704
+16,12,log_rt,Lexical + indices,0.3013129091821912
+16,12,log_rt,Lexical + 13 features,0.3835810561776549
+16,18,acc,LoadLens indices,0.17513206583329544
+16,18,acc,13 load features,0.16619823523694066
+16,18,acc,Lexical + indices,0.19529856273870172
+16,18,acc,Lexical + 13 features,0.19468484705022326
+16,18,log_rt,LoadLens indices,0.28773936051965643
+16,18,log_rt,13 load features,0.3117051998922348
+16,18,log_rt,Lexical + indices,0.26054179398029975
+16,18,log_rt,Lexical + 13 features,0.34852889943609155
+16,24,acc,LoadLens indices,0.17906149293616413
+16,24,acc,13 load features,0.15348199472191548
+16,24,acc,Lexical + indices,0.19858698873724856
+16,24,acc,Lexical + 13 features,0.18640781584350485
+16,24,log_rt,LoadLens indices,0.30683372642767515
+16,24,log_rt,13 load features,0.37354364560473685
+16,24,log_rt,Lexical + indices,0.2774387381862281
+16,24,log_rt,Lexical + 13 features,0.3880963218187984
+17,6,acc,LoadLens indices,0.07643696696097402
+17,6,acc,13 load features,0.08626002402592359
+17,6,acc,Lexical + indices,0.14020361652714242
+17,6,acc,Lexical + 13 features,0.13805695954050945
+17,6,log_rt,LoadLens indices,0.08614083734463562
+17,6,log_rt,13 load features,0.059969565697708616
+17,6,log_rt,Lexical + indices,0.2688709202657915
+17,6,log_rt,Lexical + 13 features,0.3697652521051451
+17,12,acc,LoadLens indices,0.09247715637077225
+17,12,acc,13 load features,0.09494357158442646
+17,12,acc,Lexical + indices,0.14939164879120614
+17,12,acc,Lexical + 13 features,0.14496862398947707
+17,12,log_rt,LoadLens indices,0.12919761235011984
+17,12,log_rt,13 load features,0.10985557234746945
+17,12,log_rt,Lexical + indices,0.4276107245140689
+17,12,log_rt,Lexical + 13 features,0.4651399430832298
+17,18,acc,LoadLens indices,0.10217018315904203
+17,18,acc,13 load features,0.09449559345753988
+17,18,acc,Lexical + indices,0.15618201994707515
+17,18,acc,Lexical + 13 features,0.13401680800548532
+17,18,log_rt,LoadLens indices,0.15725634564733848
+17,18,log_rt,13 load features,0.14192960525132126
+17,18,log_rt,Lexical + indices,0.4446268337309931
+17,18,log_rt,Lexical + 13 features,0.48563523769048
+17,24,acc,LoadLens indices,0.1008224010071811
+17,24,acc,13 load features,0.09354859948096539
+17,24,acc,Lexical + indices,0.1199632702073471
+17,24,acc,Lexical + 13 features,0.12319937303777473
+17,24,log_rt,LoadLens indices,0.1732830910076708
+17,24,log_rt,13 load features,0.18102384853266928
+17,24,log_rt,Lexical + indices,0.42727770941258725
+17,24,log_rt,Lexical + 13 features,0.49299076131669894
+18,6,acc,LoadLens indices,-0.13045774625441164
+18,6,acc,13 load features,-0.108013438615153
+18,6,acc,Lexical + indices,-0.006089280419703025
+18,6,acc,Lexical + 13 features,-0.03762413006813503
+18,6,log_rt,LoadLens indices,0.23222995301688132
+18,6,log_rt,13 load features,-0.10816227420564584
+18,6,log_rt,Lexical + indices,0.4705192696846435
+18,6,log_rt,Lexical + 13 features,-0.17451903060077667
+18,12,acc,LoadLens indices,-0.6845530092208867
+18,12,acc,13 load features,-0.47595085604595044
+18,12,acc,Lexical + indices,-0.4578760189415232
+18,12,acc,Lexical + 13 features,-0.37378284060702627
+18,12,log_rt,LoadLens indices,0.16882976107371184
+18,12,log_rt,13 load features,0.12893041318438747
+18,12,log_rt,Lexical + indices,0.3991544488781701
+18,12,log_rt,Lexical + 13 features,-0.16465109178301818
+18,18,acc,LoadLens indices,-0.5876506310882206
+18,18,acc,13 load features,-0.5142542874701608
+18,18,acc,Lexical + indices,-0.39781957808781376
+18,18,acc,Lexical + 13 features,-0.438268316499282
+18,18,log_rt,LoadLens indices,0.2054930871335131
+18,18,log_rt,13 load features,0.2701515355441393
+18,18,log_rt,Lexical + indices,0.44879307719321726
+18,18,log_rt,Lexical + 13 features,0.38055129936487453
+18,24,acc,LoadLens indices,-0.5088023773997683
+18,24,acc,13 load features,-0.4318471594351423
+18,24,acc,Lexical + indices,-0.36351777957235054
+18,24,acc,Lexical + 13 features,-0.34291331453400486
+18,24,log_rt,LoadLens indices,0.2280426845423228
+18,24,log_rt,13 load features,0.2047197833408524
+18,24,log_rt,Lexical + indices,0.4810785322671789
+18,24,log_rt,Lexical + 13 features,0.4567895438830909
+19,6,acc,LoadLens indices,0.1930053688237493
+19,6,acc,13 load features,0.004540603219401751
+19,6,acc,Lexical + indices,0.21205771127494377
+19,6,acc,Lexical + 13 features,0.17175156330794872
+19,6,log_rt,LoadLens indices,0.10940848432585315
+19,6,log_rt,13 load features,0.1234550203608481
+19,6,log_rt,Lexical + indices,0.4247519728957142
+19,6,log_rt,Lexical + 13 features,0.4579951832020728
+19,12,acc,LoadLens indices,0.13833100620191263
+19,12,acc,13 load features,0.11964886842456202
+19,12,acc,Lexical + indices,0.1813864860492469
+19,12,acc,Lexical + 13 features,0.17366559899719713
+19,12,log_rt,LoadLens indices,0.040200705365664446
+19,12,log_rt,13 load features,0.12695105793309447
+19,12,log_rt,Lexical + indices,0.3533721282861607
+19,12,log_rt,Lexical + 13 features,0.38347257376230526
+19,18,acc,LoadLens indices,0.11937636868969059
+19,18,acc,13 load features,0.10482219998605569
+19,18,acc,Lexical + indices,0.15848513084792837
+19,18,acc,Lexical + 13 features,0.1531976691186503
+19,18,log_rt,LoadLens indices,0.14294361373997022
+19,18,log_rt,13 load features,0.16160317343490738
+19,18,log_rt,Lexical + indices,0.40045661949611266
+19,18,log_rt,Lexical + 13 features,0.40095752014951236
+19,24,acc,LoadLens indices,0.1646944939571835
+19,24,acc,13 load features,0.1417964466158783
+19,24,acc,Lexical + indices,0.20415920913088648
+19,24,acc,Lexical + 13 features,0.2037522148724441
+19,24,log_rt,LoadLens indices,0.20018462409200755
+19,24,log_rt,13 load features,0.2076181105545164
+19,24,log_rt,Lexical + indices,0.4521115570348363
+19,24,log_rt,Lexical + 13 features,0.4370316356535008
+20,6,acc,LoadLens indices,0.1670288650804136
+20,6,acc,13 load features,0.06979063293560539
+20,6,acc,Lexical + indices,-0.005676598320590198
+20,6,acc,Lexical + 13 features,0.034635602588962255
+20,6,log_rt,LoadLens indices,0.11704164347982271
+20,6,log_rt,13 load features,-0.24999249393813638
+20,6,log_rt,Lexical + indices,0.13279732042007275
+20,6,log_rt,Lexical + 13 features,0.2535430319189377
+20,12,acc,LoadLens indices,0.12274200861113149
+20,12,acc,13 load features,0.09063365403566259
+20,12,acc,Lexical + indices,0.11120149868474227
+20,12,acc,Lexical + 13 features,0.11941905446411749
+20,12,log_rt,LoadLens indices,0.14822990691439986
+20,12,log_rt,13 load features,0.1144824309699417
+20,12,log_rt,Lexical + indices,0.2478931257098964
+20,12,log_rt,Lexical + 13 features,0.2693319729248088
+20,18,acc,LoadLens indices,0.1842477104229121
+20,18,acc,13 load features,0.11874337142753577
+20,18,acc,Lexical + indices,0.11703183051704302
+20,18,acc,Lexical + 13 features,0.12205874812332629
+20,18,log_rt,LoadLens indices,0.16813714190142348
+20,18,log_rt,13 load features,0.14540266064083296
+20,18,log_rt,Lexical + indices,0.24110779102803337
+20,18,log_rt,Lexical + 13 features,0.30537524655807957
+20,24,acc,LoadLens indices,0.16512379292531942
+20,24,acc,13 load features,0.1392374737698706
+20,24,acc,Lexical + indices,0.13572687030814845
+20,24,acc,Lexical + 13 features,0.16171578457564417
+20,24,log_rt,LoadLens indices,0.16869399556844766
+20,24,log_rt,13 load features,0.17926586679746126
+20,24,log_rt,Lexical + indices,0.26702364555542657
+20,24,log_rt,Lexical + 13 features,0.3439980087556047
+21,6,acc,LoadLens indices,0.10967863165030534
+21,6,acc,13 load features,0.12413071973228818
+21,6,acc,Lexical + indices,0.08211880988485787
+21,6,acc,Lexical + 13 features,0.12087869524807515
+21,6,log_rt,LoadLens indices,-0.12341441288989063
+21,6,log_rt,13 load features,-0.052367226169402814
+21,6,log_rt,Lexical + indices,0.07084653649231676
+21,6,log_rt,Lexical + 13 features,0.0868894707523643
+21,12,acc,LoadLens indices,0.134708900421891
+21,12,acc,13 load features,0.13616846622064582
+21,12,acc,Lexical + indices,0.18407694420345488
+21,12,acc,Lexical + 13 features,0.15182137821689112
+21,12,log_rt,LoadLens indices,-0.030525461385423558
+21,12,log_rt,13 load features,0.124523452618571
+21,12,log_rt,Lexical + indices,0.1911463513545446
+21,12,log_rt,Lexical + 13 features,0.28734772544185183
+21,18,acc,LoadLens indices,0.1088352600371959
+21,18,acc,13 load features,0.12021131175278854
+21,18,acc,Lexical + indices,0.07529929770696286
+21,18,acc,Lexical + 13 features,0.09729093035430258
+21,18,log_rt,LoadLens indices,0.024844736134284617
+21,18,log_rt,13 load features,0.23602780804769885
+21,18,log_rt,Lexical + indices,0.20068698311577837
+21,18,log_rt,Lexical + 13 features,0.3199349818641235
+21,24,acc,LoadLens indices,0.11519177272090508
+21,24,acc,13 load features,0.1421994941426178
+21,24,acc,Lexical + indices,0.10606521395976232
+21,24,acc,Lexical + 13 features,0.1258819270345788
+21,24,log_rt,LoadLens indices,0.04617799150698987
+21,24,log_rt,13 load features,0.22330565701170502
+21,24,log_rt,Lexical + indices,0.18966618197602403
+21,24,log_rt,Lexical + 13 features,0.3288244031344265
+22,6,acc,LoadLens indices,0.21050144076589428
+22,6,acc,13 load features,0.017269620182460588
+22,6,acc,Lexical + indices,0.21067049179759934
+22,6,acc,Lexical + 13 features,0.05453638909183178
+22,6,log_rt,LoadLens indices,-0.04744311441198379
+22,6,log_rt,13 load features,0.22274428136814728
+22,6,log_rt,Lexical + indices,0.37945037150011984
+22,6,log_rt,Lexical + 13 features,0.40344507426163656
+22,12,acc,LoadLens indices,0.20923511183801347
+22,12,acc,13 load features,0.07035256034477944
+22,12,acc,Lexical + indices,0.20326174830417143
+22,12,acc,Lexical + 13 features,0.12811698445317654
+22,12,log_rt,LoadLens indices,0.10473088078056636
+22,12,log_rt,13 load features,0.16874974806714604
+22,12,log_rt,Lexical + indices,0.39808363138167535
+22,12,log_rt,Lexical + 13 features,0.504540395280889
+22,18,acc,LoadLens indices,0.21715545860383423
+22,18,acc,13 load features,0.10632794299294479
+22,18,acc,Lexical + indices,0.24492520307519416
+22,18,acc,Lexical + 13 features,0.15548128292271923
+22,18,log_rt,LoadLens indices,0.17433000185110192
+22,18,log_rt,13 load features,0.26282155545071284
+22,18,log_rt,Lexical + indices,0.40252325816819146
+22,18,log_rt,Lexical + 13 features,0.4654039147673483
+22,24,acc,LoadLens indices,0.20914777169557486
+22,24,acc,13 load features,0.11352723827462396
+22,24,acc,Lexical + indices,0.200134809231431
+22,24,acc,Lexical + 13 features,0.14455321396867649
+22,24,log_rt,LoadLens indices,0.221154189440122
+22,24,log_rt,13 load features,0.24814701006244988
+22,24,log_rt,Lexical + indices,0.3676165570117047
+22,24,log_rt,Lexical + 13 features,0.41091118782944847
+23,6,acc,LoadLens indices,0.026493071995240647
+23,6,acc,13 load features,0.0991591867321705
+23,6,acc,Lexical + indices,0.02121842744782776
+23,6,acc,Lexical + 13 features,0.04042640900887051
+23,6,log_rt,LoadLens indices,0.1802670055330543
+23,6,log_rt,13 load features,0.19698677286388888
+23,6,log_rt,Lexical + indices,0.33031238739670243
+23,6,log_rt,Lexical + 13 features,0.4098126633842606
+23,12,acc,LoadLens indices,0.161643800203791
+23,12,acc,13 load features,0.10919200937035267
+23,12,acc,Lexical + indices,0.20801929821393927
+23,12,acc,Lexical + 13 features,0.1674571227632916
+23,12,log_rt,LoadLens indices,0.1409081875629351
+23,12,log_rt,13 load features,0.1935487010876057
+23,12,log_rt,Lexical + indices,0.31084967028283794
+23,12,log_rt,Lexical + 13 features,0.4570542486327007
+23,18,acc,LoadLens indices,0.15978132280453894
+23,18,acc,13 load features,0.14570449352390813
+23,18,acc,Lexical + indices,0.2539822727501231
+23,18,acc,Lexical + 13 features,0.21706606063479927
+23,18,log_rt,LoadLens indices,0.19476260457697403
+23,18,log_rt,13 load features,0.16482052484935594
+23,18,log_rt,Lexical + indices,0.3358053045796696
+23,18,log_rt,Lexical + 13 features,0.4221667709305512
+23,24,acc,LoadLens indices,0.1623244311454637
+23,24,acc,13 load features,0.15345085202198794
+23,24,acc,Lexical + indices,0.25160899897697087
+23,24,acc,Lexical + 13 features,0.22084085976823287
+23,24,log_rt,LoadLens indices,0.20800921163765473
+23,24,log_rt,13 load features,0.2826622436020855
+23,24,log_rt,Lexical + indices,0.3501670524504559
+23,24,log_rt,Lexical + 13 features,0.4884663564563081
+24,6,acc,LoadLens indices,0.10677654746724807
+24,6,acc,13 load features,-0.08350244330879075
+24,6,acc,Lexical + indices,0.08826477397804
+24,6,acc,Lexical + 13 features,-0.018207475489685043
+24,6,log_rt,LoadLens indices,-0.11839824865804927
+24,6,log_rt,13 load features,-0.1329418213965261
+24,6,log_rt,Lexical + indices,0.015071689147395428
+24,6,log_rt,Lexical + 13 features,0.046039204715815685
+24,12,acc,LoadLens indices,0.1225270032083684
+24,12,acc,13 load features,0.05911993489887546
+24,12,acc,Lexical + indices,0.07418097912064747
+24,12,acc,Lexical + 13 features,0.06766864155412777
+24,12,log_rt,LoadLens indices,0.14216353572196572
+24,12,log_rt,13 load features,0.25069044151904185
+24,12,log_rt,Lexical + indices,0.0786900740905736
+24,12,log_rt,Lexical + 13 features,0.2511948882614323
+24,18,acc,LoadLens indices,0.1251155536569024
+24,18,acc,13 load features,0.12301399825698667
+24,18,acc,Lexical + indices,0.09427456331277151
+24,18,acc,Lexical + 13 features,0.10077439180507852
+24,18,log_rt,LoadLens indices,0.1318246744688929
+24,18,log_rt,13 load features,0.22087000048722238
+24,18,log_rt,Lexical + indices,0.08198104155435182
+24,18,log_rt,Lexical + 13 features,0.23604327939772685
+24,24,acc,LoadLens indices,0.1164964726136386
+24,24,acc,13 load features,0.13180251145904587
+24,24,acc,Lexical + indices,0.1310163606081871
+24,24,acc,Lexical + 13 features,0.1291839758042609
+24,24,log_rt,LoadLens indices,0.1435669451227255
+24,24,log_rt,13 load features,0.21074497028311467
+24,24,log_rt,Lexical + indices,0.0783209934419209
+24,24,log_rt,Lexical + 13 features,0.21214527319211052
+25,6,acc,LoadLens indices,-0.6385812488990776
+25,6,acc,13 load features,-0.9771045316447768
+25,6,acc,Lexical + indices,-0.5809834442472268
+25,6,acc,Lexical + 13 features,-0.7765804424222522
+25,6,log_rt,LoadLens indices,0.08810411431117615
+25,6,log_rt,13 load features,0.13496714792128106
+25,6,log_rt,Lexical + indices,0.1474955447184183
+25,6,log_rt,Lexical + 13 features,0.41274945394408624
+25,12,acc,LoadLens indices,-0.3069394110233852
+25,12,acc,13 load features,-0.5824144396742563
+25,12,acc,Lexical + indices,-0.29630084705687576
+25,12,acc,Lexical + 13 features,-0.4288124472652328
+25,12,log_rt,LoadLens indices,0.04043176086383904
+25,12,log_rt,13 load features,0.09875743716058893
+25,12,log_rt,Lexical + indices,0.2985551620055662
+25,12,log_rt,Lexical + 13 features,0.39846739191304126
+25,18,acc,LoadLens indices,-0.3258653651355923
+25,18,acc,13 load features,-0.4491089832280686
+25,18,acc,Lexical + indices,-0.25466076308253904
+25,18,acc,Lexical + 13 features,-0.2749074246614289
+25,18,log_rt,LoadLens indices,-0.028794483238754554
+25,18,log_rt,13 load features,0.08892755888017378
+25,18,log_rt,Lexical + indices,0.2457091686696219
+25,18,log_rt,Lexical + 13 features,0.38401887172228855
+25,24,acc,LoadLens indices,-0.06213481222100126
+25,24,acc,13 load features,-0.17313843800505047
+25,24,acc,Lexical + indices,-0.008595110416187657
+25,24,acc,Lexical + 13 features,-0.0782427352996955
+25,24,log_rt,LoadLens indices,0.15051015420718183
+25,24,log_rt,13 load features,0.299458806792268
+25,24,log_rt,Lexical + indices,0.32363070327170196
+25,24,log_rt,Lexical + 13 features,0.44992805376502076
+26,6,acc,LoadLens indices,-0.3573488867772774
+26,6,acc,13 load features,-0.38856808902014106
+26,6,acc,Lexical + indices,-0.2727824844637683
+26,6,acc,Lexical + 13 features,-0.3494859106249193
+26,6,log_rt,LoadLens indices,0.1698715623383117
+26,6,log_rt,13 load features,0.14777679282386147
+26,6,log_rt,Lexical + indices,0.32583556911089917
+26,6,log_rt,Lexical + 13 features,0.3211080003408061
+26,12,acc,LoadLens indices,-0.1001893526389308
+26,12,acc,13 load features,-0.14555266411800982
+26,12,acc,Lexical + indices,-0.05100497975792151
+26,12,acc,Lexical + 13 features,-0.113967016877067
+26,12,log_rt,LoadLens indices,0.25239716747317176
+26,12,log_rt,13 load features,0.20682959832833392
+26,12,log_rt,Lexical + indices,0.32999665263988853
+26,12,log_rt,Lexical + 13 features,0.4010409874118769
+26,18,acc,LoadLens indices,-0.17128211130066684
+26,18,acc,13 load features,-0.27267601150126697
+26,18,acc,Lexical + indices,-0.03203843255657168
+26,18,acc,Lexical + 13 features,-0.14145226596014604
+26,18,log_rt,LoadLens indices,0.3139160943943995
+26,18,log_rt,13 load features,0.2651228051733926
+26,18,log_rt,Lexical + indices,0.4807227959856766
+26,18,log_rt,Lexical + 13 features,0.5077413710440067
+26,24,acc,LoadLens indices,-0.0340615511720157
+26,24,acc,13 load features,-0.14881616952090337
+26,24,acc,Lexical + indices,0.08553664130297478
+26,24,acc,Lexical + 13 features,-0.0172000095339524
+26,24,log_rt,LoadLens indices,0.3164078039519471
+26,24,log_rt,13 load features,0.2976424270206184
+26,24,log_rt,Lexical + indices,0.4625710365222281
+26,24,log_rt,Lexical + 13 features,0.4924380008274212
+27,6,acc,LoadLens indices,-0.031550852805295904
+27,6,acc,13 load features,0.026330279633877685
+27,6,acc,Lexical + indices,0.049424213434517195
+27,6,acc,Lexical + 13 features,0.03987877720168087
+27,6,log_rt,LoadLens indices,-0.08425897936848625
+27,6,log_rt,13 load features,-0.20123746987646096
+27,6,log_rt,Lexical + indices,0.30910765462424417
+27,6,log_rt,Lexical + 13 features,0.23255174382105515
+27,12,acc,LoadLens indices,-0.0853012956094632
+27,12,acc,13 load features,0.09769416346659743
+27,12,acc,Lexical + indices,-0.017873740034341168
+27,12,acc,Lexical + 13 features,0.1306827842035011
+27,12,log_rt,LoadLens indices,-0.04055332892932251
+27,12,log_rt,13 load features,-0.1508250886725362
+27,12,log_rt,Lexical + indices,0.3546958677171699
+27,12,log_rt,Lexical + 13 features,0.3367473121201626
+27,18,acc,LoadLens indices,0.1204516282850776
+27,18,acc,13 load features,0.18538504013363566
+27,18,acc,Lexical + indices,0.14914701250825035
+27,18,acc,Lexical + 13 features,0.1875116721860095
+27,18,log_rt,LoadLens indices,-0.007713509716480882
+27,18,log_rt,13 load features,0.07139785590160863
+27,18,log_rt,Lexical + indices,0.34682771980770133
+27,18,log_rt,Lexical + 13 features,0.36190583682336164
+27,24,acc,LoadLens indices,0.09138774930380433
+27,24,acc,13 load features,0.14828121479554912
+27,24,acc,Lexical + indices,0.14037978892970449
+27,24,acc,Lexical + 13 features,0.16960272462366432
+27,24,log_rt,LoadLens indices,-0.05804053380362961
+27,24,log_rt,13 load features,0.009792316499534492
+27,24,log_rt,Lexical + indices,0.3398991393680961
+27,24,log_rt,Lexical + 13 features,0.3538043709807114
+28,6,acc,LoadLens indices,0.04302479165456308
+28,6,acc,13 load features,-0.057692220007589556
+28,6,acc,Lexical + indices,-0.01173832314788159
+28,6,acc,Lexical + 13 features,-0.015450679924942534
+28,6,log_rt,LoadLens indices,0.2765412486728758
+28,6,log_rt,13 load features,0.20679944517752735
+28,6,log_rt,Lexical + indices,0.4550188507551881
+28,6,log_rt,Lexical + 13 features,0.4565111441092382
+28,12,acc,LoadLens indices,0.01637821419986918
+28,12,acc,13 load features,-0.1233014590952477
+28,12,acc,Lexical + indices,0.049580079303569
+28,12,acc,Lexical + 13 features,-0.006291610605545284
+28,12,log_rt,LoadLens indices,0.1760917568817676
+28,12,log_rt,13 load features,0.056082659983917815
+28,12,log_rt,Lexical + indices,0.4212357840518637
+28,12,log_rt,Lexical + 13 features,0.4377633507050618
+28,18,acc,LoadLens indices,-0.1848505382076635
+28,18,acc,13 load features,-0.29842764289944346
+28,18,acc,Lexical + indices,-0.11679244597647864
+28,18,acc,Lexical + 13 features,-0.17391612079194152
+28,18,log_rt,LoadLens indices,0.08505151677268041
+28,18,log_rt,13 load features,0.08952939842410212
+28,18,log_rt,Lexical + indices,0.42971667111562417
+28,18,log_rt,Lexical + 13 features,0.4672144854626513
+28,24,acc,LoadLens indices,0.01590135076320276
+28,24,acc,13 load features,-0.0645810607043864
+28,24,acc,Lexical + indices,0.0898483975241372
+28,24,acc,Lexical + 13 features,0.009917730611869735
+28,24,log_rt,LoadLens indices,0.18181994338509688
+28,24,log_rt,13 load features,0.19169654752275778
+28,24,log_rt,Lexical + indices,0.42902325071519387
+28,24,log_rt,Lexical + 13 features,0.5074969548440462
+29,6,acc,LoadLens indices,-0.02416789723639634
+29,6,acc,13 load features,-0.09730348917511722
+29,6,acc,Lexical + indices,0.0840685236594223
+29,6,acc,Lexical + 13 features,0.033322354959360645
+29,6,log_rt,LoadLens indices,0.09289155838102381
+29,6,log_rt,13 load features,0.1792876244888667
+29,6,log_rt,Lexical + indices,0.23304072256101593
+29,6,log_rt,Lexical + 13 features,0.3570798310527845
+29,12,acc,LoadLens indices,0.0694521019548503
+29,12,acc,13 load features,0.008913188438267272
+29,12,acc,Lexical + indices,0.04497054396514344
+29,12,acc,Lexical + 13 features,0.033250298865225125
+29,12,log_rt,LoadLens indices,0.1621737226999821
+29,12,log_rt,13 load features,0.23642565880290234
+29,12,log_rt,Lexical + indices,0.38029648344449607
+29,12,log_rt,Lexical + 13 features,0.4409982007252281
+29,18,acc,LoadLens indices,0.06724626378472154
+29,18,acc,13 load features,0.021032547146221714
+29,18,acc,Lexical + indices,0.06555242215316248
+29,18,acc,Lexical + 13 features,0.05591584833259233
+29,18,log_rt,LoadLens indices,0.12109369971476969
+29,18,log_rt,13 load features,0.121095186366725
+29,18,log_rt,Lexical + indices,0.3756534886663143
+29,18,log_rt,Lexical + 13 features,0.4165574589836377
+29,24,acc,LoadLens indices,0.06496034883393886
+29,24,acc,13 load features,0.037496173215553874
+29,24,acc,Lexical + indices,0.020463333892705715
+29,24,acc,Lexical + 13 features,0.048140338831053064
+29,24,log_rt,LoadLens indices,0.13703005525599377
+29,24,log_rt,13 load features,0.1568342610675545
+29,24,log_rt,Lexical + indices,0.38726778153244934
+29,24,log_rt,Lexical + 13 features,0.44027252750789847
+30,6,acc,LoadLens indices,-0.027610925661230024
+30,6,acc,13 load features,-0.04149320170942872
+30,6,acc,Lexical + indices,0.01577600853231864
+30,6,acc,Lexical + 13 features,-0.013568262672703613
+30,6,log_rt,LoadLens indices,0.14961074017138676
+30,6,log_rt,13 load features,0.17256777206882512
+30,6,log_rt,Lexical + indices,0.5420979940737882
+30,6,log_rt,Lexical + 13 features,0.5886816055130781
+30,12,acc,LoadLens indices,-0.04160726249797464
+30,12,acc,13 load features,-0.03279268297319926
+30,12,acc,Lexical + indices,-0.1342081462831699
+30,12,acc,Lexical + 13 features,0.0023578235931900338
+30,12,log_rt,LoadLens indices,0.08922668571594694
+30,12,log_rt,13 load features,-0.005884681196267394
+30,12,log_rt,Lexical + indices,0.5074856666287464
+30,12,log_rt,Lexical + 13 features,0.469044009803376
+30,18,acc,LoadLens indices,-0.029619629316329332
+30,18,acc,13 load features,-0.013063048490902007
+30,18,acc,Lexical + indices,-0.017295020490717627
+30,18,acc,Lexical + 13 features,0.029619798171022116
+30,18,log_rt,LoadLens indices,0.14925795656780816
+30,18,log_rt,13 load features,0.10779081589037187
+30,18,log_rt,Lexical + indices,0.5223137883000472
+30,18,log_rt,Lexical + 13 features,0.5302138263819812
+30,24,acc,LoadLens indices,-0.03698753095969787
+30,24,acc,13 load features,-0.02680600186285642
+30,24,acc,Lexical + indices,-0.07817273181201667
+30,24,acc,Lexical + 13 features,0.0014316488176552289
+30,24,log_rt,LoadLens indices,0.1348946793215563
+30,24,log_rt,13 load features,0.08455935865639996
+30,24,log_rt,Lexical + indices,0.48709740584189043
+30,24,log_rt,Lexical + 13 features,0.501607335921904
+31,6,acc,LoadLens indices,-0.005679176280963372
+31,6,acc,13 load features,-0.010655401603115955
+31,6,acc,Lexical + indices,0.01924283683247119
+31,6,acc,Lexical + 13 features,0.021431280260925112
+31,6,log_rt,LoadLens indices,0.013914016670516949
+31,6,log_rt,13 load features,-0.024124526329464935
+31,6,log_rt,Lexical + indices,0.32394081738975034
+31,6,log_rt,Lexical + 13 features,0.2970644058201024
+31,12,acc,LoadLens indices,-0.03303108699524815
+31,12,acc,13 load features,-0.03751966142338059
+31,12,acc,Lexical + indices,-0.0017490885185691418
+31,12,acc,Lexical + 13 features,-0.0028914194485858413
+31,12,log_rt,LoadLens indices,0.03213421051506393
+31,12,log_rt,13 load features,0.0632288899234047
+31,12,log_rt,Lexical + indices,0.36136407714171515
+31,12,log_rt,Lexical + 13 features,0.3555989720541173
+31,18,acc,LoadLens indices,-0.055112990263788575
+31,18,acc,13 load features,-0.048728889027393585
+31,18,acc,Lexical + indices,-0.013100650361988597
+31,18,acc,Lexical + 13 features,-0.012060456532458907
+31,18,log_rt,LoadLens indices,0.027886313696227405
+31,18,log_rt,13 load features,0.08052621175099595
+31,18,log_rt,Lexical + indices,0.37407314302822925
+31,18,log_rt,Lexical + 13 features,0.3945014197348572
+31,24,acc,LoadLens indices,-0.061058216644023444
+31,24,acc,13 load features,-0.06266576849778605
+31,24,acc,Lexical + indices,-0.02835082747776929
+31,24,acc,Lexical + 13 features,-0.024640925649053402
+31,24,log_rt,LoadLens indices,0.023302776142474557
+31,24,log_rt,13 load features,0.1062804014889207
+31,24,log_rt,Lexical + indices,0.3504738967240648
+31,24,log_rt,Lexical + 13 features,0.37550543008895054
+32,6,acc,LoadLens indices,0.03543010905574917
+32,6,acc,13 load features,0.07180095711354662
+32,6,acc,Lexical + indices,0.12561158792023475
+32,6,acc,Lexical + 13 features,0.038621861545289904
+32,6,log_rt,LoadLens indices,0.26485537454301
+32,6,log_rt,13 load features,0.2100691495800152
+32,6,log_rt,Lexical + indices,0.30202261841285594
+32,6,log_rt,Lexical + 13 features,0.37471745307271176
+32,12,acc,LoadLens indices,0.06699677267846005
+32,12,acc,13 load features,-0.02996398547360113
+32,12,acc,Lexical + indices,0.04890911533490849
+32,12,acc,Lexical + 13 features,-0.08313669010371849
+32,12,log_rt,LoadLens indices,0.13505494843805488
+32,12,log_rt,13 load features,0.06032806371389132
+32,12,log_rt,Lexical + indices,0.2545080118394033
+32,12,log_rt,Lexical + 13 features,0.2609652969429348
+32,18,acc,LoadLens indices,0.025677037113847723
+32,18,acc,13 load features,-0.09160458210897349
+32,18,acc,Lexical + indices,0.089199063300469
+32,18,acc,Lexical + 13 features,-0.022930853320491718
+32,18,log_rt,LoadLens indices,0.24267300490657873
+32,18,log_rt,13 load features,0.17543188858579795
+32,18,log_rt,Lexical + indices,0.27853034523972775
+32,18,log_rt,Lexical + 13 features,0.30645518833141516
+32,24,acc,LoadLens indices,0.03580579334536693
+32,24,acc,13 load features,-0.012665573803150698
+32,24,acc,Lexical + indices,0.07349045387956799
+32,24,acc,Lexical + 13 features,-0.010201228537444651
+32,24,log_rt,LoadLens indices,0.29009663954896536
+32,24,log_rt,13 load features,0.28090836465596036
+32,24,log_rt,Lexical + indices,0.27865138573207504
+32,24,log_rt,Lexical + 13 features,0.36215318214378345
+33,6,acc,LoadLens indices,0.006664172641906441
+33,6,acc,13 load features,0.06505581849963038
+33,6,acc,Lexical + indices,-0.10703379144232561
+33,6,acc,Lexical + 13 features,0.10080594403845844
+33,6,log_rt,LoadLens indices,0.04857692400578617
+33,6,log_rt,13 load features,0.05634345472866342
+33,6,log_rt,Lexical + indices,0.3477774966839624
+33,6,log_rt,Lexical + 13 features,0.39799473372040917
+33,12,acc,LoadLens indices,0.023938044060943575
+33,12,acc,13 load features,0.0318381741877527
+33,12,acc,Lexical + indices,0.06271484641676162
+33,12,acc,Lexical + 13 features,0.08095883029396
+33,12,log_rt,LoadLens indices,0.03634867604567493
+33,12,log_rt,13 load features,0.10778895541296607
+33,12,log_rt,Lexical + indices,0.3975174941213536
+33,12,log_rt,Lexical + 13 features,0.462890870098867
+33,18,acc,LoadLens indices,0.016524820065273227
+33,18,acc,13 load features,0.02836438340313263
+33,18,acc,Lexical + indices,0.05036194906783997
+33,18,acc,Lexical + 13 features,0.049152549091686315
+33,18,log_rt,LoadLens indices,0.12359782568279964
+33,18,log_rt,13 load features,0.1392723250937108
+33,18,log_rt,Lexical + indices,0.41335577234055654
+33,18,log_rt,Lexical + 13 features,0.4401300640619975
+33,24,acc,LoadLens indices,0.007673864953266718
+33,24,acc,13 load features,0.0273522268553692
+33,24,acc,Lexical + indices,0.05515119254286338
+33,24,acc,Lexical + 13 features,0.07094541141356459
+33,24,log_rt,LoadLens indices,0.1743967818994001
+33,24,log_rt,13 load features,0.18751711413031835
+33,24,log_rt,Lexical + indices,0.47227134559848116
+33,24,log_rt,Lexical + 13 features,0.44281912910413834
+34,6,acc,LoadLens indices,0.06143071145465673
+34,6,acc,13 load features,0.09363747493956542
+34,6,acc,Lexical + indices,0.06195832238673604
+34,6,acc,Lexical + 13 features,0.1017445227846262
+34,6,log_rt,LoadLens indices,0.08592324908301185
+34,6,log_rt,13 load features,0.0029897445449627025
+34,6,log_rt,Lexical + indices,0.08119752967565708
+34,6,log_rt,Lexical + 13 features,0.12812833169846494
+34,12,acc,LoadLens indices,0.003565362408515571
+34,12,acc,13 load features,0.09962468524705048
+34,12,acc,Lexical + indices,0.01999105606531648
+34,12,acc,Lexical + 13 features,0.09096728760807726
+34,12,log_rt,LoadLens indices,0.16709382006809492
+34,12,log_rt,13 load features,0.16693419869670756
+34,12,log_rt,Lexical + indices,0.0751096150585181
+34,12,log_rt,Lexical + 13 features,0.14800282654463948
+34,18,acc,LoadLens indices,-0.03954292464113918
+34,18,acc,13 load features,0.026560945085044474
+34,18,acc,Lexical + indices,0.0013437972335268444
+34,18,acc,Lexical + 13 features,0.0413639517687967
+34,18,log_rt,LoadLens indices,0.2226484229924658
+34,18,log_rt,13 load features,0.15811694779428898
+34,18,log_rt,Lexical + indices,0.15810252245256506
+34,18,log_rt,Lexical + 13 features,0.22236101273760145
+34,24,acc,LoadLens indices,-0.03287818351077698
+34,24,acc,13 load features,0.01686685205514482
+34,24,acc,Lexical + indices,0.0026132425947982263
+34,24,acc,Lexical + 13 features,0.017539062024072516
+34,24,log_rt,LoadLens indices,0.23451810664313233
+34,24,log_rt,13 load features,0.23092293594402846
+34,24,log_rt,Lexical + indices,0.1435957578974436
+34,24,log_rt,Lexical + 13 features,0.2236855788249542
+35,6,acc,LoadLens indices,0.09665953127341709
+35,6,acc,13 load features,0.10077119655756184
+35,6,acc,Lexical + indices,0.0545515048419557
+35,6,acc,Lexical + 13 features,-0.24435911317922931
+35,6,log_rt,LoadLens indices,0.018558067384727872
+35,6,log_rt,13 load features,0.09714977478377451
+35,6,log_rt,Lexical + indices,0.06444938634323327
+35,6,log_rt,Lexical + 13 features,0.22017507935559377
+35,12,acc,LoadLens indices,0.1529711138011639
+35,12,acc,13 load features,0.1629628640561518
+35,12,acc,Lexical + indices,0.09426904129478064
+35,12,acc,Lexical + 13 features,0.14588159385064026
+35,12,log_rt,LoadLens indices,-0.03609106712696808
+35,12,log_rt,13 load features,0.13790989197991022
+35,12,log_rt,Lexical + indices,0.0813557729329677
+35,12,log_rt,Lexical + 13 features,0.24789275739788563
+35,18,acc,LoadLens indices,0.1498941230615285
+35,18,acc,13 load features,0.24081997829574575
+35,18,acc,Lexical + indices,0.08929659276664825
+35,18,acc,Lexical + 13 features,0.17007930825518547
+35,18,log_rt,LoadLens indices,-0.05302665021815134
+35,18,log_rt,13 load features,0.0495006800301504
+35,18,log_rt,Lexical + indices,0.07844730005254541
+35,18,log_rt,Lexical + 13 features,0.2392030878694733
+35,24,acc,LoadLens indices,0.15288799988874358
+35,24,acc,13 load features,0.1995304190312055
+35,24,acc,Lexical + indices,0.08585391156725031
+35,24,acc,Lexical + 13 features,0.1309805622187703
+35,24,log_rt,LoadLens indices,-0.03244474168763145
+35,24,log_rt,13 load features,0.05989531971723738
+35,24,log_rt,Lexical + indices,0.0621494445422246
+35,24,log_rt,Lexical + 13 features,0.21234150471216195
+36,6,acc,LoadLens indices,-0.078736931204477
+36,6,acc,13 load features,-0.08434379897457567
+36,6,acc,Lexical + indices,-0.07632048869540875
+36,6,acc,Lexical + 13 features,-0.07945120081817203
+36,6,log_rt,LoadLens indices,0.10302379529997463
+36,6,log_rt,13 load features,0.01386437994712153
+36,6,log_rt,Lexical + indices,0.27697842425156494
+36,6,log_rt,Lexical + 13 features,0.1485507232389086
+36,12,acc,LoadLens indices,0.01522643645546018
+36,12,acc,13 load features,0.09353101613958303
+36,12,acc,Lexical + indices,0.11019486519218602
+36,12,acc,Lexical + 13 features,0.16164209041671584
+36,12,log_rt,LoadLens indices,0.1589523066123646
+36,12,log_rt,13 load features,-0.28577983619244707
+36,12,log_rt,Lexical + indices,0.1794819934254267
+36,12,log_rt,Lexical + 13 features,-0.054766957390986803
+36,18,acc,LoadLens indices,-0.014610371319683013
+36,18,acc,13 load features,0.046862857458310425
+36,18,acc,Lexical + indices,0.15167030273516624
+36,18,acc,Lexical + 13 features,0.1794384772374067
+36,18,log_rt,LoadLens indices,0.1800871439908529
+36,18,log_rt,13 load features,-0.08581891234730255
+36,18,log_rt,Lexical + indices,0.20739930409447438
+36,18,log_rt,Lexical + 13 features,0.1036355057193451
+36,24,acc,LoadLens indices,-0.0004457311768899519
+36,24,acc,13 load features,0.0774001343875913
+36,24,acc,Lexical + indices,0.1470054108653236
+36,24,acc,Lexical + 13 features,0.15288964575739628
+36,24,log_rt,LoadLens indices,0.1440278172482573
+36,24,log_rt,13 load features,-0.09533583646527077
+36,24,log_rt,Lexical + indices,0.2294895256318893
+36,24,log_rt,Lexical + 13 features,0.13870571214254845
+37,6,acc,LoadLens indices,-0.08321471305168027
+37,6,acc,13 load features,-0.0325777707037227
+37,6,acc,Lexical + indices,-0.08142868275151338
+37,6,acc,Lexical + 13 features,-0.3483119694413306
+37,6,log_rt,LoadLens indices,0.19565314356565477
+37,6,log_rt,13 load features,0.03280895063458844
+37,6,log_rt,Lexical + indices,0.45250702179034596
+37,6,log_rt,Lexical + 13 features,0.3392783506795205
+37,12,acc,LoadLens indices,0.0005834800794155548
+37,12,acc,13 load features,0.001008739042987039
+37,12,acc,Lexical + indices,-0.08742019005889068
+37,12,acc,Lexical + 13 features,-0.014883120239309822
+37,12,log_rt,LoadLens indices,0.20875740236704832
+37,12,log_rt,13 load features,0.0740514830662784
+37,12,log_rt,Lexical + indices,0.4643906849155951
+37,12,log_rt,Lexical + 13 features,0.45169804228993093
+37,18,acc,LoadLens indices,0.012846989701957079
+37,18,acc,13 load features,0.016268515738727674
+37,18,acc,Lexical + indices,-0.04917263445009623
+37,18,acc,Lexical + 13 features,0.021414177609164864
+37,18,log_rt,LoadLens indices,0.19490153489277207
+37,18,log_rt,13 load features,0.07587427154104431
+37,18,log_rt,Lexical + indices,0.45889954130384314
+37,18,log_rt,Lexical + 13 features,0.47065137937086
+37,24,acc,LoadLens indices,0.04012372276308063
+37,24,acc,13 load features,0.036393199616942984
+37,24,acc,Lexical + indices,0.07025773002960467
+37,24,acc,Lexical + 13 features,0.07095244487842522
+37,24,log_rt,LoadLens indices,0.1960379238425588
+37,24,log_rt,13 load features,0.19026996121929762
+37,24,log_rt,Lexical + indices,0.4488409770603097
+37,24,log_rt,Lexical + 13 features,0.5058612323013747
+38,6,acc,LoadLens indices,-0.09310746358044031
+38,6,acc,13 load features,-0.15171168807821966
+38,6,acc,Lexical + indices,-0.1548486286359827
+38,6,acc,Lexical + 13 features,-0.1472441518208325
+38,6,log_rt,LoadLens indices,0.05956868409759564
+38,6,log_rt,13 load features,0.035117726378726455
+38,6,log_rt,Lexical + indices,0.3547790238008036
+38,6,log_rt,Lexical + 13 features,0.3001669286655232
+38,12,acc,LoadLens indices,0.17634651167999715
+38,12,acc,13 load features,0.1192706450781662
+38,12,acc,Lexical + indices,0.1851762752618974
+38,12,acc,Lexical + 13 features,0.17230895690512793
+38,12,log_rt,LoadLens indices,0.2447820305995786
+38,12,log_rt,13 load features,0.049284438989036006
+38,12,log_rt,Lexical + indices,0.3907843392852839
+38,12,log_rt,Lexical + 13 features,0.3695612589533037
+38,18,acc,LoadLens indices,0.25125831055996917
+38,18,acc,13 load features,0.14002763845421007
+38,18,acc,Lexical + indices,0.2868733191957167
+38,18,acc,Lexical + 13 features,0.2006107291801097
+38,18,log_rt,LoadLens indices,0.2658493925831751
+38,18,log_rt,13 load features,0.2844558561411732
+38,18,log_rt,Lexical + indices,0.4222334744360068
+38,18,log_rt,Lexical + 13 features,0.4733280102311248
+38,24,acc,LoadLens indices,0.2557112154856014
+38,24,acc,13 load features,0.13612787640113633
+38,24,acc,Lexical + indices,0.26511399780949974
+38,24,acc,Lexical + 13 features,0.19593799542661083
+38,24,log_rt,LoadLens indices,0.27245565694086193
+38,24,log_rt,13 load features,0.2829066818507452
+38,24,log_rt,Lexical + indices,0.4095868535066015
+38,24,log_rt,Lexical + 13 features,0.4786412164292808
+39,6,acc,LoadLens indices,0.0028508716097078723
+39,6,acc,13 load features,0.06816086541042199
+39,6,acc,Lexical + indices,0.03752916261724715
+39,6,acc,Lexical + 13 features,0.08684747994422681
+39,6,log_rt,LoadLens indices,0.14909305215957058
+39,6,log_rt,13 load features,0.0792532720699779
+39,6,log_rt,Lexical + indices,0.2836085348361337
+39,6,log_rt,Lexical + 13 features,0.25192321072147295
+39,12,acc,LoadLens indices,0.13440857775452342
+39,12,acc,13 load features,0.14198908549887523
+39,12,acc,Lexical + indices,0.17086496437209087
+39,12,acc,Lexical + 13 features,0.15087110219941402
+39,12,log_rt,LoadLens indices,0.04038227103150149
+39,12,log_rt,13 load features,0.07428379241671357
+39,12,log_rt,Lexical + indices,0.2209622756553662
+39,12,log_rt,Lexical + 13 features,0.28898708472697376
+39,18,acc,LoadLens indices,0.25341839872015914
+39,18,acc,13 load features,0.2637282996463043
+39,18,acc,Lexical + indices,0.2561304379305206
+39,18,acc,Lexical + 13 features,0.29046880294310484
+39,18,log_rt,LoadLens indices,0.17802463581195072
+39,18,log_rt,13 load features,0.3068930817367278
+39,18,log_rt,Lexical + indices,0.29767358509945274
+39,18,log_rt,Lexical + 13 features,0.38752325672866994
+39,24,acc,LoadLens indices,0.2739920314406479
+39,24,acc,13 load features,0.22989728643109775
+39,24,acc,Lexical + indices,0.2721042888840779
+39,24,acc,Lexical + 13 features,0.2709552057615823
+39,24,log_rt,LoadLens indices,0.15295522129781047
+39,24,log_rt,13 load features,0.2659826122183273
+39,24,log_rt,Lexical + indices,0.27660730501779696
+39,24,log_rt,Lexical + 13 features,0.3661631472310489
+40,6,acc,LoadLens indices,0.17655793096052919
+40,6,acc,13 load features,0.10050064557264238
+40,6,acc,Lexical + indices,0.1981127339433849
+40,6,acc,Lexical + 13 features,0.14189581118562378
+40,6,log_rt,LoadLens indices,-0.05701264478620183
+40,6,log_rt,13 load features,-0.2703313563402592
+40,6,log_rt,Lexical + indices,0.16181595288288608
+40,6,log_rt,Lexical + 13 features,0.0576723489066695
+40,12,acc,LoadLens indices,0.10800162448568529
+40,12,acc,13 load features,0.10234676821981037
+40,12,acc,Lexical + indices,0.1614120527979227
+40,12,acc,Lexical + 13 features,0.15049576102154272
+40,12,log_rt,LoadLens indices,0.04392348821400682
+40,12,log_rt,13 load features,-0.01644741871968458
+40,12,log_rt,Lexical + indices,0.288147737410009
+40,12,log_rt,Lexical + 13 features,0.2538414894403468
+40,18,acc,LoadLens indices,0.13026692108211357
+40,18,acc,13 load features,0.08762083160479206
+40,18,acc,Lexical + indices,0.17926552221607273
+40,18,acc,Lexical + 13 features,0.17110732593398303
+40,18,log_rt,LoadLens indices,0.0698311059005653
+40,18,log_rt,13 load features,0.03855858824834879
+40,18,log_rt,Lexical + indices,0.2926163210605569
+40,18,log_rt,Lexical + 13 features,0.30911569717845877
+40,24,acc,LoadLens indices,0.1737934924029786
+40,24,acc,13 load features,0.17521126038042134
+40,24,acc,Lexical + indices,0.2071038802066737
+40,24,acc,Lexical + 13 features,0.2196039274805084
+40,24,log_rt,LoadLens indices,0.06885111723731219
+40,24,log_rt,13 load features,0.053779084451484716
+40,24,log_rt,Lexical + indices,0.2954467243743615
+40,24,log_rt,Lexical + 13 features,0.3052800599657809
+41,6,acc,LoadLens indices,0.005346415256980874
+41,6,acc,13 load features,0.01442497059029424
+41,6,acc,Lexical + indices,0.009411609991596293
+41,6,acc,Lexical + 13 features,0.014113639128606748
+41,6,log_rt,LoadLens indices,0.03499122324940962
+41,6,log_rt,13 load features,-0.095142678434319
+41,6,log_rt,Lexical + indices,0.35733037049583083
+41,6,log_rt,Lexical + 13 features,0.22195941097701843
+41,12,acc,LoadLens indices,-0.06643610449420057
+41,12,acc,13 load features,-0.02622927197590874
+41,12,acc,Lexical + indices,-0.0575634874326727
+41,12,acc,Lexical + 13 features,-0.004996769982571703
+41,12,log_rt,LoadLens indices,0.11306632298298602
+41,12,log_rt,13 load features,0.10845247241007161
+41,12,log_rt,Lexical + indices,0.4238252011415503
+41,12,log_rt,Lexical + 13 features,0.4209830483929501
+41,18,acc,LoadLens indices,0.007407619621413342
+41,18,acc,13 load features,0.030536452264902647
+41,18,acc,Lexical + indices,-0.04838879316485811
+41,18,acc,Lexical + 13 features,0.02946285549463934
+41,18,log_rt,LoadLens indices,0.1340300453775778
+41,18,log_rt,13 load features,0.12219317152197628
+41,18,log_rt,Lexical + indices,0.4380336324058274
+41,18,log_rt,Lexical + 13 features,0.4616753461073514
+41,24,acc,LoadLens indices,-0.0055168418749407255
+41,24,acc,13 load features,0.009727221302914701
+41,24,acc,Lexical + indices,-0.033530480292036424
+41,24,acc,Lexical + 13 features,0.03170784274965821
+41,24,log_rt,LoadLens indices,0.13032936277816332
+41,24,log_rt,13 load features,0.1407559897811983
+41,24,log_rt,Lexical + indices,0.422088573147845
+41,24,log_rt,Lexical + 13 features,0.45407089710550985
+42,6,acc,LoadLens indices,0.07049260048530748
+42,6,acc,13 load features,-0.08674314905871872
+42,6,acc,Lexical + indices,-0.03148519098229863
+42,6,acc,Lexical + 13 features,-0.12592693666864685
+42,6,log_rt,LoadLens indices,0.08847785876776082
+42,6,log_rt,13 load features,0.018875294523863606
+42,6,log_rt,Lexical + indices,0.2994818775550452
+42,6,log_rt,Lexical + 13 features,0.286609904297382
+42,12,acc,LoadLens indices,0.04814250918381724
+42,12,acc,13 load features,-0.3789288151548311
+42,12,acc,Lexical + indices,0.033181506380581816
+42,12,acc,Lexical + 13 features,-0.05737783934169727
+42,12,log_rt,LoadLens indices,0.2952507353454398
+42,12,log_rt,13 load features,0.21575478430444217
+42,12,log_rt,Lexical + indices,0.348560422273286
+42,12,log_rt,Lexical + 13 features,0.36814506616520404
+42,18,acc,LoadLens indices,0.05749598756580865
+42,18,acc,13 load features,-0.03249471174120733
+42,18,acc,Lexical + indices,0.006339474954797475
+42,18,acc,Lexical + 13 features,-0.06970048764518832
+42,18,log_rt,LoadLens indices,0.29204562459139627
+42,18,log_rt,13 load features,0.280426216248176
+42,18,log_rt,Lexical + indices,0.35191964858678126
+42,18,log_rt,Lexical + 13 features,0.353791132331306
+42,24,acc,LoadLens indices,0.02787413289398799
+42,24,acc,13 load features,-0.09675900043684549
+42,24,acc,Lexical + indices,0.04647624284279894
+42,24,acc,Lexical + 13 features,-0.04148810237196021
+42,24,log_rt,LoadLens indices,0.2728291231803929
+42,24,log_rt,13 load features,0.22815321573259606
+42,24,log_rt,Lexical + indices,0.34099686566284926
+42,24,log_rt,Lexical + 13 features,0.32177295720266286
+43,6,acc,LoadLens indices,0.1226060067706144
+43,6,acc,13 load features,0.11104009363099965
+43,6,acc,Lexical + indices,0.039108917153572564
+43,6,acc,Lexical + 13 features,0.1278339347630728
+43,6,log_rt,LoadLens indices,-0.05004430438284646
+43,6,log_rt,13 load features,-0.08126721111542157
+43,6,log_rt,Lexical + indices,0.3518797451689404
+43,6,log_rt,Lexical + 13 features,0.49713088612690415
+43,12,acc,LoadLens indices,0.1465655291492668
+43,12,acc,13 load features,0.12406810837785354
+43,12,acc,Lexical + indices,0.14909108842872953
+43,12,acc,Lexical + 13 features,0.13427299605541554
+43,12,log_rt,LoadLens indices,0.13176720991264101
+43,12,log_rt,13 load features,0.3062350873362928
+43,12,log_rt,Lexical + indices,0.3697441853894978
+43,12,log_rt,Lexical + 13 features,0.5200181567291093
+43,18,acc,LoadLens indices,0.15002532022885884
+43,18,acc,13 load features,0.137898634208253
+43,18,acc,Lexical + indices,0.1643332120168235
+43,18,acc,Lexical + 13 features,0.1545940679398553
+43,18,log_rt,LoadLens indices,0.12618763302502922
+43,18,log_rt,13 load features,0.36165673883386185
+43,18,log_rt,Lexical + indices,0.35177832562934275
+43,18,log_rt,Lexical + 13 features,0.4961242375677247
+43,24,acc,LoadLens indices,0.15980810480943086
+43,24,acc,13 load features,0.1570686406701569
+43,24,acc,Lexical + indices,0.1729562472539683
+43,24,acc,Lexical + 13 features,0.17166103293006207
+43,24,log_rt,LoadLens indices,0.13171711656419027
+43,24,log_rt,13 load features,0.36371286239715117
+43,24,log_rt,Lexical + indices,0.40532038898568823
+43,24,log_rt,Lexical + 13 features,0.5190781661048374
+44,6,acc,LoadLens indices,-0.24318427122092579
+44,6,acc,13 load features,-0.30150918284286243
+44,6,acc,Lexical + indices,-0.2840526193918995
+44,6,acc,Lexical + 13 features,-0.2851957992487424
+44,6,log_rt,LoadLens indices,0.053204998474097986
+44,6,log_rt,13 load features,-0.021305147111614353
+44,6,log_rt,Lexical + indices,0.15233958583684148
+44,6,log_rt,Lexical + 13 features,0.14473848913722376
+44,12,acc,LoadLens indices,-0.14387702781228584
+44,12,acc,13 load features,-0.1428841653273636
+44,12,acc,Lexical + indices,-0.09630212963114548
+44,12,acc,Lexical + 13 features,-0.07728534739236093
+44,12,log_rt,LoadLens indices,0.042294724434633446
+44,12,log_rt,13 load features,-0.06444322140324266
+44,12,log_rt,Lexical + indices,0.1297421586739459
+44,12,log_rt,Lexical + 13 features,0.13932341513071067
+44,18,acc,LoadLens indices,-0.18258258155308615
+44,18,acc,13 load features,-0.15900632989071894
+44,18,acc,Lexical + indices,-0.11801865095185393
+44,18,acc,Lexical + 13 features,-0.09405653563889294
+44,18,log_rt,LoadLens indices,0.0037515485043101426
+44,18,log_rt,13 load features,-0.02359074870378497
+44,18,log_rt,Lexical + indices,0.14524660348939022
+44,18,log_rt,Lexical + 13 features,0.12675292930297788
+44,24,acc,LoadLens indices,-0.11551349746864159
+44,24,acc,13 load features,-0.07221164670801516
+44,24,acc,Lexical + indices,-0.05688195564598364
+44,24,acc,Lexical + 13 features,-0.041013203321973224
+44,24,log_rt,LoadLens indices,0.008425088361754707
+44,24,log_rt,13 load features,-0.07482793593543602
+44,24,log_rt,Lexical + indices,0.12478659273727422
+44,24,log_rt,Lexical + 13 features,0.13084416382558772
+45,6,acc,LoadLens indices,0.06890172279958795
+45,6,acc,13 load features,-0.06633296383589093
+45,6,acc,Lexical + indices,-0.0542750216988892
+45,6,acc,Lexical + 13 features,-0.06852718812787284
+45,6,log_rt,LoadLens indices,0.2182992201831686
+45,6,log_rt,13 load features,0.21724897630701268
+45,6,log_rt,Lexical + indices,0.42988544291977615
+45,6,log_rt,Lexical + 13 features,0.4495645506717386
+45,12,acc,LoadLens indices,0.07717363247912568
+45,12,acc,13 load features,0.020431127520007974
+45,12,acc,Lexical + indices,0.06624495379010387
+45,12,acc,Lexical + 13 features,0.00267149213035478
+45,12,log_rt,LoadLens indices,0.15842096018962248
+45,12,log_rt,13 load features,0.15385140468542502
+45,12,log_rt,Lexical + indices,0.34955676446654915
+45,12,log_rt,Lexical + 13 features,0.31326473541918165
+45,18,acc,LoadLens indices,0.08246032618652321
+45,18,acc,13 load features,0.001152058136513201
+45,18,acc,Lexical + indices,0.08870096087196766
+45,18,acc,Lexical + 13 features,0.0005849559144029959
+45,18,log_rt,LoadLens indices,0.24094122223358472
+45,18,log_rt,13 load features,0.2492000539924426
+45,18,log_rt,Lexical + indices,0.4122739358999785
+45,18,log_rt,Lexical + 13 features,0.3958040823017013
+45,24,acc,LoadLens indices,0.08867632000321757
+45,24,acc,13 load features,0.03051277646604067
+45,24,acc,Lexical + indices,0.08612795772205373
+45,24,acc,Lexical + 13 features,0.0280970857289935
+45,24,log_rt,LoadLens indices,0.27508998829020204
+45,24,log_rt,13 load features,0.28756057304437
+45,24,log_rt,Lexical + indices,0.44284536301202504
+45,24,log_rt,Lexical + 13 features,0.42845602312755415
+46,6,acc,LoadLens indices,0.13989253823623604
+46,6,acc,13 load features,0.08453976360571458
+46,6,acc,Lexical + indices,0.11356250830958636
+46,6,acc,Lexical + 13 features,0.08048405822187377
+46,6,log_rt,LoadLens indices,0.16095581178340412
+46,6,log_rt,13 load features,0.040439680648052034
+46,6,log_rt,Lexical + indices,0.29169566767702615
+46,6,log_rt,Lexical + 13 features,0.10276671161945694
+46,12,acc,LoadLens indices,0.13053192713099548
+46,12,acc,13 load features,0.13277771868160682
+46,12,acc,Lexical + indices,0.14876372885950373
+46,12,acc,Lexical + 13 features,0.13415079019653853
+46,12,log_rt,LoadLens indices,0.14719690401846242
+46,12,log_rt,13 load features,-0.03726822771091176
+46,12,log_rt,Lexical + indices,0.4232165829082395
+46,12,log_rt,Lexical + 13 features,0.3467171074781311
+46,18,acc,LoadLens indices,0.16735475228303065
+46,18,acc,13 load features,0.1378185044037492
+46,18,acc,Lexical + indices,0.13061045481083822
+46,18,acc,Lexical + 13 features,0.14019381595730096
+46,18,log_rt,LoadLens indices,0.10987293576927548
+46,18,log_rt,13 load features,0.10507060607204277
+46,18,log_rt,Lexical + indices,0.39160316749233426
+46,18,log_rt,Lexical + 13 features,0.3594695560534332
+46,24,acc,LoadLens indices,0.15751127656059216
+46,24,acc,13 load features,0.1473164904279397
+46,24,acc,Lexical + indices,0.13103971815286974
+46,24,acc,Lexical + 13 features,0.1223675607112713
+46,24,log_rt,LoadLens indices,0.15774552632553707
+46,24,log_rt,13 load features,0.22846689271126475
+46,24,log_rt,Lexical + indices,0.42113143375773276
+46,24,log_rt,Lexical + 13 features,0.40226184645073004
+47,6,acc,LoadLens indices,0.2515048800515651
+47,6,acc,13 load features,0.11983290308698502
+47,6,acc,Lexical + indices,0.27457711420512054
+47,6,acc,Lexical + 13 features,0.08840550111904033
+47,6,log_rt,LoadLens indices,0.18977542419725102
+47,6,log_rt,13 load features,0.06393958065827832
+47,6,log_rt,Lexical + indices,0.3511276609276144
+47,6,log_rt,Lexical + 13 features,0.25679676985669075
+47,12,acc,LoadLens indices,0.2177382507469623
+47,12,acc,13 load features,0.1626657338333103
+47,12,acc,Lexical + indices,0.21660539165502735
+47,12,acc,Lexical + 13 features,0.18298261971999674
+47,12,log_rt,LoadLens indices,0.21824990735591998
+47,12,log_rt,13 load features,0.13059026160297016
+47,12,log_rt,Lexical + indices,0.44280006360022584
+47,12,log_rt,Lexical + 13 features,0.3777466789218573
+47,18,acc,LoadLens indices,0.2163297307965253
+47,18,acc,13 load features,0.1373813798286483
+47,18,acc,Lexical + indices,0.20425515007743045
+47,18,acc,Lexical + 13 features,0.04434106072062516
+47,18,log_rt,LoadLens indices,0.24003988634140427
+47,18,log_rt,13 load features,0.18924392747801277
+47,18,log_rt,Lexical + indices,0.45932780459837097
+47,18,log_rt,Lexical + 13 features,0.4376336858320621
+47,24,acc,LoadLens indices,0.2206034622299553
+47,24,acc,13 load features,0.18605809000082618
+47,24,acc,Lexical + indices,0.21938953577310105
+47,24,acc,Lexical + 13 features,0.21345349907213773
+47,24,log_rt,LoadLens indices,0.2514004639619821
+47,24,log_rt,13 load features,0.2553967249965845
+47,24,log_rt,Lexical + indices,0.49193784995033063
+47,24,log_rt,Lexical + 13 features,0.4852069948185803
+48,6,acc,LoadLens indices,-0.14596050101281066
+48,6,acc,13 load features,-0.18658327692384868
+48,6,acc,Lexical + indices,-0.10660170725917184
+48,6,acc,Lexical + 13 features,-0.11185429013558768
+48,6,log_rt,LoadLens indices,-0.5380174185542383
+48,6,log_rt,13 load features,-0.620063265440775
+48,6,log_rt,Lexical + indices,0.04303549121489736
+48,6,log_rt,Lexical + 13 features,0.20779475299411276
+48,12,acc,LoadLens indices,-0.11597907383080974
+48,12,acc,13 load features,-0.06333527843631281
+48,12,acc,Lexical + indices,-0.12556636207853367
+48,12,acc,Lexical + 13 features,-0.05937025457068579
+48,12,log_rt,LoadLens indices,0.015713187470859813
+48,12,log_rt,13 load features,-0.13588623108279863
+48,12,log_rt,Lexical + indices,0.2570045088934134
+48,12,log_rt,Lexical + 13 features,0.356743292984936
+48,18,acc,LoadLens indices,-0.05710388617693507
+48,18,acc,13 load features,-0.04166530962602866
+48,18,acc,Lexical + indices,-0.05276153883101231
+48,18,acc,Lexical + 13 features,-0.01334868116520549
+48,18,log_rt,LoadLens indices,-0.06385311028997576
+48,18,log_rt,13 load features,-0.15477470559832263
+48,18,log_rt,Lexical + indices,0.25443830281551116
+48,18,log_rt,Lexical + 13 features,0.31677247078884585
+48,24,acc,LoadLens indices,-0.05863082119055574
+48,24,acc,13 load features,-0.0364390982592655
+48,24,acc,Lexical + indices,-0.04936058809508537
+48,24,acc,Lexical + 13 features,-0.016712999630271508
+48,24,log_rt,LoadLens indices,-0.020226660492788318
+48,24,log_rt,13 load features,-0.047351627864926416
+48,24,log_rt,Lexical + indices,0.2932344425823803
+48,24,log_rt,Lexical + 13 features,0.39857481091354796
+49,6,acc,LoadLens indices,-0.00585393123247524
+49,6,acc,13 load features,0.009171712511586438
+49,6,acc,Lexical + indices,0.0868172696531091
+49,6,acc,Lexical + 13 features,0.08360174585658786
+49,6,log_rt,LoadLens indices,0.34225633499699815
+49,6,log_rt,13 load features,0.24197184108567293
+49,6,log_rt,Lexical + indices,0.35280900392232006
+49,6,log_rt,Lexical + 13 features,0.33729298283901
+49,12,acc,LoadLens indices,0.10232331694356522
+49,12,acc,13 load features,0.02805317694778564
+49,12,acc,Lexical + indices,0.11364991458207008
+49,12,acc,Lexical + 13 features,0.09587112796931141
+49,12,log_rt,LoadLens indices,0.3332368863868115
+49,12,log_rt,13 load features,0.2422159985235226
+49,12,log_rt,Lexical + indices,0.36603488429333353
+49,12,log_rt,Lexical + 13 features,0.3433889739188435
+49,18,acc,LoadLens indices,0.1218200192929354
+49,18,acc,13 load features,0.12101551092160256
+49,18,acc,Lexical + indices,0.12854944797382817
+49,18,acc,Lexical + 13 features,0.15569141351187854
+49,18,log_rt,LoadLens indices,0.3431149460970706
+49,18,log_rt,13 load features,0.268775841553589
+49,18,log_rt,Lexical + indices,0.3550012944656783
+49,18,log_rt,Lexical + 13 features,0.3542491397559867
+49,24,acc,LoadLens indices,0.08912385925043975
+49,24,acc,13 load features,0.06367843899033243
+49,24,acc,Lexical + indices,0.09755536881432947
+49,24,acc,Lexical + 13 features,0.09331821650556826
+49,24,log_rt,LoadLens indices,0.3298654568902536
+49,24,log_rt,13 load features,0.3042074753732823
+49,24,log_rt,Lexical + indices,0.36553682779846985
+49,24,log_rt,Lexical + 13 features,0.3824726251529226
+50,6,acc,LoadLens indices,0.1388721841751418
+50,6,acc,13 load features,0.02854782335706263
+50,6,acc,Lexical + indices,0.08736245459954617
+50,6,acc,Lexical + 13 features,-0.0646187446415496
+50,6,log_rt,LoadLens indices,-0.12262116598102457
+50,6,log_rt,13 load features,-0.14494072477809605
+50,6,log_rt,Lexical + indices,0.3371116976233024
+50,6,log_rt,Lexical + 13 features,0.3928133908570296
+50,12,acc,LoadLens indices,0.13138609563672798
+50,12,acc,13 load features,0.050206182922881815
+50,12,acc,Lexical + indices,0.09313560867381065
+50,12,acc,Lexical + 13 features,0.032272351722913095
+50,12,log_rt,LoadLens indices,0.25368580416679687
+50,12,log_rt,13 load features,0.11415655887175835
+50,12,log_rt,Lexical + indices,0.4787972789910523
+50,12,log_rt,Lexical + 13 features,0.5222547340555739
+50,18,acc,LoadLens indices,0.19298360315038054
+50,18,acc,13 load features,0.13168115066026964
+50,18,acc,Lexical + indices,0.18177147181125186
+50,18,acc,Lexical + 13 features,0.12747293772845159
+50,18,log_rt,LoadLens indices,0.3015847025625773
+50,18,log_rt,13 load features,0.2764196318465927
+50,18,log_rt,Lexical + indices,0.47356657857164686
+50,18,log_rt,Lexical + 13 features,0.5139937146628282
+50,24,acc,LoadLens indices,0.16915350716781852
+50,24,acc,13 load features,0.12177319818862775
+50,24,acc,Lexical + indices,0.14804886797412153
+50,24,acc,Lexical + 13 features,0.1322269933321869
+50,24,log_rt,LoadLens indices,0.2694306624868036
+50,24,log_rt,13 load features,0.25066679871564923
+50,24,log_rt,Lexical + indices,0.4381283786060123
+50,24,log_rt,Lexical + 13 features,0.47677139982446426
+51,6,acc,LoadLens indices,-0.07949844260871375
+51,6,acc,13 load features,-0.06969400240794998
+51,6,acc,Lexical + indices,0.09386559498929847
+51,6,acc,Lexical + 13 features,0.04697132600482923
+51,6,log_rt,LoadLens indices,-0.0886711325427545
+51,6,log_rt,13 load features,-0.23826049392729676
+51,6,log_rt,Lexical + indices,-0.020129893658383358
+51,6,log_rt,Lexical + 13 features,-0.0009695268848306515
+51,12,acc,LoadLens indices,0.17084331126285113
+51,12,acc,13 load features,0.11352046665605942
+51,12,acc,Lexical + indices,0.2155422776219963
+51,12,acc,Lexical + 13 features,0.18427838104833505
+51,12,log_rt,LoadLens indices,0.067614588278604
+51,12,log_rt,13 load features,0.10422654643167284
+51,12,log_rt,Lexical + indices,0.3050730453774967
+51,12,log_rt,Lexical + 13 features,0.3729934896868412
+51,18,acc,LoadLens indices,0.2717365852501159
+51,18,acc,13 load features,0.19998686852840086
+51,18,acc,Lexical + indices,0.3191251522995273
+51,18,acc,Lexical + 13 features,0.2528831380723481
+51,18,log_rt,LoadLens indices,0.06338061775511417
+51,18,log_rt,13 load features,0.13231417438115345
+51,18,log_rt,Lexical + indices,0.30675796106273445
+51,18,log_rt,Lexical + 13 features,0.37087621290280093
+51,24,acc,LoadLens indices,0.24096428567992678
+51,24,acc,13 load features,0.16476491382248215
+51,24,acc,Lexical + indices,0.2536621720837178
+51,24,acc,Lexical + 13 features,0.22542368665025103
+51,24,log_rt,LoadLens indices,0.07492776525650457
+51,24,log_rt,13 load features,0.15449946224074707
+51,24,log_rt,Lexical + indices,0.32765004444664136
+51,24,log_rt,Lexical + 13 features,0.38148875451497
+52,6,acc,LoadLens indices,0.04095986907520399
+52,6,acc,13 load features,0.0357052030723668
+52,6,acc,Lexical + indices,-5.606805014068961e-05
+52,6,acc,Lexical + 13 features,-0.12380237583251108
+52,6,log_rt,LoadLens indices,0.14553491952954967
+52,6,log_rt,13 load features,-0.04318026570086331
+52,6,log_rt,Lexical + indices,0.36076547949793025
+52,6,log_rt,Lexical + 13 features,0.3744989277388491
+52,12,acc,LoadLens indices,0.010137633249039935
+52,12,acc,13 load features,-0.052981531201832244
+52,12,acc,Lexical + indices,0.026966484655762568
+52,12,acc,Lexical + 13 features,0.033432036368795215
+52,12,log_rt,LoadLens indices,-0.08123653778858708
+52,12,log_rt,13 load features,-0.246128421587811
+52,12,log_rt,Lexical + indices,0.26841942788537443
+52,12,log_rt,Lexical + 13 features,0.2618839649350533
+52,18,acc,LoadLens indices,0.018126902985469817
+52,18,acc,13 load features,0.03723983895802119
+52,18,acc,Lexical + indices,0.05030031747775521
+52,18,acc,Lexical + 13 features,0.0656587134962483
+52,18,log_rt,LoadLens indices,-0.13702003686311692
+52,18,log_rt,13 load features,-0.21738020617957887
+52,18,log_rt,Lexical + indices,0.25507323351201727
+52,18,log_rt,Lexical + 13 features,0.27204155844166755
+52,24,acc,LoadLens indices,0.02209019484445396
+52,24,acc,13 load features,0.027477610833670285
+52,24,acc,Lexical + indices,0.04903591756412251
+52,24,acc,Lexical + 13 features,0.08246174319318855
+52,24,log_rt,LoadLens indices,-0.08098511563483335
+52,24,log_rt,13 load features,-0.2707714955251892
+52,24,log_rt,Lexical + indices,0.21169482103672344
+52,24,log_rt,Lexical + 13 features,0.259362331002434
+53,6,acc,LoadLens indices,0.021462873037967234
+53,6,acc,13 load features,-0.23480200118543282
+53,6,acc,Lexical + indices,0.1001854341347429
+53,6,acc,Lexical + 13 features,-0.15326046694663997
+53,6,log_rt,LoadLens indices,-0.026592490905005484
+53,6,log_rt,13 load features,-0.18827576567935633
+53,6,log_rt,Lexical + indices,0.0007670538552856376
+53,6,log_rt,Lexical + 13 features,0.04893185813780765
+53,12,acc,LoadLens indices,0.017107473727273947
+53,12,acc,13 load features,-0.12049297525000613
+53,12,acc,Lexical + indices,0.07491774527849071
+53,12,acc,Lexical + 13 features,0.006564626218364067
+53,12,log_rt,LoadLens indices,0.015904333895635392
+53,12,log_rt,13 load features,0.003206606322277983
+53,12,log_rt,Lexical + indices,0.057667831131274716
+53,12,log_rt,Lexical + 13 features,0.13112532445860126
+53,18,acc,LoadLens indices,0.06797568822894118
+53,18,acc,13 load features,0.05812541668789972
+53,18,acc,Lexical + indices,0.11033321983667432
+53,18,acc,Lexical + 13 features,0.10714662504959171
+53,18,log_rt,LoadLens indices,0.0638459071882721
+53,18,log_rt,13 load features,-0.009736170002116795
+53,18,log_rt,Lexical + indices,0.12886941697936094
+53,18,log_rt,Lexical + 13 features,0.13051073960081783
+53,24,acc,LoadLens indices,0.04170683595070834
+53,24,acc,13 load features,0.05574245845751269
+53,24,acc,Lexical + indices,0.09093264917767618
+53,24,acc,Lexical + 13 features,0.10029509129371017
+53,24,log_rt,LoadLens indices,0.09345265130030211
+53,24,log_rt,13 load features,0.023359464874465385
+53,24,log_rt,Lexical + indices,0.20846274281836397
+53,24,log_rt,Lexical + 13 features,0.2187656790661051
+54,6,acc,LoadLens indices,0.007685150511670291
+54,6,acc,13 load features,0.03883135904103341
+54,6,acc,Lexical + indices,-0.08271418328407587
+54,6,acc,Lexical + 13 features,-0.04937339520624939
+54,6,log_rt,LoadLens indices,-0.03824243758436374
+54,6,log_rt,13 load features,-0.06061702789808843
+54,6,log_rt,Lexical + indices,0.293664658031101
+54,6,log_rt,Lexical + 13 features,0.3184889087081253
+54,12,acc,LoadLens indices,-0.039507661337226274
+54,12,acc,13 load features,-0.0282288167480782
+54,12,acc,Lexical + indices,-0.1876275221616841
+54,12,acc,Lexical + 13 features,-0.179326700231639
+54,12,log_rt,LoadLens indices,-0.0210801613659366
+54,12,log_rt,13 load features,0.006154225794561374
+54,12,log_rt,Lexical + indices,0.35021436875858425
+54,12,log_rt,Lexical + 13 features,0.4048645522037899
+54,18,acc,LoadLens indices,-0.0661091528030151
+54,18,acc,13 load features,-0.0023035647849682928
+54,18,acc,Lexical + indices,-0.019535671357430395
+54,18,acc,Lexical + 13 features,-0.039882192593878596
+54,18,log_rt,LoadLens indices,0.08926890181986202
+54,18,log_rt,13 load features,0.10678028069790702
+54,18,log_rt,Lexical + indices,0.38557384499613745
+54,18,log_rt,Lexical + 13 features,0.43260771910393137
+54,24,acc,LoadLens indices,-0.04034237834403376
+54,24,acc,13 load features,0.04370314375246642
+54,24,acc,Lexical + indices,0.020661582803733092
+54,24,acc,Lexical + 13 features,0.04906711292638766
+54,24,log_rt,LoadLens indices,0.08793160991482152
+54,24,log_rt,13 load features,0.12033964480987358
+54,24,log_rt,Lexical + indices,0.3799960305570612
+54,24,log_rt,Lexical + 13 features,0.42998472696916923
+55,6,acc,LoadLens indices,0.11727892849956134
+55,6,acc,13 load features,0.20008019047259418
+55,6,acc,Lexical + indices,0.19967315482455084
+55,6,acc,Lexical + 13 features,0.20572239661574465
+55,6,log_rt,LoadLens indices,0.03522323696809093
+55,6,log_rt,13 load features,0.13436916896704176
+55,6,log_rt,Lexical + indices,0.2470132066934949
+55,6,log_rt,Lexical + 13 features,0.332551366609933
+55,12,acc,LoadLens indices,0.16939514052547666
+55,12,acc,13 load features,0.20066020630998638
+55,12,acc,Lexical + indices,0.20767548022910065
+55,12,acc,Lexical + 13 features,0.20987503341671832
+55,12,log_rt,LoadLens indices,0.10630985900181278
+55,12,log_rt,13 load features,0.15349945909694973
+55,12,log_rt,Lexical + indices,0.34881301906270146
+55,12,log_rt,Lexical + 13 features,0.42552169417060326
+55,18,acc,LoadLens indices,0.19646156644903334
+55,18,acc,13 load features,0.20923418989087328
+55,18,acc,Lexical + indices,0.2126694340230343
+55,18,acc,Lexical + 13 features,0.23041307926446308
+55,18,log_rt,LoadLens indices,0.07301417522939846
+55,18,log_rt,13 load features,0.14421046238766777
+55,18,log_rt,Lexical + indices,0.37341265949984204
+55,18,log_rt,Lexical + 13 features,0.428693787189409
+55,24,acc,LoadLens indices,0.18386265426231285
+55,24,acc,13 load features,0.16707485061218752
+55,24,acc,Lexical + indices,0.1949262129158792
+55,24,acc,Lexical + 13 features,0.19243990763037866
+55,24,log_rt,LoadLens indices,0.11487333850965042
+55,24,log_rt,13 load features,0.19744831730929102
+55,24,log_rt,Lexical + indices,0.3826862361254324
+55,24,log_rt,Lexical + 13 features,0.42414761270962675
+56,6,acc,LoadLens indices,-0.15957879096876493
+56,6,acc,13 load features,-0.057381704363867136
+56,6,acc,Lexical + indices,0.10951947232231274
+56,6,acc,Lexical + 13 features,0.0809617747789827
+56,6,log_rt,LoadLens indices,0.00663553710016207
+56,6,log_rt,13 load features,-0.11208018014014964
+56,6,log_rt,Lexical + indices,0.3713024909166651
+56,6,log_rt,Lexical + 13 features,0.43604604716059336
+56,12,acc,LoadLens indices,0.06862419762127414
+56,12,acc,13 load features,0.0017071520852723898
+56,12,acc,Lexical + indices,0.11932156145739359
+56,12,acc,Lexical + 13 features,0.012475737526417507
+56,12,log_rt,LoadLens indices,0.1588269303032429
+56,12,log_rt,13 load features,0.2289214845100358
+56,12,log_rt,Lexical + indices,0.4957272836782075
+56,12,log_rt,Lexical + 13 features,0.5544156756073736
+56,18,acc,LoadLens indices,0.09352187219721098
+56,18,acc,13 load features,0.0381612600528467
+56,18,acc,Lexical + indices,0.129384067477069
+56,18,acc,Lexical + 13 features,0.0588992689554918
+56,18,log_rt,LoadLens indices,0.21787718346759433
+56,18,log_rt,13 load features,0.26263706290133215
+56,18,log_rt,Lexical + indices,0.5175851131091881
+56,18,log_rt,Lexical + 13 features,0.5606353262416903
+56,24,acc,LoadLens indices,0.09115466288011143
+56,24,acc,13 load features,0.03416310908886144
+56,24,acc,Lexical + indices,0.10748828917457964
+56,24,acc,Lexical + 13 features,0.03693072112580864
+56,24,log_rt,LoadLens indices,0.2420773761120728
+56,24,log_rt,13 load features,0.2950601286098923
+56,24,log_rt,Lexical + indices,0.508776537178931
+56,24,log_rt,Lexical + 13 features,0.5640507921854387
+57,6,acc,LoadLens indices,0.19250320054123804
+57,6,acc,13 load features,0.22796532302437034
+57,6,acc,Lexical + indices,0.1937938339136145
+57,6,acc,Lexical + 13 features,0.21407162339343633
+57,6,log_rt,LoadLens indices,0.08448845047259246
+57,6,log_rt,13 load features,0.12336804541030078
+57,6,log_rt,Lexical + indices,0.2867394244898682
+57,6,log_rt,Lexical + 13 features,0.3364990453427057
+57,12,acc,LoadLens indices,0.21711603998220852
+57,12,acc,13 load features,0.24535109262960386
+57,12,acc,Lexical + indices,0.20330655843922218
+57,12,acc,Lexical + 13 features,0.2535485643456441
+57,12,log_rt,LoadLens indices,0.046406878379110617
+57,12,log_rt,13 load features,0.06909167911836689
+57,12,log_rt,Lexical + indices,0.30652814943285644
+57,12,log_rt,Lexical + 13 features,0.291670264235783
+57,18,acc,LoadLens indices,0.20459090951801107
+57,18,acc,13 load features,0.24966678526265995
+57,18,acc,Lexical + indices,0.23706033480658484
+57,18,acc,Lexical + 13 features,0.27398046046596936
+57,18,log_rt,LoadLens indices,0.08451048608339973
+57,18,log_rt,13 load features,0.11695716323351057
+57,18,log_rt,Lexical + indices,0.3300130333111764
+57,18,log_rt,Lexical + 13 features,0.3623305684056446
+57,24,acc,LoadLens indices,0.17395302660713874
+57,24,acc,13 load features,0.19620833851370445
+57,24,acc,Lexical + indices,0.20278367566817268
+57,24,acc,Lexical + 13 features,0.24846642144004738
+57,24,log_rt,LoadLens indices,0.07596799599210169
+57,24,log_rt,13 load features,0.09495938221416245
+57,24,log_rt,Lexical + indices,0.3559633021442731
+57,24,log_rt,Lexical + 13 features,0.36866627438311783
+58,6,acc,LoadLens indices,0.13157098833793635
+58,6,acc,13 load features,0.024363625334953287
+58,6,acc,Lexical + indices,0.14640539286256482
+58,6,acc,Lexical + 13 features,0.0729284666284441
+58,6,log_rt,LoadLens indices,0.15135260128822736
+58,6,log_rt,13 load features,-0.2834096573472249
+58,6,log_rt,Lexical + indices,0.3283301643637737
+58,6,log_rt,Lexical + 13 features,0.3056468560359993
+58,12,acc,LoadLens indices,0.1319285812420884
+58,12,acc,13 load features,0.06566335720427885
+58,12,acc,Lexical + indices,0.13057616280059692
+58,12,acc,Lexical + 13 features,0.13808052540433768
+58,12,log_rt,LoadLens indices,0.21638428781125396
+58,12,log_rt,13 load features,0.18145621233675047
+58,12,log_rt,Lexical + indices,0.4472466934809124
+58,12,log_rt,Lexical + 13 features,0.44292419340565536
+58,18,acc,LoadLens indices,0.18615119065214403
+58,18,acc,13 load features,0.14014777807724377
+58,18,acc,Lexical + indices,0.20812043692137905
+58,18,acc,Lexical + 13 features,0.19040259405306692
+58,18,log_rt,LoadLens indices,0.28431848669392323
+58,18,log_rt,13 load features,0.2715326126292541
+58,18,log_rt,Lexical + indices,0.49173571061864996
+58,18,log_rt,Lexical + 13 features,0.511432436966356
+58,24,acc,LoadLens indices,0.19358034111680644
+58,24,acc,13 load features,0.16204705912389483
+58,24,acc,Lexical + indices,0.21392508165336122
+58,24,acc,Lexical + 13 features,0.18382632568215607
+58,24,log_rt,LoadLens indices,0.3347303952191071
+58,24,log_rt,13 load features,0.3467915549445404
+58,24,log_rt,Lexical + indices,0.5068877817601313
+58,24,log_rt,Lexical + 13 features,0.5469878778024859
+59,6,acc,LoadLens indices,0.10220701309890967
+59,6,acc,13 load features,-0.0907534869055433
+59,6,acc,Lexical + indices,0.052023428266323224
+59,6,acc,Lexical + 13 features,-0.07753582385568647
+59,6,log_rt,LoadLens indices,0.15272382205174728
+59,6,log_rt,13 load features,0.24983862431207515
+59,6,log_rt,Lexical + indices,0.007390182755659391
+59,6,log_rt,Lexical + 13 features,0.17907035691748985
+59,12,acc,LoadLens indices,0.18056760595893062
+59,12,acc,13 load features,0.01200379170183008
+59,12,acc,Lexical + indices,0.03864554892191896
+59,12,acc,Lexical + 13 features,-0.0471456214785948
+59,12,log_rt,LoadLens indices,0.17385729563067986
+59,12,log_rt,13 load features,0.3182266184365744
+59,12,log_rt,Lexical + indices,0.25370879900739707
+59,12,log_rt,Lexical + 13 features,0.3562654240022042
+59,18,acc,LoadLens indices,0.16491731004772092
+59,18,acc,13 load features,0.02051622528693564
+59,18,acc,Lexical + indices,0.07332391750003608
+59,18,acc,Lexical + 13 features,-0.0024007999863637774
+59,18,log_rt,LoadLens indices,0.2153132220864632
+59,18,log_rt,13 load features,0.2090992350717783
+59,18,log_rt,Lexical + indices,0.370980079932658
+59,18,log_rt,Lexical + 13 features,0.46758517260324484
+59,24,acc,LoadLens indices,0.11898097392541362
+59,24,acc,13 load features,-0.02192477202670995
+59,24,acc,Lexical + indices,0.08587703462714202
+59,24,acc,Lexical + 13 features,-0.007699656180207404
+59,24,log_rt,LoadLens indices,0.16517696966931683
+59,24,log_rt,13 load features,0.22053226642943546
+59,24,log_rt,Lexical + indices,0.3749142429050326
+59,24,log_rt,Lexical + 13 features,0.47238592156997417
+60,6,acc,LoadLens indices,0.28867615796020896
+60,6,acc,13 load features,0.1867707158264419
+60,6,acc,Lexical + indices,0.27338070814572435
+60,6,acc,Lexical + 13 features,0.22267414481235837
+60,6,log_rt,LoadLens indices,0.049389744959575155
+60,6,log_rt,13 load features,0.03258323717825806
+60,6,log_rt,Lexical + indices,0.21333662253690167
+60,6,log_rt,Lexical + 13 features,0.23220688357784147
+60,12,acc,LoadLens indices,0.2681872490897451
+60,12,acc,13 load features,0.20844702750045752
+60,12,acc,Lexical + indices,0.2620565544273942
+60,12,acc,Lexical + 13 features,0.22856220418700424
+60,12,log_rt,LoadLens indices,0.21876375948843085
+60,12,log_rt,13 load features,0.1428734869303997
+60,12,log_rt,Lexical + indices,0.3866017473533423
+60,12,log_rt,Lexical + 13 features,0.37957759643758604
+60,18,acc,LoadLens indices,0.2526188369342868
+60,18,acc,13 load features,0.18059096401396946
+60,18,acc,Lexical + indices,0.26355293422062687
+60,18,acc,Lexical + 13 features,0.22021998247387042
+60,18,log_rt,LoadLens indices,0.24853053274454096
+60,18,log_rt,13 load features,0.21129086579908862
+60,18,log_rt,Lexical + indices,0.4172441100358397
+60,18,log_rt,Lexical + 13 features,0.3988305737103002
+60,24,acc,LoadLens indices,0.24496469479483785
+60,24,acc,13 load features,0.19006157454377115
+60,24,acc,Lexical + indices,0.2773911320870932
+60,24,acc,Lexical + 13 features,0.2281329160327934
+60,24,log_rt,LoadLens indices,0.2341322339786862
+60,24,log_rt,13 load features,0.19239589586639416
+60,24,log_rt,Lexical + indices,0.4204610875780185
+60,24,log_rt,Lexical + 13 features,0.3994665201864048
+61,6,acc,LoadLens indices,-0.526198652221159
+61,6,acc,13 load features,-0.35288826956986585
+61,6,acc,Lexical + indices,0.09433962686370223
+61,6,acc,Lexical + 13 features,-0.07426510724851987
+61,6,log_rt,LoadLens indices,0.19955485857269673
+61,6,log_rt,13 load features,0.22614436933736104
+61,6,log_rt,Lexical + indices,0.3768326867828429
+61,6,log_rt,Lexical + 13 features,0.44179132952866385
+61,12,acc,LoadLens indices,-0.16728544517076283
+61,12,acc,13 load features,-1.14664140165412
+61,12,acc,Lexical + indices,0.10487525918649787
+61,12,acc,Lexical + 13 features,-1.4461721404803591
+61,12,log_rt,LoadLens indices,0.16814381198978157
+61,12,log_rt,13 load features,0.13244157234889886
+61,12,log_rt,Lexical + indices,0.3466846001108135
+61,12,log_rt,Lexical + 13 features,0.41972932799667984
+61,18,acc,LoadLens indices,-0.2335531257849901
+61,18,acc,13 load features,-0.2666390473185214
+61,18,acc,Lexical + indices,0.03242549571622699
+61,18,acc,Lexical + 13 features,-0.05523498700584306
+61,18,log_rt,LoadLens indices,0.21631673543284224
+61,18,log_rt,13 load features,0.2594548633271697
+61,18,log_rt,Lexical + indices,0.4046001409464115
+61,18,log_rt,Lexical + 13 features,0.4889109414953918
+61,24,acc,LoadLens indices,-0.024692988711652708
+61,24,acc,13 load features,-0.12642226116200206
+61,24,acc,Lexical + indices,0.15543093525702034
+61,24,acc,Lexical + 13 features,0.058437527322986016
+61,24,log_rt,LoadLens indices,0.2127365977571919
+61,24,log_rt,13 load features,0.2135365481206799
+61,24,log_rt,Lexical + indices,0.385774544020677
+61,24,log_rt,Lexical + 13 features,0.4542401146990688
+62,6,acc,LoadLens indices,-0.24433677307633106
+62,6,acc,13 load features,-0.37986608988361126
+62,6,acc,Lexical + indices,-0.20258413640990813
+62,6,acc,Lexical + 13 features,-0.3300354626742841
+62,6,log_rt,LoadLens indices,-0.2834728621097562
+62,6,log_rt,13 load features,-0.17711691244128258
+62,6,log_rt,Lexical + indices,-0.13028208691385768
+62,6,log_rt,Lexical + 13 features,-0.0862444936613389
+62,12,acc,LoadLens indices,-0.37846163595141236
+62,12,acc,13 load features,-0.4294414085298217
+62,12,acc,Lexical + indices,-0.2580855112177809
+62,12,acc,Lexical + 13 features,-0.29663108335346555
+62,12,log_rt,LoadLens indices,-0.3656175180657679
+62,12,log_rt,13 load features,-0.386192058555068
+62,12,log_rt,Lexical + indices,-0.07719210958185196
+62,12,log_rt,Lexical + 13 features,0.01783014332245747
+62,18,acc,LoadLens indices,-0.38381949302267726
+62,18,acc,13 load features,-0.3595426145329874
+62,18,acc,Lexical + indices,-0.3015480524910421
+62,18,acc,Lexical + 13 features,-0.30124509898082397
+62,18,log_rt,LoadLens indices,-0.374422893146817
+62,18,log_rt,13 load features,-0.20194197666797442
+62,18,log_rt,Lexical + indices,-0.137835773701797
+62,18,log_rt,Lexical + 13 features,0.0023741748190212464
+62,24,acc,LoadLens indices,-0.32070284307054453
+62,24,acc,13 load features,-0.2538969960653852
+62,24,acc,Lexical + indices,-0.17594128942194986
+62,24,acc,Lexical + 13 features,-0.20021015317980262
+62,24,log_rt,LoadLens indices,-0.35601023959299183
+62,24,log_rt,13 load features,-0.20455462684674575
+62,24,log_rt,Lexical + indices,-0.13716092567749016
+62,24,log_rt,Lexical + 13 features,-0.03123195969151027
+63,6,acc,LoadLens indices,0.016530734023988636
+63,6,acc,13 load features,-0.2828186153032044
+63,6,acc,Lexical + indices,0.0338880046268909
+63,6,acc,Lexical + 13 features,0.04348323440697377
+63,6,log_rt,LoadLens indices,0.010703143534319004
+63,6,log_rt,13 load features,-0.1261131313917987
+63,6,log_rt,Lexical + indices,0.07906625579841253
+63,6,log_rt,Lexical + 13 features,-0.10368227805109131
+63,12,acc,LoadLens indices,0.019981711621045894
+63,12,acc,13 load features,0.036256854855297505
+63,12,acc,Lexical + indices,0.09561453094617312
+63,12,acc,Lexical + 13 features,0.06870912933719187
+63,12,log_rt,LoadLens indices,0.011356893709693838
+63,12,log_rt,13 load features,-0.2993785567911207
+63,12,log_rt,Lexical + indices,-0.0103502681075196
+63,12,log_rt,Lexical + 13 features,-0.1908004580545528
+63,18,acc,LoadLens indices,0.04912840167173371
+63,18,acc,13 load features,0.04862203373597185
+63,18,acc,Lexical + indices,0.10715827839876557
+63,18,acc,Lexical + 13 features,0.08728711414716761
+63,18,log_rt,LoadLens indices,0.08612232316394186
+63,18,log_rt,13 load features,-0.020015973769842654
+63,18,log_rt,Lexical + indices,0.15383751736457396
+63,18,log_rt,Lexical + 13 features,0.07854751129814697
+63,24,acc,LoadLens indices,0.02957556711999665
+63,24,acc,13 load features,0.031362984148216255
+63,24,acc,Lexical + indices,0.09135420902493119
+63,24,acc,Lexical + 13 features,0.06465924988042338
+63,24,log_rt,LoadLens indices,0.11076839300946306
+63,24,log_rt,13 load features,0.021152101108268928
+63,24,log_rt,Lexical + indices,0.21199632096303356
+63,24,log_rt,Lexical + 13 features,0.20800579980495304
+64,6,acc,LoadLens indices,0.0008169346381431408
+64,6,acc,13 load features,0.009812145409358153
+64,6,acc,Lexical + indices,0.08792183299472467
+64,6,acc,Lexical + 13 features,0.011708694836812361
+64,6,log_rt,LoadLens indices,0.034638431715339535
+64,6,log_rt,13 load features,-0.002846406144651814
+64,6,log_rt,Lexical + indices,0.3361058462067782
+64,6,log_rt,Lexical + 13 features,0.22942251157957871
+64,12,acc,LoadLens indices,0.07666145813436942
+64,12,acc,13 load features,0.07951967812249405
+64,12,acc,Lexical + indices,0.09870080403673354
+64,12,acc,Lexical + 13 features,0.11572516413110201
+64,12,log_rt,LoadLens indices,0.04451061424279734
+64,12,log_rt,13 load features,0.049197621456999796
+64,12,log_rt,Lexical + indices,0.3507826474387862
+64,12,log_rt,Lexical + 13 features,0.3941597183648413
+64,18,acc,LoadLens indices,0.13139826455007464
+64,18,acc,13 load features,0.12281457656487882
+64,18,acc,Lexical + indices,0.16849534546823586
+64,18,acc,Lexical + 13 features,0.16628202419232996
+64,18,log_rt,LoadLens indices,0.1401389613745989
+64,18,log_rt,13 load features,0.04054193950329521
+64,18,log_rt,Lexical + indices,0.4206003448117911
+64,18,log_rt,Lexical + 13 features,0.4046944864267362
+64,24,acc,LoadLens indices,0.12739861085278226
+64,24,acc,13 load features,0.11397266046270793
+64,24,acc,Lexical + indices,0.17123626908287926
+64,24,acc,Lexical + 13 features,0.15815144076270682
+64,24,log_rt,LoadLens indices,0.13357220647330592
+64,24,log_rt,13 load features,0.017870946914435692
+64,24,log_rt,Lexical + indices,0.4353134641992117
+64,24,log_rt,Lexical + 13 features,0.4074247239637686
+65,6,acc,LoadLens indices,0.05907723354068384
+65,6,acc,13 load features,-0.01300825148945961
+65,6,acc,Lexical + indices,-0.003935317266065441
+65,6,acc,Lexical + 13 features,-0.05995440189558221
+65,6,log_rt,LoadLens indices,0.07843667512561026
+65,6,log_rt,13 load features,0.029828050742446877
+65,6,log_rt,Lexical + indices,0.2523926430791884
+65,6,log_rt,Lexical + 13 features,0.31015868326756524
+65,12,acc,LoadLens indices,0.11509083162964062
+65,12,acc,13 load features,0.05412691320344598
+65,12,acc,Lexical + indices,0.11973423208584455
+65,12,acc,Lexical + 13 features,0.09390768000457084
+65,12,log_rt,LoadLens indices,0.22427585525637428
+65,12,log_rt,13 load features,0.07099332502647082
+65,12,log_rt,Lexical + indices,0.36394575356488157
+65,12,log_rt,Lexical + 13 features,0.3207006762885196
+65,18,acc,LoadLens indices,0.11216784914906808
+65,18,acc,13 load features,0.023364626209937844
+65,18,acc,Lexical + indices,0.08913970016228612
+65,18,acc,Lexical + 13 features,0.0736406252845957
+65,18,log_rt,LoadLens indices,0.26984922599978745
+65,18,log_rt,13 load features,0.16478664877979654
+65,18,log_rt,Lexical + indices,0.4292207234296118
+65,18,log_rt,Lexical + 13 features,0.39837384597149106
+65,24,acc,LoadLens indices,0.09461012925785783
+65,24,acc,13 load features,0.09342699945325827
+65,24,acc,Lexical + indices,0.10569071256725249
+65,24,acc,Lexical + 13 features,0.13746862777564361
+65,24,log_rt,LoadLens indices,0.2904632283044529
+65,24,log_rt,13 load features,0.214375076813212
+65,24,log_rt,Lexical + indices,0.4817972216201547
+65,24,log_rt,Lexical + 13 features,0.4692663414731594
+66,6,acc,LoadLens indices,0.0006300931061017367
+66,6,acc,13 load features,0.004620495449593531
+66,6,acc,Lexical + indices,0.0013600001510780668
+66,6,acc,Lexical + 13 features,0.005251716607742596
+66,6,log_rt,LoadLens indices,0.058526018710768346
+66,6,log_rt,13 load features,-0.10257405427873079
+66,6,log_rt,Lexical + indices,0.25747073303622914
+66,6,log_rt,Lexical + 13 features,0.1530876362359268
+66,12,acc,LoadLens indices,0.09713357509843035
+66,12,acc,13 load features,0.07676381562076096
+66,12,acc,Lexical + indices,0.09838985362361241
+66,12,acc,Lexical + 13 features,0.09893883695515171
+66,12,log_rt,LoadLens indices,-0.06176580396056419
+66,12,log_rt,13 load features,0.0434161956475132
+66,12,log_rt,Lexical + indices,0.19754455370048318
+66,12,log_rt,Lexical + 13 features,0.2593168318130644
+66,18,acc,LoadLens indices,0.0951335325224607
+66,18,acc,13 load features,0.08787084751405472
+66,18,acc,Lexical + indices,0.08527346770430178
+66,18,acc,Lexical + 13 features,0.10439915163338198
+66,18,log_rt,LoadLens indices,0.008258448041381206
+66,18,log_rt,13 load features,0.06947380150475735
+66,18,log_rt,Lexical + indices,0.20805417586669972
+66,18,log_rt,Lexical + 13 features,0.29331028211580323
+66,24,acc,LoadLens indices,0.10740298778382207
+66,24,acc,13 load features,0.09366743044749626
+66,24,acc,Lexical + indices,0.09868586418842529
+66,24,acc,Lexical + 13 features,0.09765837600284799
+66,24,log_rt,LoadLens indices,0.03881982829696995
+66,24,log_rt,13 load features,0.08447211249499842
+66,24,log_rt,Lexical + indices,0.20890679728202666
+66,24,log_rt,Lexical + 13 features,0.3001053471211652
+67,6,acc,LoadLens indices,-0.12153259732821953
+67,6,acc,13 load features,-0.1639809099834777
+67,6,acc,Lexical + indices,-0.17740622202298661
+67,6,acc,Lexical + 13 features,-0.12011839293666182
+67,6,log_rt,LoadLens indices,-0.40079950134479847
+67,6,log_rt,13 load features,0.010427609050277065
+67,6,log_rt,Lexical + indices,-1.633313290654641
+67,6,log_rt,Lexical + 13 features,-0.5096273099595503
+67,12,acc,LoadLens indices,0.009717037142151441
+67,12,acc,13 load features,-0.06637490579206284
+67,12,acc,Lexical + indices,-0.03569574979075263
+67,12,acc,Lexical + 13 features,-0.06269276503113375
+67,12,log_rt,LoadLens indices,-0.09708439811760794
+67,12,log_rt,13 load features,0.1810038729317225
+67,12,log_rt,Lexical + indices,-0.31824285348432446
+67,12,log_rt,Lexical + 13 features,0.03281709687922585
+67,18,acc,LoadLens indices,-0.007748035857919389
+67,18,acc,13 load features,-0.04710815293070825
+67,18,acc,Lexical + indices,-0.09464114017400727
+67,18,acc,Lexical + 13 features,-0.08405049677490206
+67,18,log_rt,LoadLens indices,-0.0405559450945987
+67,18,log_rt,13 load features,0.2744696545428731
+67,18,log_rt,Lexical + indices,-0.2582235961051156
+67,18,log_rt,Lexical + 13 features,0.15286892212597436
+67,24,acc,LoadLens indices,-0.012505823119499881
+67,24,acc,13 load features,-0.05460586699327208
+67,24,acc,Lexical + indices,-0.008119725843279024
+67,24,acc,Lexical + 13 features,-0.014694682456366515
+67,24,log_rt,LoadLens indices,-0.017357438677683135
+67,24,log_rt,13 load features,0.2675594460814953
+67,24,log_rt,Lexical + indices,-0.12128400927314487
+67,24,log_rt,Lexical + 13 features,0.21395868373823412
+68,6,acc,LoadLens indices,-0.05261262504272857
+68,6,acc,13 load features,-0.10335571676936772
+68,6,acc,Lexical + indices,-0.10213382091866885
+68,6,acc,Lexical + 13 features,-0.11117779603227018
+68,6,log_rt,LoadLens indices,-0.037343979209153444
+68,6,log_rt,13 load features,0.03100899397131851
+68,6,log_rt,Lexical + indices,0.12033079514623601
+68,6,log_rt,Lexical + 13 features,0.11966207795848838
+68,12,acc,LoadLens indices,-0.1643659194846243
+68,12,acc,13 load features,-0.2286028067623611
+68,12,acc,Lexical + indices,-0.17775224635798903
+68,12,acc,Lexical + 13 features,-0.22067132406791035
+68,12,log_rt,LoadLens indices,-0.03753009191893031
+68,12,log_rt,13 load features,-0.04558031855890188
+68,12,log_rt,Lexical + indices,0.10880841358465043
+68,12,log_rt,Lexical + 13 features,0.030649801992987946
+68,18,acc,LoadLens indices,-0.0993698639941143
+68,18,acc,13 load features,-0.09037220314887273
+68,18,acc,Lexical + indices,-0.13232233157806994
+68,18,acc,Lexical + 13 features,-0.11711643756263923
+68,18,log_rt,LoadLens indices,0.041012208811214035
+68,18,log_rt,13 load features,0.0366610419967498
+68,18,log_rt,Lexical + indices,0.1861896820863036
+68,18,log_rt,Lexical + 13 features,0.1870751294981775
+68,24,acc,LoadLens indices,-0.1559932430406612
+68,24,acc,13 load features,-0.1327984637267705
+68,24,acc,Lexical + indices,-0.1133923834311581
+68,24,acc,Lexical + 13 features,-0.12329226120918046
+68,24,log_rt,LoadLens indices,-0.003975634017293617
+68,24,log_rt,13 load features,-0.019922496316965965
+68,24,log_rt,Lexical + indices,0.17035661552106174
+68,24,log_rt,Lexical + 13 features,0.16294161520135397
+69,6,acc,LoadLens indices,0.055261912876618746
+69,6,acc,13 load features,0.015592615549737898
+69,6,acc,Lexical + indices,-0.07618257823755115
+69,6,acc,Lexical + 13 features,-0.010928796886164216
+69,6,log_rt,LoadLens indices,0.17241380200886447
+69,6,log_rt,13 load features,0.15239693955364864
+69,6,log_rt,Lexical + indices,0.4346167259938801
+69,6,log_rt,Lexical + 13 features,0.4304812408594739
+69,12,acc,LoadLens indices,0.12256274415348667
+69,12,acc,13 load features,0.09119449095433663
+69,12,acc,Lexical + indices,0.11929390942126128
+69,12,acc,Lexical + 13 features,0.10875513331707565
+69,12,log_rt,LoadLens indices,0.15645302584512588
+69,12,log_rt,13 load features,0.08781850233424215
+69,12,log_rt,Lexical + indices,0.40061341969772957
+69,12,log_rt,Lexical + 13 features,0.41801140985881746
+69,18,acc,LoadLens indices,0.15397844177543019
+69,18,acc,13 load features,0.07963380402571374
+69,18,acc,Lexical + indices,0.15541751978339102
+69,18,acc,Lexical + 13 features,0.10147112357442811
+69,18,log_rt,LoadLens indices,0.2099747187454033
+69,18,log_rt,13 load features,0.21043183021896794
+69,18,log_rt,Lexical + indices,0.43974325377912027
+69,18,log_rt,Lexical + 13 features,0.45622771870117473
+69,24,acc,LoadLens indices,0.12793786523573902
+69,24,acc,13 load features,0.05991117642247501
+69,24,acc,Lexical + indices,0.1128772950788598
+69,24,acc,Lexical + 13 features,0.08070854367845337
+69,24,log_rt,LoadLens indices,0.1847145290413993
+69,24,log_rt,13 load features,0.17240108519766362
+69,24,log_rt,Lexical + indices,0.4428278643114282
+69,24,log_rt,Lexical + 13 features,0.44171455038310514
+70,6,acc,LoadLens indices,0.004415340540191326
+70,6,acc,13 load features,-0.2157022617547879
+70,6,acc,Lexical + indices,0.049188598921746096
+70,6,acc,Lexical + 13 features,-0.09923869571502708
+70,6,log_rt,LoadLens indices,-0.1533731580259141
+70,6,log_rt,13 load features,0.0070945065859765455
+70,6,log_rt,Lexical + indices,0.17575515195209046
+70,6,log_rt,Lexical + 13 features,0.31601771021840563
+70,12,acc,LoadLens indices,0.0057206064916031085
+70,12,acc,13 load features,-0.12040497049354815
+70,12,acc,Lexical + indices,-0.01645011087917747
+70,12,acc,Lexical + 13 features,-0.09563313463525991
+70,12,log_rt,LoadLens indices,0.01496671304677255
+70,12,log_rt,13 load features,0.11081319297783021
+70,12,log_rt,Lexical + indices,0.24171256258008056
+70,12,log_rt,Lexical + 13 features,0.2755389850352038
+70,18,acc,LoadLens indices,0.03456523832476166
+70,18,acc,13 load features,-0.0008126118827249673
+70,18,acc,Lexical + indices,-0.014256339759768588
+70,18,acc,Lexical + 13 features,-0.05283333861175055
+70,18,log_rt,LoadLens indices,0.05609893830578794
+70,18,log_rt,13 load features,0.1417942389408574
+70,18,log_rt,Lexical + indices,0.2430714383286512
+70,18,log_rt,Lexical + 13 features,0.3542191129518002
+70,24,acc,LoadLens indices,0.03132298359860086
+70,24,acc,13 load features,-0.016525552407695043
+70,24,acc,Lexical + indices,0.006997171090232457
+70,24,acc,Lexical + 13 features,-0.017915860268948647
+70,24,log_rt,LoadLens indices,0.08146663668435528
+70,24,log_rt,13 load features,0.1424038739189356
+70,24,log_rt,Lexical + indices,0.2550288130807137
+70,24,log_rt,Lexical + 13 features,0.3560847744995804
+71,6,acc,LoadLens indices,0.08055738125967637
+71,6,acc,13 load features,0.053421276505711934
+71,6,acc,Lexical + indices,0.11714675468004865
+71,6,acc,Lexical + 13 features,0.1001624430994601
+71,6,log_rt,LoadLens indices,0.32136702335411615
+71,6,log_rt,13 load features,0.19908121986642446
+71,6,log_rt,Lexical + indices,0.5729443166678589
+71,6,log_rt,Lexical + 13 features,0.5326607541976265
+71,12,acc,LoadLens indices,0.04560752012361258
+71,12,acc,13 load features,0.03297134625523501
+71,12,acc,Lexical + indices,0.12533038517146688
+71,12,acc,Lexical + 13 features,0.08045479658766086
+71,12,log_rt,LoadLens indices,0.2803201042191019
+71,12,log_rt,13 load features,0.21307015566359178
+71,12,log_rt,Lexical + indices,0.5699707391237626
+71,12,log_rt,Lexical + 13 features,0.5093126977462722
+71,18,acc,LoadLens indices,0.0936209890862042
+71,18,acc,13 load features,0.08288769337134627
+71,18,acc,Lexical + indices,0.164622974946382
+71,18,acc,Lexical + 13 features,0.14523745527059784
+71,18,log_rt,LoadLens indices,0.2910995160180697
+71,18,log_rt,13 load features,0.23752961586100918
+71,18,log_rt,Lexical + indices,0.5760499906294914
+71,18,log_rt,Lexical + 13 features,0.5583862033140431
+71,24,acc,LoadLens indices,0.10936632349590081
+71,24,acc,13 load features,0.0999611348953674
+71,24,acc,Lexical + indices,0.1615770358097094
+71,24,acc,Lexical + 13 features,0.1399079781724254
+71,24,log_rt,LoadLens indices,0.2575812214934323
+71,24,log_rt,13 load features,0.24877017628793419
+71,24,log_rt,Lexical + indices,0.5487899028295239
+71,24,log_rt,Lexical + 13 features,0.5613207206813096
+72,6,acc,LoadLens indices,0.03419822666449601
+72,6,acc,13 load features,0.007159114707224301
+72,6,acc,Lexical + indices,0.06402559209585035
+72,6,acc,Lexical + 13 features,0.05684667387266129
+72,6,log_rt,LoadLens indices,0.19752089972142373
+72,6,log_rt,13 load features,0.02706464080386506
+72,6,log_rt,Lexical + indices,0.486490698129762
+72,6,log_rt,Lexical + 13 features,0.4180827468539041
+72,12,acc,LoadLens indices,0.08925137420729279
+72,12,acc,13 load features,0.12095980166387177
+72,12,acc,Lexical + indices,0.1342002452829002
+72,12,acc,Lexical + 13 features,0.15452007977660875
+72,12,log_rt,LoadLens indices,0.18644695439185144
+72,12,log_rt,13 load features,0.019374475822052206
+72,12,log_rt,Lexical + indices,0.45927184076755745
+72,12,log_rt,Lexical + 13 features,0.40182478627053864
+72,18,acc,LoadLens indices,0.09055709093957065
+72,18,acc,13 load features,0.0832545290468244
+72,18,acc,Lexical + indices,0.14520217700008586
+72,18,acc,Lexical + 13 features,0.12009172468661256
+72,18,log_rt,LoadLens indices,0.18307703394730868
+72,18,log_rt,13 load features,0.11311685239599678
+72,18,log_rt,Lexical + indices,0.45840381447813305
+72,18,log_rt,Lexical + 13 features,0.4640925012235132
+72,24,acc,LoadLens indices,0.09327638255008608
+72,24,acc,13 load features,0.08826585135033083
+72,24,acc,Lexical + indices,0.16041802469806354
+72,24,acc,Lexical + 13 features,0.12354194352785075
+72,24,log_rt,LoadLens indices,0.1891801566823964
+72,24,log_rt,13 load features,0.16780507730537264
+72,24,log_rt,Lexical + indices,0.47449013006184704
+72,24,log_rt,Lexical + 13 features,0.48521675542600784
+73,6,acc,LoadLens indices,0.014584061133313897
+73,6,acc,13 load features,0.016987534305243468
+73,6,acc,Lexical + indices,0.028837299048446008
+73,6,acc,Lexical + 13 features,0.029584250309920845
+73,6,log_rt,LoadLens indices,0.17139469566612797
+73,6,log_rt,13 load features,0.12404839176710936
+73,6,log_rt,Lexical + indices,0.3873952495795553
+73,6,log_rt,Lexical + 13 features,0.3163541359943103
+73,12,acc,LoadLens indices,0.13973148900440546
+73,12,acc,13 load features,0.08190292631682106
+73,12,acc,Lexical + indices,0.08258917080378303
+73,12,acc,Lexical + 13 features,0.06847639929726945
+73,12,log_rt,LoadLens indices,0.1481005037934614
+73,12,log_rt,13 load features,0.10345201285907257
+73,12,log_rt,Lexical + indices,0.3310025783001981
+73,12,log_rt,Lexical + 13 features,0.28076942458581244
+73,18,acc,LoadLens indices,0.11560042700891193
+73,18,acc,13 load features,0.10308737566360737
+73,18,acc,Lexical + indices,0.08201487243766525
+73,18,acc,Lexical + 13 features,0.10710536196318476
+73,18,log_rt,LoadLens indices,0.1882413589121985
+73,18,log_rt,13 load features,0.19008343679951045
+73,18,log_rt,Lexical + indices,0.3695176554072874
+73,18,log_rt,Lexical + 13 features,0.3864270115551022
+73,24,acc,LoadLens indices,0.14325866328332482
+73,24,acc,13 load features,0.16878798626580338
+73,24,acc,Lexical + indices,0.15125559245833398
+73,24,acc,Lexical + 13 features,0.17200550728024278
+73,24,log_rt,LoadLens indices,0.20221593151974604
+73,24,log_rt,13 load features,0.2546717589677684
+73,24,log_rt,Lexical + indices,0.3731429694053212
+73,24,log_rt,Lexical + 13 features,0.4017940160210306
+74,6,acc,LoadLens indices,0.1068424530517349
+74,6,acc,13 load features,0.05255065759313837
+74,6,acc,Lexical + indices,0.05554561972582173
+74,6,acc,Lexical + 13 features,-0.056593674961910034
+74,6,log_rt,LoadLens indices,0.18020016095403035
+74,6,log_rt,13 load features,-0.10971680789093652
+74,6,log_rt,Lexical + indices,0.2768841344119143
+74,6,log_rt,Lexical + 13 features,-0.0918554386229875
+74,12,acc,LoadLens indices,0.08440558165921352
+74,12,acc,13 load features,0.09136278895515282
+74,12,acc,Lexical + indices,0.10325339606472128
+74,12,acc,Lexical + 13 features,0.0923407273026855
+74,12,log_rt,LoadLens indices,0.2027771680628837
+74,12,log_rt,13 load features,0.19175436103064725
+74,12,log_rt,Lexical + indices,0.4518534908384222
+74,12,log_rt,Lexical + 13 features,0.3639057760379292
+74,18,acc,LoadLens indices,0.11150401558668932
+74,18,acc,13 load features,0.09391675438497638
+74,18,acc,Lexical + indices,0.08703042569727726
+74,18,acc,Lexical + 13 features,0.09383210465515157
+74,18,log_rt,LoadLens indices,0.22087963575689273
+74,18,log_rt,13 load features,0.24513981022678943
+74,18,log_rt,Lexical + indices,0.5013663344128625
+74,18,log_rt,Lexical + 13 features,0.43544779336950235
+74,24,acc,LoadLens indices,0.10141170169150326
+74,24,acc,13 load features,0.07946753867908785
+74,24,acc,Lexical + indices,0.07796358447906826
+74,24,acc,Lexical + 13 features,0.06588778897967051
+74,24,log_rt,LoadLens indices,0.2252767555170222
+74,24,log_rt,13 load features,0.2702840425939945
+74,24,log_rt,Lexical + indices,0.526511132041708
+74,24,log_rt,Lexical + 13 features,0.45128965917315467
+75,6,acc,LoadLens indices,0.05743131817290914
+75,6,acc,13 load features,-0.17490770229697183
+75,6,acc,Lexical + indices,-0.1268225376568788
+75,6,acc,Lexical + 13 features,-0.28160386812989824
+75,6,log_rt,LoadLens indices,0.08784695993828573
+75,6,log_rt,13 load features,0.07305528806681627
+75,6,log_rt,Lexical + indices,0.4066028507172599
+75,6,log_rt,Lexical + 13 features,0.43603677419944364
+75,12,acc,LoadLens indices,0.04303413963938285
+75,12,acc,13 load features,-0.039961998599045145
+75,12,acc,Lexical + indices,0.05800788391514011
+75,12,acc,Lexical + 13 features,-0.06752618469746041
+75,12,log_rt,LoadLens indices,0.21098062094774717
+75,12,log_rt,13 load features,0.2902220931920342
+75,12,log_rt,Lexical + indices,0.42670834570749194
+75,12,log_rt,Lexical + 13 features,0.5103904747543562
+75,18,acc,LoadLens indices,0.1042127635704363
+75,18,acc,13 load features,0.04688239595992538
+75,18,acc,Lexical + indices,0.05716433045969227
+75,18,acc,Lexical + 13 features,0.02282886467227052
+75,18,log_rt,LoadLens indices,0.2423644009944379
+75,18,log_rt,13 load features,0.29973588210120106
+75,18,log_rt,Lexical + indices,0.4447703821303661
+75,18,log_rt,Lexical + 13 features,0.5280898034571844
+75,24,acc,LoadLens indices,0.0985776745695277
+75,24,acc,13 load features,0.043395666345629746
+75,24,acc,Lexical + indices,0.08593227368780254
+75,24,acc,Lexical + 13 features,0.029854768763284967
+75,24,log_rt,LoadLens indices,0.23856439799446094
+75,24,log_rt,13 load features,0.3487030814817649
+75,24,log_rt,Lexical + indices,0.4357245598263627
+75,24,log_rt,Lexical + 13 features,0.5315056284598836
+76,6,acc,LoadLens indices,-0.013496293552947236
+76,6,acc,13 load features,-0.4025349210695861
+76,6,acc,Lexical + indices,0.07971995449434288
+76,6,acc,Lexical + 13 features,-0.21612679354738562
+76,6,log_rt,LoadLens indices,0.08361269672477423
+76,6,log_rt,13 load features,0.1007578029843238
+76,6,log_rt,Lexical + indices,0.28026223675724726
+76,6,log_rt,Lexical + 13 features,0.2630569107133749
+76,12,acc,LoadLens indices,0.07510196864365848
+76,12,acc,13 load features,0.08713362517807777
+76,12,acc,Lexical + indices,0.2226047144959804
+76,12,acc,Lexical + 13 features,0.18404323922179056
+76,12,log_rt,LoadLens indices,0.07528945953736688
+76,12,log_rt,13 load features,-0.013749844287765933
+76,12,log_rt,Lexical + indices,0.35619283912511834
+76,12,log_rt,Lexical + 13 features,0.43885495593787405
+76,18,acc,LoadLens indices,0.018788878805581666
+76,18,acc,13 load features,-0.053278625050681594
+76,18,acc,Lexical + indices,0.15144690765843882
+76,18,acc,Lexical + 13 features,0.07104348182046683
+76,18,log_rt,LoadLens indices,0.0851617314568539
+76,18,log_rt,13 load features,0.1412157840485011
+76,18,log_rt,Lexical + indices,0.35326859037839087
+76,18,log_rt,Lexical + 13 features,0.4191352794116666
+76,24,acc,LoadLens indices,0.06442671944715639
+76,24,acc,13 load features,0.04702756310639489
+76,24,acc,Lexical + indices,0.128599445087754
+76,24,acc,Lexical + 13 features,0.10953998781752072
+76,24,log_rt,LoadLens indices,0.08652099510454647
+76,24,log_rt,13 load features,0.21690916193168064
+76,24,log_rt,Lexical + indices,0.3558820219506631
+76,24,log_rt,Lexical + 13 features,0.4614662702806843
+77,6,acc,LoadLens indices,0.19300190928557293
+77,6,acc,13 load features,0.09663947020782793
+77,6,acc,Lexical + indices,0.13700164273625237
+77,6,acc,Lexical + 13 features,0.10385696568288338
+77,6,log_rt,LoadLens indices,-0.19712213648838772
+77,6,log_rt,13 load features,-0.05899184472398078
+77,6,log_rt,Lexical + indices,0.15173137097638179
+77,6,log_rt,Lexical + 13 features,0.21826027446042862
+77,12,acc,LoadLens indices,0.07897887452742014
+77,12,acc,13 load features,0.00858171225957216
+77,12,acc,Lexical + indices,0.008316585739024718
+77,12,acc,Lexical + 13 features,0.01901569249270063
+77,12,log_rt,LoadLens indices,-0.020016269541201837
+77,12,log_rt,13 load features,0.11158361265847505
+77,12,log_rt,Lexical + indices,0.24620640507090585
+77,12,log_rt,Lexical + 13 features,0.2864889763046138
+77,18,acc,LoadLens indices,0.11473715819952346
+77,18,acc,13 load features,0.08038932395102805
+77,18,acc,Lexical + indices,0.02792561340657751
+77,18,acc,Lexical + 13 features,0.040755276863439605
+77,18,log_rt,LoadLens indices,0.024223388113062683
+77,18,log_rt,13 load features,0.17239187303400105
+77,18,log_rt,Lexical + indices,0.2769940371252848
+77,18,log_rt,Lexical + 13 features,0.3595105061088123
+77,24,acc,LoadLens indices,0.10472758745712873
+77,24,acc,13 load features,0.04331094053068618
+77,24,acc,Lexical + indices,0.030985281974218237
+77,24,acc,Lexical + 13 features,-0.0010675833329922835
+77,24,log_rt,LoadLens indices,0.032601927964049926
+77,24,log_rt,13 load features,0.2606852348162325
+77,24,log_rt,Lexical + indices,0.2713147529405434
+77,24,log_rt,Lexical + 13 features,0.4529690711450901
+78,6,acc,LoadLens indices,0.06786874776501994
+78,6,acc,13 load features,0.02593826675408617
+78,6,acc,Lexical + indices,0.0715760655719142
+78,6,acc,Lexical + 13 features,0.0668435471964639
+78,6,log_rt,LoadLens indices,-0.0038368142787743587
+78,6,log_rt,13 load features,0.03513268145121873
+78,6,log_rt,Lexical + indices,0.15500228230200208
+78,6,log_rt,Lexical + 13 features,0.022706605148162473
+78,12,acc,LoadLens indices,0.11716421441783942
+78,12,acc,13 load features,0.05737655418764942
+78,12,acc,Lexical + indices,0.20797602262963422
+78,12,acc,Lexical + 13 features,0.15034986640222137
+78,12,log_rt,LoadLens indices,0.08128237087018841
+78,12,log_rt,13 load features,0.10140783303843581
+78,12,log_rt,Lexical + indices,0.18655292201908935
+78,12,log_rt,Lexical + 13 features,0.21877397688219757
+78,18,acc,LoadLens indices,0.14474652571872992
+78,18,acc,13 load features,0.10776054401443147
+78,18,acc,Lexical + indices,0.18200044871645205
+78,18,acc,Lexical + 13 features,0.1524145947210479
+78,18,log_rt,LoadLens indices,0.12949438132770952
+78,18,log_rt,13 load features,0.12028270120042606
+78,18,log_rt,Lexical + indices,0.23639243118928266
+78,18,log_rt,Lexical + 13 features,0.25773872049579427
+78,24,acc,LoadLens indices,0.1258393270320436
+78,24,acc,13 load features,0.10252474980256732
+78,24,acc,Lexical + indices,0.15153134840816807
+78,24,acc,Lexical + 13 features,0.11087536177806467
+78,24,log_rt,LoadLens indices,0.1414921088915032
+78,24,log_rt,13 load features,0.13647582487000365
+78,24,log_rt,Lexical + indices,0.26066135682528657
+78,24,log_rt,Lexical + 13 features,0.29700219606478806
+79,6,acc,LoadLens indices,0.14625763240532574
+79,6,acc,13 load features,0.09060301495677026
+79,6,acc,Lexical + indices,0.08786403814173982
+79,6,acc,Lexical + 13 features,0.09884928013072947
+79,6,log_rt,LoadLens indices,0.32466510953353933
+79,6,log_rt,13 load features,0.3172412500208974
+79,6,log_rt,Lexical + indices,0.4310907717071072
+79,6,log_rt,Lexical + 13 features,0.44808585388535593
+79,12,acc,LoadLens indices,0.11832630064317928
+79,12,acc,13 load features,0.0966191902123188
+79,12,acc,Lexical + indices,0.15725425277423422
+79,12,acc,Lexical + 13 features,0.11251221173348258
+79,12,log_rt,LoadLens indices,0.3002230864006109
+79,12,log_rt,13 load features,0.3265701514053455
+79,12,log_rt,Lexical + indices,0.37591352043879855
+79,12,log_rt,Lexical + 13 features,0.47573838599996543
+79,18,acc,LoadLens indices,0.1545732739009802
+79,18,acc,13 load features,0.10658331477974248
+79,18,acc,Lexical + indices,0.14884175285281653
+79,18,acc,Lexical + 13 features,0.11829000585771576
+79,18,log_rt,LoadLens indices,0.2989255109323371
+79,18,log_rt,13 load features,0.2858648369334832
+79,18,log_rt,Lexical + indices,0.39938800650702433
+79,18,log_rt,Lexical + 13 features,0.506926305033566
+79,24,acc,LoadLens indices,0.17404973526918321
+79,24,acc,13 load features,0.11327687240440232
+79,24,acc,Lexical + indices,0.1506112889587149
+79,24,acc,Lexical + 13 features,0.12086826620935487
+79,24,log_rt,LoadLens indices,0.3104158710926771
+79,24,log_rt,13 load features,0.31311602074070655
+79,24,log_rt,Lexical + indices,0.39769443597165643
+79,24,log_rt,Lexical + 13 features,0.4820837224082707
+80,6,acc,LoadLens indices,0.0652314217497224
+80,6,acc,13 load features,0.07922488780002035
+80,6,acc,Lexical + indices,0.13938924364062544
+80,6,acc,Lexical + 13 features,0.0994383932943479
+80,6,log_rt,LoadLens indices,0.09908577724750933
+80,6,log_rt,13 load features,0.19291842215613675
+80,6,log_rt,Lexical + indices,0.16392609627279608
+80,6,log_rt,Lexical + 13 features,0.31157066351462626
+80,12,acc,LoadLens indices,0.07207030063727105
+80,12,acc,13 load features,0.12480291767547391
+80,12,acc,Lexical + indices,0.14959943491291983
+80,12,acc,Lexical + 13 features,0.16513311248786122
+80,12,log_rt,LoadLens indices,0.1303557819165705
+80,12,log_rt,13 load features,0.18568702170149665
+80,12,log_rt,Lexical + indices,0.2925907067521265
+80,12,log_rt,Lexical + 13 features,0.3135667503568801
+80,18,acc,LoadLens indices,0.08580281715951144
+80,18,acc,13 load features,0.13993613325944232
+80,18,acc,Lexical + indices,0.11701085506700415
+80,18,acc,Lexical + 13 features,0.14442657513369717
+80,18,log_rt,LoadLens indices,0.15110297696564412
+80,18,log_rt,13 load features,0.21598913889515248
+80,18,log_rt,Lexical + indices,0.34413307013753147
+80,18,log_rt,Lexical + 13 features,0.3934352755304873
+80,24,acc,LoadLens indices,0.06524335476457388
+80,24,acc,13 load features,0.06379476399756479
+80,24,acc,Lexical + indices,0.08232450042914174
+80,24,acc,Lexical + 13 features,0.10144939781821061
+80,24,log_rt,LoadLens indices,0.1650457183756654
+80,24,log_rt,13 load features,0.22416813398234692
+80,24,log_rt,Lexical + indices,0.35237711240602354
+80,24,log_rt,Lexical + 13 features,0.37895186971365125
+81,6,acc,LoadLens indices,-0.1620215008558179
+81,6,acc,13 load features,-0.23140143644381483
+81,6,acc,Lexical + indices,-0.24958033353911335
+81,6,acc,Lexical + 13 features,-0.22257980931982124
+81,6,log_rt,LoadLens indices,-0.07386817463141382
+81,6,log_rt,13 load features,-0.17437584845495002
+81,6,log_rt,Lexical + indices,0.25430936939508453
+81,6,log_rt,Lexical + 13 features,0.1935478301021225
+81,12,acc,LoadLens indices,-0.06718125616331516
+81,12,acc,13 load features,-0.16607436664226505
+81,12,acc,Lexical + indices,-0.1106446386088964
+81,12,acc,Lexical + 13 features,-0.13683889510788383
+81,12,log_rt,LoadLens indices,-0.12361989544183727
+81,12,log_rt,13 load features,-0.0028738100737142336
+81,12,log_rt,Lexical + indices,0.20269616598238283
+81,12,log_rt,Lexical + 13 features,0.31955613654588744
+81,18,acc,LoadLens indices,-0.08757740641599909
+81,18,acc,13 load features,-0.13870006715373373
+81,18,acc,Lexical + indices,-0.12120497759350557
+81,18,acc,Lexical + 13 features,-0.1446789504998265
+81,18,log_rt,LoadLens indices,-0.08222719036421466
+81,18,log_rt,13 load features,-0.027689532083411184
+81,18,log_rt,Lexical + indices,0.2612266340441399
+81,18,log_rt,Lexical + 13 features,0.33966510517854864
+81,24,acc,LoadLens indices,-0.0526397625808912
+81,24,acc,13 load features,-0.08551647706766796
+81,24,acc,Lexical + indices,-0.030903905904948736
+81,24,acc,Lexical + 13 features,-0.03498411663839063
+81,24,log_rt,LoadLens indices,-0.04080013169351404
+81,24,log_rt,13 load features,0.009270385925382985
+81,24,log_rt,Lexical + indices,0.2928640865103377
+81,24,log_rt,Lexical + 13 features,0.3876833023906321
+82,6,acc,LoadLens indices,0.22423908158677008
+82,6,acc,13 load features,0.06601329084962948
+82,6,acc,Lexical + indices,0.1818923607244829
+82,6,acc,Lexical + 13 features,0.1686161586151098
+82,6,log_rt,LoadLens indices,0.29748118704816473
+82,6,log_rt,13 load features,0.2681538667710942
+82,6,log_rt,Lexical + indices,0.5596772282229979
+82,6,log_rt,Lexical + 13 features,0.5254864075106
+82,12,acc,LoadLens indices,0.24332907402288595
+82,12,acc,13 load features,0.09023671324965876
+82,12,acc,Lexical + indices,0.20183299785858277
+82,12,acc,Lexical + 13 features,0.16780269260096226
+82,12,log_rt,LoadLens indices,0.3089038682491856
+82,12,log_rt,13 load features,0.31985380533166263
+82,12,log_rt,Lexical + indices,0.5357468798078935
+82,12,log_rt,Lexical + 13 features,0.5296357970154781
+82,18,acc,LoadLens indices,0.24600613639698676
+82,18,acc,13 load features,0.17182040982298752
+82,18,acc,Lexical + indices,0.23498411761639215
+82,18,acc,Lexical + 13 features,0.19674104752036214
+82,18,log_rt,LoadLens indices,0.34312189889797484
+82,18,log_rt,13 load features,0.3167908031703959
+82,18,log_rt,Lexical + indices,0.5435297720412359
+82,18,log_rt,Lexical + 13 features,0.5311078760419807
+82,24,acc,LoadLens indices,0.2595016864141294
+82,24,acc,13 load features,0.13115864426729784
+82,24,acc,Lexical + indices,0.2724837302162766
+82,24,acc,Lexical + 13 features,0.1754313871091514
+82,24,log_rt,LoadLens indices,0.3213629210965927
+82,24,log_rt,13 load features,0.31591704746968485
+82,24,log_rt,Lexical + indices,0.5077833055023497
+82,24,log_rt,Lexical + 13 features,0.5048136264566281
+83,6,acc,LoadLens indices,0.12315417970920062
+83,6,acc,13 load features,0.09296421221212214
+83,6,acc,Lexical + indices,0.07750187418674626
+83,6,acc,Lexical + 13 features,0.0836576069201953
+83,6,log_rt,LoadLens indices,0.13504403578608204
+83,6,log_rt,13 load features,0.029543642627542388
+83,6,log_rt,Lexical + indices,0.17683381544151977
+83,6,log_rt,Lexical + 13 features,0.23033108972453087
+83,12,acc,LoadLens indices,0.1645714836140565
+83,12,acc,13 load features,0.13181941677760334
+83,12,acc,Lexical + indices,0.12561299536429238
+83,12,acc,Lexical + 13 features,0.11149948389806907
+83,12,log_rt,LoadLens indices,0.24511081043409533
+83,12,log_rt,13 load features,0.22543583773407205
+83,12,log_rt,Lexical + indices,0.31880293972326645
+83,12,log_rt,Lexical + 13 features,0.41530276925961795
+83,18,acc,LoadLens indices,0.14106870965117746
+83,18,acc,13 load features,0.11853550679184677
+83,18,acc,Lexical + indices,0.11002068584208136
+83,18,acc,Lexical + 13 features,0.10951809522735967
+83,18,log_rt,LoadLens indices,0.24877059611804275
+83,18,log_rt,13 load features,0.32718299603512435
+83,18,log_rt,Lexical + indices,0.34451922568086035
+83,18,log_rt,Lexical + 13 features,0.48341812277874807
+83,24,acc,LoadLens indices,0.12195688822494355
+83,24,acc,13 load features,0.12369332425017399
+83,24,acc,Lexical + indices,0.13798722887570924
+83,24,acc,Lexical + 13 features,0.1360516884255739
+83,24,log_rt,LoadLens indices,0.24432295200369236
+83,24,log_rt,13 load features,0.34919515101306464
+83,24,log_rt,Lexical + indices,0.367835148102052
+83,24,log_rt,Lexical + 13 features,0.5005002343920186
+84,6,acc,LoadLens indices,0.13217313590771462
+84,6,acc,13 load features,0.0640623228267424
+84,6,acc,Lexical + indices,-0.022636223945346368
+84,6,acc,Lexical + 13 features,0.09417398431607338
+84,6,log_rt,LoadLens indices,0.08806398087560685
+84,6,log_rt,13 load features,-0.02353451263092099
+84,6,log_rt,Lexical + indices,0.2914175796432418
+84,6,log_rt,Lexical + 13 features,0.26130551399558843
+84,12,acc,LoadLens indices,0.081292912100552
+84,12,acc,13 load features,0.07857722126209676
+84,12,acc,Lexical + indices,0.08876979058302703
+84,12,acc,Lexical + 13 features,0.10600777839971098
+84,12,log_rt,LoadLens indices,0.06564698221934995
+84,12,log_rt,13 load features,0.061545965563776006
+84,12,log_rt,Lexical + indices,0.2792126263120106
+84,12,log_rt,Lexical + 13 features,0.4045235900349966
+84,18,acc,LoadLens indices,0.1090388860329522
+84,18,acc,13 load features,0.1046596403954666
+84,18,acc,Lexical + indices,0.0908580523304261
+84,18,acc,Lexical + 13 features,0.09604849496311485
+84,18,log_rt,LoadLens indices,0.21550064092991594
+84,18,log_rt,13 load features,0.33197024124969166
+84,18,log_rt,Lexical + indices,0.3362338606866807
+84,18,log_rt,Lexical + 13 features,0.4502314835988841
+84,24,acc,LoadLens indices,0.06529296039844945
+84,24,acc,13 load features,0.05835213400228989
+84,24,acc,Lexical + indices,0.07745634227023268
+84,24,acc,Lexical + 13 features,0.08113243099684675
+84,24,log_rt,LoadLens indices,0.21723365786764992
+84,24,log_rt,13 load features,0.28515527855528033
+84,24,log_rt,Lexical + indices,0.3317920655917378
+84,24,log_rt,Lexical + 13 features,0.43870488072858327
+85,6,acc,LoadLens indices,-0.006238519079553084
+85,6,acc,13 load features,-0.00361606410466786
+85,6,acc,Lexical + indices,0.051152455504805405
+85,6,acc,Lexical + 13 features,0.058802413243462026
+85,6,log_rt,LoadLens indices,-0.004315525070793802
+85,6,log_rt,13 load features,-0.11235453697144249
+85,6,log_rt,Lexical + indices,0.0970938731689236
+85,6,log_rt,Lexical + 13 features,0.10697337676495078
+85,12,acc,LoadLens indices,0.09543304367498284
+85,12,acc,13 load features,0.14220151629008893
+85,12,acc,Lexical + indices,0.1317127566423516
+85,12,acc,Lexical + 13 features,0.11415072883746624
+85,12,log_rt,LoadLens indices,-0.02097827890085191
+85,12,log_rt,13 load features,-0.11711237959567877
+85,12,log_rt,Lexical + indices,0.13721650149240794
+85,12,log_rt,Lexical + 13 features,0.12170573531780204
+85,18,acc,LoadLens indices,0.09151599728976101
+85,18,acc,13 load features,0.05768975873424498
+85,18,acc,Lexical + indices,0.10975571234542292
+85,18,acc,Lexical + 13 features,0.09699845479332592
+85,18,log_rt,LoadLens indices,-0.018875208755274375
+85,18,log_rt,13 load features,0.011275624612525847
+85,18,log_rt,Lexical + indices,0.1402851129795919
+85,18,log_rt,Lexical + 13 features,0.1861288102791192
+85,24,acc,LoadLens indices,0.06079268350974687
+85,24,acc,13 load features,0.08164717055974513
+85,24,acc,Lexical + indices,0.142764407151461
+85,24,acc,Lexical + 13 features,0.17064547402710706
+85,24,log_rt,LoadLens indices,-0.04509384380925696
+85,24,log_rt,13 load features,0.008363965820863961
+85,24,log_rt,Lexical + indices,0.13596446280399688
+85,24,log_rt,Lexical + 13 features,0.17369970969026793
+86,6,acc,LoadLens indices,-0.35556337225740164
+86,6,acc,13 load features,-0.06414300867668565
+86,6,acc,Lexical + indices,-0.09675943311070356
+86,6,acc,Lexical + 13 features,-0.04402581054383936
+86,6,log_rt,LoadLens indices,0.23470368129993469
+86,6,log_rt,13 load features,0.1606226715299528
+86,6,log_rt,Lexical + indices,0.12327228523151323
+86,6,log_rt,Lexical + 13 features,0.3962451336401901
+86,12,acc,LoadLens indices,-0.02797545191481432
+86,12,acc,13 load features,0.003682307348042535
+86,12,acc,Lexical + indices,0.04093177069604248
+86,12,acc,Lexical + 13 features,0.038522838726146924
+86,12,log_rt,LoadLens indices,0.2397050723503843
+86,12,log_rt,13 load features,0.1840323085533797
+86,12,log_rt,Lexical + indices,0.43381176920544795
+86,12,log_rt,Lexical + 13 features,0.2763322362447469
+86,18,acc,LoadLens indices,-0.08732392827544877
+86,18,acc,13 load features,-0.04955077724488022
+86,18,acc,Lexical + indices,0.006172423322715059
+86,18,acc,Lexical + 13 features,-0.0028706621570815383
+86,18,log_rt,LoadLens indices,0.20456839873231536
+86,18,log_rt,13 load features,0.07754837179775409
+86,18,log_rt,Lexical + indices,0.477094119013036
+86,18,log_rt,Lexical + 13 features,0.36499903070714357
+86,24,acc,LoadLens indices,-0.0910838096550084
+86,24,acc,13 load features,-0.06841194262528782
+86,24,acc,Lexical + indices,-0.0015463360034808638
+86,24,acc,Lexical + 13 features,-0.017016975329629203
+86,24,log_rt,LoadLens indices,0.2220953970755306
+86,24,log_rt,13 load features,0.13771936431676035
+86,24,log_rt,Lexical + indices,0.4762711545795262
+86,24,log_rt,Lexical + 13 features,0.4178138875013172
+87,6,acc,LoadLens indices,0.09294419879344207
+87,6,acc,13 load features,0.044149131318244494
+87,6,acc,Lexical + indices,0.142571906345903
+87,6,acc,Lexical + 13 features,0.07975976605887747
+87,6,log_rt,LoadLens indices,-0.2102750793360295
+87,6,log_rt,13 load features,-0.465434279424898
+87,6,log_rt,Lexical + indices,0.2886188262949334
+87,6,log_rt,Lexical + 13 features,0.31415200676720845
+87,12,acc,LoadLens indices,-0.0557483279908193
+87,12,acc,13 load features,-0.27493663744471686
+87,12,acc,Lexical + indices,0.10678186986644966
+87,12,acc,Lexical + 13 features,-0.13805280945005682
+87,12,log_rt,LoadLens indices,0.05991531278305651
+87,12,log_rt,13 load features,0.20084286880310742
+87,12,log_rt,Lexical + indices,0.3341300411227006
+87,12,log_rt,Lexical + 13 features,0.4030838871846698
+87,18,acc,LoadLens indices,0.03557542012516757
+87,18,acc,13 load features,-0.023196017575825456
+87,18,acc,Lexical + indices,0.13635552955521735
+87,18,acc,Lexical + 13 features,0.033085359585440455
+87,18,log_rt,LoadLens indices,0.07951898732456042
+87,18,log_rt,13 load features,0.19692663598432947
+87,18,log_rt,Lexical + indices,0.3430885385210387
+87,18,log_rt,Lexical + 13 features,0.43075295186444884
+87,24,acc,LoadLens indices,0.05936733944924755
+87,24,acc,13 load features,0.014922725460178032
+87,24,acc,Lexical + indices,0.14100073457147977
+87,24,acc,Lexical + 13 features,0.08794589797549346
+87,24,log_rt,LoadLens indices,0.06933643427338732
+87,24,log_rt,13 load features,0.21803895583148003
+87,24,log_rt,Lexical + indices,0.34164353208872855
+87,24,log_rt,Lexical + 13 features,0.4593220583197686
+88,6,acc,LoadLens indices,-0.23043932010116674
+88,6,acc,13 load features,-0.2537148910402409
+88,6,acc,Lexical + indices,-0.23189574358340725
+88,6,acc,Lexical + 13 features,-0.8950820425680952
+88,6,log_rt,LoadLens indices,0.009641266561664197
+88,6,log_rt,13 load features,-0.06792825946562031
+88,6,log_rt,Lexical + indices,0.21038514912054262
+88,6,log_rt,Lexical + 13 features,0.14730991773419688
+88,12,acc,LoadLens indices,0.01413122068923478
+88,12,acc,13 load features,-0.278202417976787
+88,12,acc,Lexical + indices,-0.18855684340701373
+88,12,acc,Lexical + 13 features,-0.42510567168557256
+88,12,log_rt,LoadLens indices,0.07669221957078709
+88,12,log_rt,13 load features,0.08199191939568051
+88,12,log_rt,Lexical + indices,0.10801755846324568
+88,12,log_rt,Lexical + 13 features,0.20706109533580563
+88,18,acc,LoadLens indices,-0.0016123919652417662
+88,18,acc,13 load features,-0.04615930102219168
+88,18,acc,Lexical + indices,-0.07013859489882024
+88,18,acc,Lexical + 13 features,-0.07585697300541172
+88,18,log_rt,LoadLens indices,0.10726247819046208
+88,18,log_rt,13 load features,0.12949239015181846
+88,18,log_rt,Lexical + indices,0.15924168779420156
+88,18,log_rt,Lexical + 13 features,0.27399589250587253
+88,24,acc,LoadLens indices,9.624308191591435e-05
+88,24,acc,13 load features,-0.011742992817422637
+88,24,acc,Lexical + indices,-0.048444787903365816
+88,24,acc,Lexical + 13 features,-0.025479504612457626
+88,24,log_rt,LoadLens indices,0.09831475863621064
+88,24,log_rt,13 load features,0.1867265165187728
+88,24,log_rt,Lexical + indices,0.18350309098260986
+88,24,log_rt,Lexical + 13 features,0.33014165091688785
+89,6,acc,LoadLens indices,-0.2507066649347418
+89,6,acc,13 load features,-0.243067422752979
+89,6,acc,Lexical + indices,-0.2079084112513523
+89,6,acc,Lexical + 13 features,-0.23527143698677677
+89,6,log_rt,LoadLens indices,-0.24392028845438496
+89,6,log_rt,13 load features,-0.3064282626306698
+89,6,log_rt,Lexical + indices,0.13366701434467865
+89,6,log_rt,Lexical + 13 features,0.11398306563973293
+89,12,acc,LoadLens indices,-0.07039520763066198
+89,12,acc,13 load features,-0.0440729747782449
+89,12,acc,Lexical + indices,0.01737269121229512
+89,12,acc,Lexical + 13 features,-0.010107435225124695
+89,12,log_rt,LoadLens indices,0.0009567711394937728
+89,12,log_rt,13 load features,0.014828477000416007
+89,12,log_rt,Lexical + indices,0.20354813287197693
+89,12,log_rt,Lexical + 13 features,0.2454328660791283
+89,18,acc,LoadLens indices,-0.0518462753358746
+89,18,acc,13 load features,-0.04746773109072677
+89,18,acc,Lexical + indices,0.011630181527134242
+89,18,acc,Lexical + 13 features,-0.019408488050428385
+89,18,log_rt,LoadLens indices,-0.0034193617215085848
+89,18,log_rt,13 load features,-0.22369169888033325
+89,18,log_rt,Lexical + indices,0.18146840883371784
+89,18,log_rt,Lexical + 13 features,0.13867144394488296
+89,24,acc,LoadLens indices,-0.07635351712701577
+89,24,acc,13 load features,-0.07777267246984887
+89,24,acc,Lexical + indices,-0.014448073940474204
+89,24,acc,Lexical + 13 features,-0.0419774030883453
+89,24,log_rt,LoadLens indices,-0.06339764328948183
+89,24,log_rt,13 load features,-0.19853518805668902
+89,24,log_rt,Lexical + indices,0.15349331916619136
+89,24,log_rt,Lexical + 13 features,0.17716182924334123
+90,6,acc,LoadLens indices,-0.1894187242601777
+90,6,acc,13 load features,-0.14806789062351933
+90,6,acc,Lexical + indices,-0.18011900759956623
+90,6,acc,Lexical + 13 features,-0.15525223739298033
+90,6,log_rt,LoadLens indices,0.1261073601974515
+90,6,log_rt,13 load features,0.13603131785978062
+90,6,log_rt,Lexical + indices,0.2180989789285006
+90,6,log_rt,Lexical + 13 features,0.22257865073819671
+90,12,acc,LoadLens indices,-0.029851208578724808
+90,12,acc,13 load features,-0.09566473683185417
+90,12,acc,Lexical + indices,0.004058566603020175
+90,12,acc,Lexical + 13 features,-0.034013285993709896
+90,12,log_rt,LoadLens indices,0.11153029746963838
+90,12,log_rt,13 load features,0.07864779604970451
+90,12,log_rt,Lexical + indices,0.24750479035253936
+90,12,log_rt,Lexical + 13 features,0.21512608595799088
+90,18,acc,LoadLens indices,-0.025380168213509746
+90,18,acc,13 load features,-0.1088988985159498
+90,18,acc,Lexical + indices,-0.004585126695861863
+90,18,acc,Lexical + 13 features,-0.03951140602825731
+90,18,log_rt,LoadLens indices,0.06236575946802836
+90,18,log_rt,13 load features,0.0269292162541781
+90,18,log_rt,Lexical + indices,0.22756943397552187
+90,18,log_rt,Lexical + 13 features,0.2231171498956236
+90,24,acc,LoadLens indices,0.02439768835048961
+90,24,acc,13 load features,-0.04415877056977324
+90,24,acc,Lexical + indices,0.024986798572585123
+90,24,acc,Lexical + 13 features,-0.001165440667428408
+90,24,log_rt,LoadLens indices,0.14068045781280814
+90,24,log_rt,13 load features,0.1291274809774744
+90,24,log_rt,Lexical + indices,0.24714702493206608
+90,24,log_rt,Lexical + 13 features,0.2559680628393194
+91,6,acc,LoadLens indices,-0.7663096595595289
+91,6,acc,13 load features,-0.7154019323492398
+91,6,acc,Lexical + indices,-0.6707684200189872
+91,6,acc,Lexical + 13 features,-0.6911668408482332
+91,6,log_rt,LoadLens indices,-0.4745322126138545
+91,6,log_rt,13 load features,-0.647551825754159
+91,6,log_rt,Lexical + indices,-0.07537851479181912
+91,6,log_rt,Lexical + 13 features,-0.17585417388199498
+91,12,acc,LoadLens indices,-0.05867508898376639
+91,12,acc,13 load features,-0.11242457144116869
+91,12,acc,Lexical + indices,-0.11721835580154139
+91,12,acc,Lexical + 13 features,-0.08281542698131394
+91,12,log_rt,LoadLens indices,-0.02580687631841605
+91,12,log_rt,13 load features,0.015850558003919435
+91,12,log_rt,Lexical + indices,0.16021278801990224
+91,12,log_rt,Lexical + 13 features,0.2183443496280273
+91,18,acc,LoadLens indices,0.030773557631695314
+91,18,acc,13 load features,0.009809281770312372
+91,18,acc,Lexical + indices,-0.03297009513422178
+91,18,acc,Lexical + 13 features,-0.0006249349016225203
+91,18,log_rt,LoadLens indices,0.023004370189431134
+91,18,log_rt,13 load features,0.18602560810994206
+91,18,log_rt,Lexical + indices,0.15285503521947275
+91,18,log_rt,Lexical + 13 features,0.30060518074182074
+91,24,acc,LoadLens indices,0.024053455062926887
+91,24,acc,13 load features,0.03173157214924527
+91,24,acc,Lexical + indices,-0.007899289484736505
+91,24,acc,Lexical + 13 features,0.02338649812371474
+91,24,log_rt,LoadLens indices,0.032473968866239655
+91,24,log_rt,13 load features,0.16296279495507338
+91,24,log_rt,Lexical + indices,0.15987649383165703
+91,24,log_rt,Lexical + 13 features,0.3192437329037501
+92,6,acc,LoadLens indices,0.0310689311976855
+92,6,acc,13 load features,-0.058758392159067974
+92,6,acc,Lexical + indices,-0.051539088630950136
+92,6,acc,Lexical + 13 features,-0.048116174289217106
+92,6,log_rt,LoadLens indices,0.07893004225454858
+92,6,log_rt,13 load features,0.04549946052200082
+92,6,log_rt,Lexical + indices,0.19890912144431383
+92,6,log_rt,Lexical + 13 features,-0.8003790023615227
+92,12,acc,LoadLens indices,0.08306614967672077
+92,12,acc,13 load features,-0.05040014533027115
+92,12,acc,Lexical + indices,0.0883380251630117
+92,12,acc,Lexical + 13 features,0.02801712737608253
+92,12,log_rt,LoadLens indices,-0.024260440471898903
+92,12,log_rt,13 load features,0.11716750980698198
+92,12,log_rt,Lexical + indices,0.1962518684850625
+92,12,log_rt,Lexical + 13 features,0.1943628654283579
+92,18,acc,LoadLens indices,0.07237648745324299
+92,18,acc,13 load features,0.02935034463955033
+92,18,acc,Lexical + indices,0.08684711064919459
+92,18,acc,Lexical + 13 features,0.07139433688610863
+92,18,log_rt,LoadLens indices,0.03374981501733787
+92,18,log_rt,13 load features,0.09892080130389391
+92,18,log_rt,Lexical + indices,0.20695908787400685
+92,18,log_rt,Lexical + 13 features,0.28517675634668593
+92,24,acc,LoadLens indices,0.016246113382002658
+92,24,acc,13 load features,-0.0180060779205633
+92,24,acc,Lexical + indices,0.07725827454405587
+92,24,acc,Lexical + 13 features,0.05922377728448158
+92,24,log_rt,LoadLens indices,0.05319957553710941
+92,24,log_rt,13 load features,0.13691119813055752
+92,24,log_rt,Lexical + indices,0.2399928759801202
+92,24,log_rt,Lexical + 13 features,0.291226844408384
+93,6,acc,LoadLens indices,-0.017592151189630423
+93,6,acc,13 load features,-0.035258973165637864
+93,6,acc,Lexical + indices,0.005440191974756758
+93,6,acc,Lexical + 13 features,-0.020281020792046744
+93,6,log_rt,LoadLens indices,0.14106626808432665
+93,6,log_rt,13 load features,0.1449159610269799
+93,6,log_rt,Lexical + indices,0.35012898915703106
+93,6,log_rt,Lexical + 13 features,0.1780018467913015
+93,12,acc,LoadLens indices,0.0700769407761288
+93,12,acc,13 load features,0.017576985362553033
+93,12,acc,Lexical + indices,0.13563886038003137
+93,12,acc,Lexical + 13 features,0.0963250502719264
+93,12,log_rt,LoadLens indices,0.28376558689625153
+93,12,log_rt,13 load features,0.29424888695843143
+93,12,log_rt,Lexical + indices,0.4190619948045531
+93,12,log_rt,Lexical + 13 features,0.4398688376020602
+93,18,acc,LoadLens indices,0.09609389092163256
+93,18,acc,13 load features,0.02824643158554052
+93,18,acc,Lexical + indices,0.16399360606524005
+93,18,acc,Lexical + 13 features,0.08924192242941165
+93,18,log_rt,LoadLens indices,0.3669719790329523
+93,18,log_rt,13 load features,0.38572676652136395
+93,18,log_rt,Lexical + indices,0.4537430848019208
+93,18,log_rt,Lexical + 13 features,0.49124119736762095
+93,24,acc,LoadLens indices,0.1561528766768442
+93,24,acc,13 load features,0.08612126038101697
+93,24,acc,Lexical + indices,0.21268397374294878
+93,24,acc,Lexical + 13 features,0.13493938734229505
+93,24,log_rt,LoadLens indices,0.4327759960308706
+93,24,log_rt,13 load features,0.4393936960867756
+93,24,log_rt,Lexical + indices,0.5173157983353218
+93,24,log_rt,Lexical + 13 features,0.5750532723024765
+94,6,acc,LoadLens indices,0.08844535083258309
+94,6,acc,13 load features,0.03747721409751925
+94,6,acc,Lexical + indices,0.06176485455638481
+94,6,acc,Lexical + 13 features,0.05696970994766448
+94,6,log_rt,LoadLens indices,0.13963075213723108
+94,6,log_rt,13 load features,0.044446976663036986
+94,6,log_rt,Lexical + indices,0.39661876085862313
+94,6,log_rt,Lexical + 13 features,0.37060153692406494
+94,12,acc,LoadLens indices,0.09218164146745755
+94,12,acc,13 load features,0.07828379296804855
+94,12,acc,Lexical + indices,0.09059080906743144
+94,12,acc,Lexical + 13 features,0.08904384985570701
+94,12,log_rt,LoadLens indices,0.15285730582082535
+94,12,log_rt,13 load features,0.13550981936237683
+94,12,log_rt,Lexical + indices,0.37662541364402424
+94,12,log_rt,Lexical + 13 features,0.3578805179003901
+94,18,acc,LoadLens indices,0.14747812032995888
+94,18,acc,13 load features,0.14042793811410903
+94,18,acc,Lexical + indices,0.14439794982049015
+94,18,acc,Lexical + 13 features,0.14833454343400398
+94,18,log_rt,LoadLens indices,0.12734290627053957
+94,18,log_rt,13 load features,0.07817001155450087
+94,18,log_rt,Lexical + indices,0.3322794519038298
+94,18,log_rt,Lexical + 13 features,0.2731979373058041
+94,24,acc,LoadLens indices,0.17875084370774863
+94,24,acc,13 load features,0.16643288348172403
+94,24,acc,Lexical + indices,0.1970393590078119
+94,24,acc,Lexical + 13 features,0.19369777184319625
+94,24,log_rt,LoadLens indices,0.1289757964805559
+94,24,log_rt,13 load features,0.09322388353007849
+94,24,log_rt,Lexical + indices,0.32807639062390126
+94,24,log_rt,Lexical + 13 features,0.2790711238917807
+95,6,acc,LoadLens indices,-0.08466616884491729
+95,6,acc,13 load features,-0.08194693677116227
+95,6,acc,Lexical + indices,0.02592473603778389
+95,6,acc,Lexical + 13 features,-0.02931932924578562
+95,6,log_rt,LoadLens indices,-0.24350966251021022
+95,6,log_rt,13 load features,-0.6124580927846739
+95,6,log_rt,Lexical + indices,-0.2468432388630617
+95,6,log_rt,Lexical + 13 features,-0.28141274929154414
+95,12,acc,LoadLens indices,-0.06027348650576014
+95,12,acc,13 load features,-0.046068204111769484
+95,12,acc,Lexical + indices,0.03902090629671118
+95,12,acc,Lexical + 13 features,0.021069699437017975
+95,12,log_rt,LoadLens indices,-0.08066422577398358
+95,12,log_rt,13 load features,-0.18206953484857236
+95,12,log_rt,Lexical + indices,0.4140947849383434
+95,12,log_rt,Lexical + 13 features,0.35936084659401724
+95,18,acc,LoadLens indices,-0.029944215689762688
+95,18,acc,13 load features,0.012460910657806523
+95,18,acc,Lexical + indices,0.11067565675471613
+95,18,acc,Lexical + 13 features,0.09130380794016746
+95,18,log_rt,LoadLens indices,0.04955744009759444
+95,18,log_rt,13 load features,-0.04637399023467692
+95,18,log_rt,Lexical + indices,0.45182361172419516
+95,18,log_rt,Lexical + 13 features,0.3563686964224958
+95,24,acc,LoadLens indices,0.038699717316847404
+95,24,acc,13 load features,0.0607096923649213
+95,24,acc,Lexical + indices,0.11724968555679749
+95,24,acc,Lexical + 13 features,0.11851554042878731
+95,24,log_rt,LoadLens indices,0.10290149299554563
+95,24,log_rt,13 load features,0.039534741275324414
+95,24,log_rt,Lexical + indices,0.4446816183676714
+95,24,log_rt,Lexical + 13 features,0.37419213534547047
+96,6,acc,LoadLens indices,0.03184552156996123
+96,6,acc,13 load features,-0.006933374403803372
+96,6,acc,Lexical + indices,0.08271076947018896
+96,6,acc,Lexical + 13 features,0.041443028685788086
+96,6,log_rt,LoadLens indices,0.169371117465694
+96,6,log_rt,13 load features,0.1487135564705141
+96,6,log_rt,Lexical + indices,0.28257017214854263
+96,6,log_rt,Lexical + 13 features,0.3583698435173751
+96,12,acc,LoadLens indices,0.04684191084910405
+96,12,acc,13 load features,0.013320564419421532
+96,12,acc,Lexical + indices,0.025777035634771295
+96,12,acc,Lexical + 13 features,0.02197604720088686
+96,12,log_rt,LoadLens indices,0.2324437363002705
+96,12,log_rt,13 load features,0.1586141112713566
+96,12,log_rt,Lexical + indices,0.4114305577722498
+96,12,log_rt,Lexical + 13 features,0.4041439314446209
+96,18,acc,LoadLens indices,0.14376477821731304
+96,18,acc,13 load features,0.09108061678243584
+96,18,acc,Lexical + indices,0.07205926916607164
+96,18,acc,Lexical + 13 features,0.11678647219696048
+96,18,log_rt,LoadLens indices,0.23769967538922543
+96,18,log_rt,13 load features,0.20335965923967814
+96,18,log_rt,Lexical + indices,0.42265353501593883
+96,18,log_rt,Lexical + 13 features,0.4596912280999178
+96,24,acc,LoadLens indices,0.14084872793944647
+96,24,acc,13 load features,0.13804988477942104
+96,24,acc,Lexical + indices,0.10797144307647755
+96,24,acc,Lexical + 13 features,0.1509413956371416
+96,24,log_rt,LoadLens indices,0.24714390310068113
+96,24,log_rt,13 load features,0.26012535859000097
+96,24,log_rt,Lexical + indices,0.45170684128339955
+96,24,log_rt,Lexical + 13 features,0.5145331411160677
+97,6,acc,LoadLens indices,-0.40033826878888523
+97,6,acc,13 load features,-0.3972357300624947
+97,6,acc,Lexical + indices,-0.3844731380436117
+97,6,acc,Lexical + 13 features,-0.37327821772480596
+97,6,log_rt,LoadLens indices,-0.18817472780585254
+97,6,log_rt,13 load features,-0.18894037913095452
+97,6,log_rt,Lexical + indices,0.00798346123298288
+97,6,log_rt,Lexical + 13 features,0.010851170834225932
+97,12,acc,LoadLens indices,-0.06524386808712346
+97,12,acc,13 load features,-0.0281153395430227
+97,12,acc,Lexical + indices,0.03975174443834917
+97,12,acc,Lexical + 13 features,0.04002184652932905
+97,12,log_rt,LoadLens indices,-0.06814034595348262
+97,12,log_rt,13 load features,-0.03516222613623343
+97,12,log_rt,Lexical + indices,0.14186510118881868
+97,12,log_rt,Lexical + 13 features,0.22812392605470455
+97,18,acc,LoadLens indices,0.12903073169103074
+97,18,acc,13 load features,0.10269134928932322
+97,18,acc,Lexical + indices,0.22327298066471124
+97,18,acc,Lexical + 13 features,0.18669130133232392
+97,18,log_rt,LoadLens indices,-0.00023240760396769922
+97,18,log_rt,13 load features,0.03584480822986924
+97,18,log_rt,Lexical + indices,0.2263088221614722
+97,18,log_rt,Lexical + 13 features,0.30903188282690053
+97,24,acc,LoadLens indices,0.17870461362002055
+97,24,acc,13 load features,0.17190214677856597
+97,24,acc,Lexical + indices,0.22941824243749942
+97,24,acc,Lexical + 13 features,0.23956484379639875
+97,24,log_rt,LoadLens indices,0.04985222588813876
+97,24,log_rt,13 load features,0.11634709511507169
+97,24,log_rt,Lexical + indices,0.2591378553820771
+97,24,log_rt,Lexical + 13 features,0.3536271302525815
+98,6,acc,LoadLens indices,0.007444754403518328
+98,6,acc,13 load features,0.017385224015635692
+98,6,acc,Lexical + indices,-0.132441232502704
+98,6,acc,Lexical + 13 features,0.03790185912824373
+98,6,log_rt,LoadLens indices,0.2975046453899939
+98,6,log_rt,13 load features,0.14624182309195233
+98,6,log_rt,Lexical + indices,0.44596573036212084
+98,6,log_rt,Lexical + 13 features,0.4148560117702157
+98,12,acc,LoadLens indices,0.07739081636508749
+98,12,acc,13 load features,0.10758289890375905
+98,12,acc,Lexical + indices,0.20227801533195822
+98,12,acc,Lexical + 13 features,0.1554820674337476
+98,12,log_rt,LoadLens indices,0.2532446669921029
+98,12,log_rt,13 load features,0.17588900474277547
+98,12,log_rt,Lexical + indices,0.4510931569171097
+98,12,log_rt,Lexical + 13 features,0.43706486711923265
+98,18,acc,LoadLens indices,0.2119475028559824
+98,18,acc,13 load features,0.1597449097573136
+98,18,acc,Lexical + indices,0.23064152932668414
+98,18,acc,Lexical + 13 features,0.20314225510083328
+98,18,log_rt,LoadLens indices,0.35934738352334716
+98,18,log_rt,13 load features,0.2715451802938218
+98,18,log_rt,Lexical + indices,0.5115827196686623
+98,18,log_rt,Lexical + 13 features,0.5067182099143717
+98,24,acc,LoadLens indices,0.2055100263629971
+98,24,acc,13 load features,0.1575393607408878
+98,24,acc,Lexical + indices,0.23827725353829854
+98,24,acc,Lexical + 13 features,0.21083522532362187
+98,24,log_rt,LoadLens indices,0.3380395648329966
+98,24,log_rt,13 load features,0.29586910057148597
+98,24,log_rt,Lexical + indices,0.5016376461841647
+98,24,log_rt,Lexical + 13 features,0.550782871026988
+99,6,acc,LoadLens indices,0.014484348091846622
+99,6,acc,13 load features,0.06512203522663185
+99,6,acc,Lexical + indices,0.06602814448746674
+99,6,acc,Lexical + 13 features,0.08658613551446492
+99,6,log_rt,LoadLens indices,0.376096122729057
+99,6,log_rt,13 load features,0.15162858392223078
+99,6,log_rt,Lexical + indices,0.40260107457977956
+99,6,log_rt,Lexical + 13 features,0.4404940000193103
+99,12,acc,LoadLens indices,0.13190929756378011
+99,12,acc,13 load features,0.06872345495621635
+99,12,acc,Lexical + indices,0.134342501445475
+99,12,acc,Lexical + 13 features,0.09525046477690258
+99,12,log_rt,LoadLens indices,0.39148124768421344
+99,12,log_rt,13 load features,0.33572051635717026
+99,12,log_rt,Lexical + indices,0.4427573604205939
+99,12,log_rt,Lexical + 13 features,0.4865792032865863
+99,18,acc,LoadLens indices,0.16458036848878732
+99,18,acc,13 load features,0.12934133064473352
+99,18,acc,Lexical + indices,0.1687390652557852
+99,18,acc,Lexical + 13 features,0.15168061111281106
+99,18,log_rt,LoadLens indices,0.38067680088939937
+99,18,log_rt,13 load features,0.360640287052028
+99,18,log_rt,Lexical + indices,0.47617322313944555
+99,18,log_rt,Lexical + 13 features,0.5260095918827581
+99,24,acc,LoadLens indices,0.18939785211687943
+99,24,acc,13 load features,0.16096733401485597
+99,24,acc,Lexical + indices,0.19620307703626882
+99,24,acc,Lexical + 13 features,0.20207246539640655
+99,24,log_rt,LoadLens indices,0.3176573555980119
+99,24,log_rt,13 load features,0.3245586108087254
+99,24,log_rt,Lexical + indices,0.47262321236714866
+99,24,log_rt,Lexical + 13 features,0.5475098608762767

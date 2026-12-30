@@ -1,0 +1,9 @@
+target,features,r2_loao
+acc,Lexical baseline,0.07106866057646355
+acc,Lexical + ICL index,0.13966498171597275
+acc,Lexical + indices,0.14110195336740305
+acc,Lexical + 13 features,0.1314931586351552
+log_rt,Lexical baseline,0.34272120521390326
+log_rt,Lexical + ICL index,0.38502686593372626
+log_rt,Lexical + indices,0.38331413642796686
+log_rt,Lexical + 13 features,0.4385445318583653
